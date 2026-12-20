@@ -1,0 +1,109 @@
+/* ABOUTME: Shares the garden palette, typography and masthead across docs and directory pages. */
+/* ABOUTME: Maps Starlight controls and Galaxy theme colors to the same light and dark surfaces. */
+
+:root {
+  --paper: #fcfaf5;
+  --ink: #182f38;
+  --muted: #475b60;
+  --link: #11675e;
+  --rule: #ccd3cd;
+  --wash: #e6f0ea;
+  --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  --sl-text-h1: clamp(1.55rem, 2.35vw, 2rem);
+  --sl-text-h2: clamp(1.3rem, 2vw, 1.5rem);
+  --sl-text-h3: clamp(1.12rem, 1.8vw, 1.3rem);
+  --sl-line-height-headings: 1.5;
+  --sl-color-bg: var(--paper);
+  --sl-color-bg-nav: var(--paper);
+  --sl-color-bg-sidebar: var(--paper);
+  --sl-color-bg-inline-code: var(--wash);
+  --sl-color-text: var(--ink);
+  --sl-color-text-invert: var(--paper);
+  --sl-color-text-accent: var(--link);
+  --sl-color-accent: var(--link);
+  --sl-color-accent-high: var(--link);
+  --sl-color-accent-low: var(--wash);
+  --sl-color-white: var(--ink);
+  --sl-color-black: var(--paper);
+  --sl-color-gray-1: var(--ink);
+  --sl-color-gray-2: var(--ink);
+  --sl-color-gray-3: var(--muted);
+  --sl-color-gray-4: var(--muted);
+  --sl-color-gray-5: var(--rule);
+  --sl-color-gray-6: color-mix(in srgb, var(--paper) 50%, var(--wash));
+  --sl-color-gray-7: var(--wash);
+  --sl-color-hairline: var(--rule);
+  --sl-color-hairline-shade: var(--rule);
+  --sl-color-hairline-light: var(--rule);
+  --fb-theme-btn-color-text: var(--link);
+  --color-text-highlight: var(--ink);
+}
+
+:root[data-theme="dark"] {
+  --paper: #151e23;
+  --ink: #f6f3e9;
+  --muted: #b6c8cb;
+  --link: #8fdbcc;
+  --rule: #435557;
+  --wash: #203437;
+}
+
+:is(a, button, summary, input):focus-visible, theme-toggle button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}
+
+/* Galaxy's icon button omits the label passed by ThemeSelect. */
+theme-toggle button:not([aria-label])::after {
+  content: "明暗を切り替える";
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (scripting: none) {
+  header site-search, header theme-toggle, starlight-menu-button,
+  button.page-action-btn[data-copy-markdown] { display: none; }
+}
+
+header.header, header .header { background: var(--paper); }
+header.header { border-color: var(--rule); padding-block: 0; }
+header .header {
+  display: flex;
+  gap: clamp(.375rem, 4vw - .75rem, 1.5rem);
+  margin-inline: auto;
+  max-width: 67.5rem;
+}
+.title-wrapper { margin-inline-end: auto; }
+.site-title {
+  display: inline-flex;
+  align-items: center;
+  font-size: clamp(1rem, 4.6vw, 1.25rem);
+  font-weight: 650;
+  text-decoration: none;
+  color: var(--ink);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  gap: .55rem;
+}
+.site-title::before {
+  content: "";
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  background: url("/favicon.svg") center / contain no-repeat;
+}
+@media (width < 23rem) {
+  .site-title::before { display: none; }
+}
+@media (width < 26rem) {
+  [data-has-sidebar] .site-title { font-size: clamp(.875rem, 4vw, 1rem); }
+  [data-has-sidebar] .header { gap: .25rem; }
+}
+
+site-search [data-open-modal] { color: var(--ink); }
+@media (min-width: 50rem) {
+  site-search [data-open-modal] { background: var(--sl-color-gray-6); }
+}

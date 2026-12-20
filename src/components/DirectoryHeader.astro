@@ -1,0 +1,21 @@
+---
+// ABOUTME: Gives the standalone tag and topic directories the same masthead as the docs.
+// ABOUTME: Reuses Starlight search, social links and Galaxy's theme switch without a docs route.
+import Search from '@astrojs/starlight/components/Search.astro';
+import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
+import ThemeSelect from 'starlight-theme-galaxy/overrides/ThemeSelect.astro';
+import { SITE_NAME } from '../lib/structured-data.js';
+import 'starlight-theme-galaxy/styles/index.css';
+import '../styles/directory.css';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<header class="header">
+  <div class="header">
+    <a class="site-title title-wrapper" href={`${base}/`} translate="no">{SITE_NAME}</a>
+    <div><Search /></div>
+    <div class="social-icons"><SocialIcons /></div>
+    <ThemeSelect />
+  </div>
+</header>

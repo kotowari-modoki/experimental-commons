@@ -1,0 +1,145 @@
+/* ABOUTME: Styles the tag index, tag archives and topic lists outside the Starlight layout. */
+/* ABOUTME: Keeps the directory filter and article summaries readable at small widths. */
+@import "./theme.css";
+
+.directory {
+  --__sl-font: var(--sl-font);
+  --sl-color-backdrop-overlay: rgb(10 26 31 / .55);
+  --sl-text-2xs: .75rem;
+  scroll-padding-top: calc(var(--sl-nav-height) + 1rem);
+
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.8 var(--sl-font);
+  }
+  button, input { font-family: inherit; }
+
+  /* The shared controls normally get these utilities from Starlight's page frame. */
+  header.header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding-inline: 1rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  header .header { align-items: center; height: var(--sl-nav-height); }
+  .sl-flex { display: flex; }
+  .sl-hidden { display: none; }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  .social-icons { display: none; }
+  @media (min-width: 50rem) {
+    .social-icons {
+      display: flex;
+      align-items: center;
+      padding-right: 1rem;
+      height: 2rem;
+      border-right: 1px solid var(--rule);
+    }
+    .md\:sl-block { display: block; }
+    .md\:sl-flex { display: flex; }
+    .md\:sl-hidden { display: none; }
+  }
+
+  main {
+    margin: 0 auto;
+    max-width: 56rem;
+    padding: clamp(1.5rem, 4vw, 3rem) 1.25rem 4rem;
+    overflow-wrap: anywhere;
+  }
+  .top-nav {
+    display: flex;
+    gap: 1.25rem;
+    font-size: .9rem;
+    margin-bottom: 1rem;
+    a { color: var(--link); text-underline-offset: .2rem; }
+  }
+  h1 {
+    font: 700 var(--sl-text-h1)/1.45 var(--serif);
+    margin: 0;
+  }
+  .subtitle, .count {
+    color: var(--muted);
+    margin: .5rem 0 0;
+  }
+  .count, .entry-meta, .tag-count {
+    font-size: .875rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .filter-box {
+    width: 100%;
+    padding: .8rem 1rem;
+    margin: 1.5rem 0;
+    border: 1px solid var(--muted);
+    border-radius: .35rem;
+    background: var(--sl-color-gray-6);
+    color: var(--ink);
+    font-size: 1rem;
+  }
+  .filter-box::placeholder { color: var(--muted); }
+  @media (scripting: none) {
+    .filter-box { display: none; }
+    .tag-list { margin-top: 1.5rem; }
+  }
+  .empty-state { display: none; color: var(--muted); }
+  main ul { list-style: none; margin: 0; padding: 0; }
+  .topic-pills, .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+  }
+  .topic-pills { margin-top: 1.25rem; }
+  .topic-pills a, .tag-item a {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    font-size: .92rem;
+    padding: .35rem .75rem;
+    background: var(--wash);
+    color: var(--link);
+    border-radius: .3rem;
+    text-decoration: none;
+  }
+  .topic-pills a[aria-current] {
+    color: var(--paper);
+    background: var(--link);
+    font-weight: 650;
+  }
+  .topic-pills a:hover, .tag-item a:hover span:first-child { text-decoration: underline; }
+  .tag-count { font-size: .8rem; }
+
+  main ul:not(.tag-list) {
+    margin-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    a {
+      display: block;
+      padding-block: 1.25rem;
+      border-bottom: 1px solid var(--rule);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    a:hover .entry-title { color: var(--link); text-decoration: underline; }
+  }
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .25rem 1rem;
+  }
+  .entry-title { font: 700 1.2rem/1.6 var(--serif); }
+  .entry-meta { flex: none; }
+  .entry-desc { margin: .4rem 0 0; color: var(--muted); }
+  @media (width < 42rem) {
+    .entry-header { flex-direction: column; }
+  }
+}

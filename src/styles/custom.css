@@ -1,42 +1,8 @@
 /* ABOUTME: Site-wide style overrides for experimental-commons. */
-/* ABOUTME: Tunes splash spacing and keeps Mermaid diagrams readable across themes. */
+/* ABOUTME: Styles the home feature, reading pages and theme-aware Mermaid diagrams. */
+@import "./theme.css";
 
-/* The 404 page also uses Galaxy's splash layout. Keep these overrides on the home page. */
 .page:has(.commons-home) {
-  --paper: #fcfaf5;
-  --ink: #182f38;
-  --muted: #475b60;
-  --link: #11675e;
-  --rule: #ccd3cd;
-  --wash: #e6f0ea;
-  --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
-  background: var(--paper);
-  color: var(--ink);
-
-  header.header, header .header { background: var(--paper); }
-  header.header { border-color: var(--rule); padding-block: 0; }
-  header .header {
-    display: flex;
-    gap: clamp(.375rem, 4vw - .75rem, 1.5rem);
-    margin-inline: auto;
-    max-width: var(--sl-content-width);
-  }
-  .title-wrapper { margin-inline-end: auto; }
-  .site-title {
-    font-size: clamp(1rem, 4.6vw, 1.25rem);
-    color: var(--ink);
-    -webkit-text-fill-color: currentColor;
-    gap: .55rem;
-  }
-  .site-title::before {
-    content: "";
-    width: 1.75rem;
-    height: 1.75rem;
-    background: url("/favicon.svg") center / contain no-repeat;
-  }
-  @media (width < 23rem) {
-    .site-title::before { display: none; }
-  }
   .main-pane { padding: 0; }
   .sl-container { margin-inline: auto; }
   .hero + .sl-markdown-content { margin-top: 0; }
@@ -80,15 +46,6 @@
   }
 }
 
-[data-theme="dark"] .page:has(.commons-home) {
-  --paper: #151e23;
-  --ink: #f6f3e9;
-  --muted: #b6c8cb;
-  --link: #8fdbcc;
-  --rule: #435557;
-  --wash: #203437;
-}
-
 .field-art { position: absolute; }
 .commons-home {
   line-height: 1.8;
@@ -107,7 +64,7 @@
     text-decoration-thickness: 1px;
   }
   a:hover { text-decoration-thickness: 2px; }
-  a:focus-visible, article:target {
+  article:target {
     outline: 2px solid var(--link);
     outline-offset: 4px;
   }
@@ -288,11 +245,154 @@
   .recent-date { color: var(--muted); }
 }
 
+/* Reading pages keep the sidebar and table of contents around a single column. */
+[data-has-sidebar] {
+  --sl-sidebar-width: 18rem;
+  --sl-content-pad-x: clamp(1.1rem, 3vw, 2.25rem);
+  --sl-nav-gap: .6rem;
+  --sl-scrollbar-color: var(--link);
+  --fb-sidebar-color-text-current: var(--link);
+
+  header .header { max-width: none; }
+  .main-pane { padding: 0; min-width: 0; }
+  .content-panel { padding-block: 1.4rem; }
+  h1#_top {
+    font: 700 var(--sl-text-h1)/1.45 var(--serif);
+    text-wrap: balance;
+    word-break: auto-phrase;
+    overflow-wrap: anywhere;
+  }
+
+  /* Collapse only a matching opening title. Its original fragment remains a scroll target. */
+  main:has([data-repeated-title]) .sl-markdown-content > .level-h1:first-child {
+    visibility: hidden;
+    height: 0;
+    overflow: hidden;
+    & + * { margin-top: 0; }
+  }
+
+  .sidebar-content li a:hover { transform: none; }
+  .sidebar-content [aria-current="page"] { box-shadow: none; }
+  starlight-menu-button button {
+    background: var(--wash);
+    color: var(--link);
+    box-shadow: none;
+  }
+  .right-sidebar starlight-toc a {
+    line-height: 1.55;
+    transition: none;
+    color: var(--muted);
+    &[aria-current="true"], &:hover {
+      color: var(--link);
+      background: var(--wash);
+      border-color: var(--link);
+      width: auto;
+    }
+    &::before, &::after { content: none; }
+  }
+  .sl-markdown-content {
+    line-height: 1.85;
+    letter-spacing: .01em;
+    overflow-wrap: anywhere;
+    a { text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :is(h1, h2, h3, h4) {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: inherit;
+      line-height: 1.5;
+      letter-spacing: normal;
+      background: none;
+      -webkit-text-fill-color: currentColor;
+    }
+    h2::before, blockquote::before { content: none; }
+    .level-h2 {
+      margin-top: 2.25rem;
+      padding-bottom: .45rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    code:not(pre code) {
+      background: var(--wash);
+      border: none;
+      font-size: .88em;
+    }
+    blockquote {
+      background: var(--wash);
+      padding: 1rem 1.25rem;
+      box-shadow: none;
+      border: 0;
+      border-inline-start: 3px solid var(--link);
+      border-radius: 0 .35rem .35rem 0;
+    }
+    .starlight-aside--note {
+      --galaxy-aside-accent: var(--link);
+      --galaxy-aside-bg: var(--sl-color-gray-6);
+      --galaxy-aside-border: var(--rule);
+      border-radius: .35rem;
+      box-shadow: none;
+      &::before, .starlight-aside__title::after { content: none; }
+    }
+    table { line-height: 1.7; }
+    table thead th { background: var(--wash); }
+    table tbody tr:nth-child(even) { background: var(--sl-color-gray-6); }
+    table :is(th, td) { border-color: var(--rule); }
+  }
+  .related-pages h2, starlight-toc h2 {
+    font: 700 1.15rem/1.5 var(--serif);
+    color: var(--ink);
+  }
+  .related-pages a { padding-inline: 0; }
+  .related-pages a:hover { color: var(--link); }
+}
+
+.pagination-links a {
+  background: var(--sl-color-gray-6);
+  border: 1px solid var(--rule);
+  box-shadow: none;
+  border-radius: .35rem;
+  transition: none;
+  &:hover {
+    background: var(--wash);
+    border-color: var(--link);
+    transform: none;
+  }
+  .link-title {
+    color: var(--link);
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+/* The remaining splash page is the not-found page. */
+[data-has-hero] .page:not(:has(.commons-home)) {
+  background: var(--paper);
+  .hero {
+    display: block;
+    padding: 12vh 0;
+    min-height: 0;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    color: var(--ink);
+    -webkit-text-fill-color: currentColor;
+    animation: none;
+  }
+  .hero .tagline { margin: 0; }
+  .hero .sl-link-button {
+    background: var(--link);
+    color: var(--paper);
+    box-shadow: none;
+    border-radius: .35rem;
+    transform: none;
+    &:hover { text-decoration: underline; }
+  }
+}
+
 /* Mermaid writes light-theme colors into the generated SVG. Override those
    inline values with Starlight tokens so theme changes retain contrast. */
 .sl-markdown-content pre.mermaid {
   display: flex;
-  justify-content: center;
+  justify-content: safe center;
   overflow-x: auto;
   padding: 1rem;
   border: 1px solid var(--sl-color-gray-5);
@@ -301,6 +401,9 @@
 }
 
 .sl-markdown-content pre.mermaid svg {
+  /* Mermaid sets the diagram's natural width as an inline max-width. */
+  flex: none;
+  width: 96rem;
   max-width: 100%;
   height: auto;
 }
