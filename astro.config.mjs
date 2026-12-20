@@ -28,7 +28,7 @@ export default defineConfig({
   integrations: [
     starlight({
       plugins: [starlightThemeGalaxy()],
-      title: "experimental-commons",
+      title: "experimental commons",
       description: "まだ本になっていない知識の公共財",
       defaultLocale: "root",
       locales: {

@@ -15,5 +15,4 @@ test('favicon defines the expected emblem parts', async () => {
 	assert.match(favicon, /id="sprout-stem"/);
 	assert.match(favicon, /id="leaf-left"/);
 	assert.match(favicon, /id="leaf-right"/);
-	assert.match(favicon, /id="bud"/);
 });
