@@ -1,11 +1,291 @@
 /* ABOUTME: Site-wide style overrides for experimental-commons. */
 /* ABOUTME: Tunes splash spacing and keeps Mermaid diagrams readable across themes. */
 
-/* The galaxy theme sets `.card-grid { margin: 2rem 0 }`, which leaves too much
-   space under the splash sections ("まずここから" / "このサイトのスタンス").
-   Keep the top spacing, tighten the bottom. */
-.sl-markdown-content .card-grid {
-  margin-bottom: 1rem;
+/* The 404 page also uses Galaxy's splash layout. Keep these overrides on the home page. */
+.page:has(.commons-home) {
+  --paper: #fcfaf5;
+  --ink: #182f38;
+  --muted: #475b60;
+  --link: #11675e;
+  --rule: #ccd3cd;
+  --wash: #e6f0ea;
+  --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  background: var(--paper);
+  color: var(--ink);
+
+  header.header, header .header { background: var(--paper); }
+  header.header { border-color: var(--rule); padding-block: 0; }
+  header .header {
+    display: flex;
+    gap: clamp(.375rem, 4vw - .75rem, 1.5rem);
+    margin-inline: auto;
+    max-width: var(--sl-content-width);
+  }
+  .title-wrapper { margin-inline-end: auto; }
+  .site-title {
+    font-size: clamp(1rem, 4.6vw, 1.25rem);
+    color: var(--ink);
+    -webkit-text-fill-color: currentColor;
+    gap: .55rem;
+  }
+  .site-title::before {
+    content: "";
+    width: 1.75rem;
+    height: 1.75rem;
+    background: url("/favicon.svg") center / contain no-repeat;
+  }
+  @media (width < 23rem) {
+    .site-title::before { display: none; }
+  }
+  .main-pane { padding: 0; }
+  .sl-container { margin-inline: auto; }
+  .hero + .sl-markdown-content { margin-top: 0; }
+  .hero {
+    display: block;
+    margin: 0;
+    padding: 1.5rem 0;
+    min-height: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero .copy {
+    display: grid;
+    max-width: none;
+    gap: .5rem 3rem;
+    align-items: center;
+  }
+  .hero h1 {
+    color: var(--ink);
+    -webkit-text-fill-color: currentColor;
+    font: 700 clamp(1.1rem, 2.2vw, 1.65rem)/1.5 var(--serif);
+    margin: 0;
+    animation: none;
+    text-wrap: balance;
+  }
+  .hero .tagline {
+    display: contents;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: inherit;
+  }
+  .byline {
+    font-size: .9rem;
+    color: var(--muted);
+  }
+  @media (min-width: 60rem) {
+    .hero .copy { grid-template-columns: max-content 1fr; }
+    .tagline p { grid-area: 1 / 2 / 3 / 3; }
+  }
+  @media (min-width: 70rem) {
+    .tagline p span { display: block; }
+  }
+}
+
+[data-theme="dark"] .page:has(.commons-home) {
+  --paper: #151e23;
+  --ink: #f6f3e9;
+  --muted: #b6c8cb;
+  --link: #8fdbcc;
+  --rule: #435557;
+  --wash: #203437;
+}
+
+.field-art { position: absolute; }
+.commons-home {
+  line-height: 1.8;
+  letter-spacing: .01em;
+  overflow-wrap: anywhere;
+  h2, h3 {
+    margin: 0;
+    color: var(--ink);
+    font: 700 clamp(1.25rem, 2vw, 1.55rem)/1.5 var(--serif);
+    text-wrap: balance;
+  }
+  h2::before { content: none; }
+  a {
+    color: var(--link);
+    text-underline-offset: .25em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible, article:target {
+    outline: 2px solid var(--link);
+    outline-offset: 4px;
+  }
+  svg { vertical-align: -.15em; }
+  .feature-heading {
+    text-align: center;
+    padding-block: 1.75rem;
+    color: var(--muted);
+  }
+  .feature-heading h2 {
+    margin-block: .4rem;
+    font-size: clamp(1.45rem, 4.1vw, 3rem);
+    letter-spacing: .02em;
+  }
+  .eyebrow, .invitation h2 {
+    font: 700 .9rem/1.6 var(--sl-font);
+    color: var(--link);
+    letter-spacing: .12em;
+  }
+  .eyebrow::before, .eyebrow::after {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+    width: 2rem;
+    height: 1px;
+    margin-inline: .9rem;
+    background: currentColor;
+  }
+  .fields {
+    display: grid;
+    gap: 2rem;
+  }
+  article {
+    display: grid;
+    gap: .75rem;
+    min-width: 0;
+  }
+  .print {
+    display: block;
+    position: relative;
+  }
+  .print svg {
+    display: block;
+    width: 100%;
+    border-radius: .35rem;
+  }
+  .print span {
+    position: absolute;
+    inset: 1rem auto auto 1rem;
+    font: 700 1rem/1.4 var(--sl-font);
+    color: #172e3a;
+    letter-spacing: .06em;
+  }
+  .record {
+    display: block;
+    font: 600 1rem/1.6 var(--sl-font);
+    color: var(--muted);
+    margin: 1.1rem 0 .25rem;
+  }
+  .original, .experiment {
+    font-weight: 600;
+    align-self: start;
+  }
+  .original { text-decoration: none; }
+  .source {
+    display: block;
+    margin-top: .5rem;
+    text-decoration: underline;
+  }
+  .original:hover .source { text-decoration-thickness: 2px; }
+  .experiment {
+    display: flex;
+    gap: .5rem;
+    margin-block: .45rem;
+  }
+  .experiment svg {
+    flex: none;
+    margin-top: .35em;
+    color: var(--link);
+  }
+  .bridge {
+    border-top: 1px dashed var(--rule);
+    padding-top: .9rem;
+    font-size: .95rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .bridge span {
+    display: block;
+    font-weight: 700;
+    color: var(--link);
+    margin-bottom: .25rem;
+  }
+  .bridge:hover span { text-decoration: underline; }
+  .question-index { display: none; }
+  @media (min-width: 60rem) {
+    .fields { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    article {
+      grid-row: span 4;
+      grid-template-rows: subgrid;
+    }
+  }
+  @media (width < 60rem) {
+    .question-index {
+      display: grid;
+      margin-bottom: 2rem;
+      border-top: 1px solid var(--rule);
+    }
+    .question-index a {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      padding-block: .75rem;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+    }
+    .question-index span {
+      font-size: .875rem;
+      color: var(--muted);
+    }
+    .question-index strong { font-size: 1.15rem; text-decoration: underline; }
+    .question-index svg { grid-area: 1 / 2 / 3 / 3; }
+    article { max-width: 36rem; margin-inline: auto; }
+    h3 { font-size: 1.5rem; }
+  }
+  .invitation {
+    margin-top: 2.5rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--wash);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .invitation h2 + p {
+    font: 700 clamp(1.15rem, 2vw, 1.4rem)/1.7 var(--serif);
+    margin-top: .5rem;
+    text-wrap: balance;
+  }
+  .invitation span { display: block; }
+  .invitation a {
+    display: block;
+    padding: .6rem;
+    background: var(--link);
+    color: var(--paper);
+    border-radius: .35rem;
+    text-align: center;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .invitation a:hover { text-decoration: underline; }
+  .related, .invitation a + p {
+    font-size: .9rem;
+    margin-top: .6rem;
+    color: var(--muted);
+  }
+  .related, .explore nav, .policy nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.25rem;
+  }
+  .explore, .updates, .policy {
+    margin-top: 2.5rem;
+    display: grid;
+    gap: 1rem;
+  }
+  .policy {
+    border-top: 1px solid var(--rule);
+    padding-top: 2rem;
+  }
+  .recent-updates, .recent-updates li { list-style: none; padding: 0; }
+  .recent-updates a {
+    padding-block: .6rem;
+    border-color: var(--rule);
+    color: var(--ink);
+  }
+  .recent-date { color: var(--muted); }
 }
 
 /* Mermaid writes light-theme colors into the generated SVG. Override those

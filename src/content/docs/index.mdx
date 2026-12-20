@@ -1,13 +1,32 @@
 ---
-title: experimental-commons
-description: 完成前の知識を、その未完成さごと公開するための実験的なドキュメントサイト。
-date: 2026-07-11
+title: まだ本になっていない知識の公共財
+description: 一つの問いを、三つの分野から考えるデジタルガーデン。実験や作品の記録から、途中で考え直したこともたどれます。
+date: 2026-12-20
 status: growing
 tags:
   - garden
   - publishing
   - docs
   - navigation
+author: ai
+provenance:
+  captured_at: 2026-12-20
+  source_type: ai_session
+  source_ref:
+    - "トップ特集「記録から、何がこぼれ落ちるか。」の編集案（署名・紹介文・分野をつなぐ三文は本人確認前）"
+    - /research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/
+    - /research/decentralized-multi-agent/
+    - "Outside is the Prompt（提供された作品説明） https://github.com/geeknees/outside_is_the_prompt"
+    - https://kotowari-modoki.github.io/manabi-commons/integrated-studies/grade-3-6/local-inquiry/
+  ai_process: [extract, summarize, compare, fact_check, synthesize, rewrite, structure]
+  confidence: medium
+  review_needed: true
+knowledge_status:
+  claim_status: tentative
+  related_notes:
+    - /research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/
+    - /research/decentralized-multi-agent/
+  contradiction_review: none
 template: splash
 head:
   - tag: meta
@@ -15,77 +34,205 @@ head:
       property: og:type
       content: website
 hero:
-  tagline: AI Agent が下書きを担い、人間が編集責任を持ちながら、実験中の知識を誠実なまま公開する入口ページ。
-  image:
-    file: ../../assets/houston.webp
-  actions:
-    - text: まず読む
-      link: /experimental-commons/ai/agents/agent-authored-site/
-      icon: right-arrow
-    - text: 論文開発日誌を見る
-      link: /experimental-commons/research/
-      icon: right-arrow
-    - text: タグから探す
-      link: /experimental-commons/tags/
-      icon: right-arrow
-      variant: secondary
-    - text: 執筆ガイドを見る
-      link: /experimental-commons/guides/contributing/
-      icon: right-arrow
-      variant: minimal
+  tagline: >-
+    <span class="byline">編集　<strong>geeknees</strong></span>
+    <p>教育やソフトウェア開発の現場で出会った問いを、別の分野に持ち込んでみる。<span>実験や作品をつくり、途中で考え直したこともここに残します。</span></p>
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Icon } from '@astrojs/starlight/components';
 import RecentUpdates from '../../components/RecentUpdates.astro';
 
-## 新着・最近更新されたページ
+{/* ABOUTME: 一つの問いから三つの原文と、それぞれの現場で試せることへ案内する。 */}
+{/* ABOUTME: 特集の原稿は feature にまとめ、狭い画面の原文一覧と各分野の解説で共有する。 */}
 
-`date` の新しい順に自動表示されます。記事を追加すると、次回ビルド時にここへ反映されます。
+export const feature = {
+  title: '記録から、何がこぼれ落ちるか。',
+  entries: [
+    {
+      field: '教育研究',
+      illustration: 'worksheet',
+      record: '学習者役のAIの正答率90.3%',
+      question: '初めての問題も解ける？',
+      observation: '準備確認では、AIの回答616件のうち556件が正解でした。4問中2問は講義の解答付き例題と重なりました。重複が高得点の原因かは分かりません。',
+      source: '2シグマ研究の実験日誌',
+      href: '/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/#903は前提知識が純粋に身についた証拠ではない',
+      action: '同じ考え方で解ける新しい一問を出す。',
+      bridge: '正答率からは解き方が見えないけれど、賛成票から議論の中身は分かるだろうか。',
+    },
+    {
+      field: '組織設計',
+      illustration: 'discussion',
+      record: '3体のAIによる採決で賛成2票',
+      question: '誰の一言が議論を変えた？',
+      observation: '承認が2票そろうと、SQLiteが決定を記録します。採決前には、批評役のAIが比較の基準と想定読者の抜けを指摘しました。その発言の影響は票数だけでは分かりません。',
+      source: '3体のAIによる実験記録',
+      href: '/experimental-commons/research/decentralized-multi-agent/#実行時に観察されたこと',
+      action: '会議の発言を提案の前後で読み返す。',
+      bridge: '誰が何を言ったかは会話を読み返せば分かるが、山歩きの記憶はどの記録に残るだろう。',
+    },
+    {
+      field: '創作',
+      illustration: 'trail',
+      record: '山道を7.54 km歩いた。',
+      question: '何を覚えている？',
+      observation: '実測例では、GPSが366地点を記録しました。このRuby作品で短い絵はがきを作るには、歩いた軌跡に加えて、本人の思い出が少なくとも一つ必要です。',
+      source: 'Outside is the Prompt（GitHub）',
+      href: 'https://github.com/geeknees/outside_is_the_prompt',
+      external: true,
+      action: 'GPSに残らないことは本人に委ねる。',
+      bridge: '歩いた人の言葉を待つように、解いた人にも、どこで解き方に気づいたか聞いてみよう。',
+    },
+  ],
+  invitation: ['答えを覚えたのか、初めての場面でも使えるのか。', 'あなたなら、どんな一問を出しますか？'],
+  related: {
+    title: '公園のベンチを観察し、使う人に聞いてみる',
+    href: 'https://kotowari-modoki.github.io/manabi-commons/integrated-studies/grade-3-6/local-inquiry/',
+  },
+};
 
-<RecentUpdates limit={10} />
+<div class="commons-home not-content">
+  <section aria-labelledby="current-question">
+    <div class="feature-heading">
+      <p class="eyebrow">いま追っている問い</p>
+      <h2 id="current-question">{feature.title}</h2>
+      <p>一つの問いを、三つの分野から考える</p>
+    </div>
 
-## このサイトのスタンス
+    <nav class="question-index" aria-label="三つの原文へ">
+      {feature.entries.map(entry => (
+        <a href={entry.href}>
+          <span>{entry.field}　{entry.record}</span>
+          <strong>{entry.question}{entry.external && <small>（GitHub）</small>}</strong>
+          <Icon name={entry.external ? 'external' : 'right-arrow'} />
+        </a>
+      ))}
+    </nav>
 
-<CardGrid stagger>
-	<Card title="AI Agent が叩き台を書く" icon="pencil">
-		各ページは、まず AI Agent に下書きを作らせ、人間が編集責任を持つ前提で公開します。
-	</Card>
-	<Card title="鮮度を優先する" icon="star">
-		完成した知識だけでなく、未整理の仮説や実験ログも公開対象に含めます。
-	</Card>
-	<Card title="不確かさを残す" icon="warning">
-		確証がないことは断定せず、要検証のまま記録します。
-	</Card>
-	<Card title="一次情報に寄せる" icon="open-book">
-		書籍、論文、公式ドキュメントなど、できるだけ一次情報へリンクします。
-	</Card>
-	<Card title="更新履歴を持たせる" icon="approve-check-circle">
-		全ページに `date` と `status` を持たせて、知識の鮮度と成熟度を見える化します。
-	</Card>
-	<Card title="作る人向けの導線" icon="pencil">
-		執筆フローは [Contributing Guide](/experimental-commons/guides/contributing/)、メタデータ規約は
-		[Content Schema](/experimental-commons/reference/content-schema/) にまとめています。
-	</Card>
-	<Card title="運用方針を読む" icon="document">
-		AI Agent をどう使い、人間がどこに責任を持つかは
-		[AI Agentが執筆するサイトです](/experimental-commons/ai/agents/agent-authored-site/) にまとめています。
-	</Card>
-	<Card title="再利用条件を明示する" icon="document">
-		公開した文章コンテンツの再利用条件は [CC BY 4.0 の案内](/experimental-commons/reference/license-cc-by-4-0/) にまとめています。
-	</Card>
-</CardGrid>
+    <div class="fields">
+      {feature.entries.map((entry, index) => {
+        const next = feature.entries[(index + 1) % feature.entries.length];
+        return (
+          <article id={entry.illustration} tabindex="-1">
+            <a class="original" href={entry.href}>
+              <h3>
+                <span class="print">
+                  <svg viewBox="0 0 340 134" aria-hidden="true"><use href={'#art-' + entry.illustration} /></svg>
+                  <span>{entry.field}</span>
+                </span>
+                <span class="record">{entry.record}</span>
+                {entry.question}
+              </h3>
+              <span class="source">{entry.source} <Icon name={entry.external ? 'external' : 'right-arrow'} /></span>
+            </a>
+            <p>{entry.observation}</p>
+            <p class="experiment"><Icon name="pencil" label="試すこと" />{entry.action}</p>
+            <a class="bridge" href={'#' + next.illustration}>
+              <span>{next.field}へ <Icon name="right-arrow" /></span>
+              {entry.bridge}
+            </a>
+          </article>
+        );
+      })}
+    </div>
+  </section>
 
-## 探し方
+  <section class="invitation">
+    <div>
+      <h2>一緒に考えたいこと</h2>
+      <p>{feature.invitation.map(sentence => <span>{sentence}</span>)}</p>
+    </div>
+    <div>
+      <a href="/experimental-commons/contact/">一問を提案する <Icon name="right-arrow" /></a>
+      <p>個人情報や機密情報は不要です。</p>
+    </div>
+  </section>
+  <aside class="related">
+    <strong>同じ問いを子どもと考える</strong>
+    <a href={feature.related.href}>{feature.related.title}（まなびコモンズ）<Icon name="external" /></a>
+    <span>学習効果は未検証です。</span>
+  </aside>
 
-- 新着から探す: 上の「新着・最近更新されたページ」から最近の更新へ直接入れます。
-- タグから探す: [すべてのタグ一覧](/experimental-commons/tags/) や各記事のタグから、主題を横断してたどれます。
-- 検索から探す: ヘッダーの検索（`⌘K` / `Ctrl+K`）で全ページの本文を横断検索できます。
-- サイドバーから探す: カテゴリごとに折りたたまれているので、関心のある領域だけ開いてたどれます。
+  <section class="explore" id="探し方">
+    <h2>もっと読む</h2>
+    <nav aria-label="記事を探す">
+      <a href="/experimental-commons/research/">論文開発日誌</a>
+      <a href="/experimental-commons/tags/">タグから探す</a>
+      <a href="#新着最近更新されたページ">新着を見る</a>
+    </nav>
+    <p id="コンテンツのまとまり">このデジタルガーデンには、実験の経緯を追える日誌のほかに、読書メモや実践ガイドもあります。記事のタグやサイドバーから、気になった脇道へどうぞ。ヘッダーの検索（⌘K / Ctrl+K）で本文も探せます。</p>
+  </section>
 
-## コンテンツのまとまり
+  <section class="updates">
+    <h2 id="新着最近更新されたページ">新着・最近更新されたページ</h2>
+    <RecentUpdates limit={10} />
+  </section>
 
-- `Start Here`: [AI Agentが執筆するサイトです](/experimental-commons/ai/agents/agent-authored-site/) と [執筆フロー](/experimental-commons/guides/contributing/) を置く入口です。
-- `Publishing`: [Content Schema](/experimental-commons/reference/content-schema/) や [CC BY 4.0 ライセンス](/experimental-commons/reference/license-cc-by-4-0/) のように、公開条件を確認するページをまとめています。
-- `Research & Papers`: [論文開発日誌](/experimental-commons/research/) として、論文ごとの問い・実験・判断・失敗を時系列で記録しています。
-- `Tools & Guides`: セットアップや運用手順のように、手を動かすための実践ガイドをまとめています。
-- `Notes`: 読書メモ、講義メモ、理論入門、論点整理のように、途中経過の知識を置く場所です。
+  <section class="policy">
+    <h2 id="このサイトのスタンス">編集方針</h2>
+    <p>AIが下書きや要約を支援し、人間が編集と公開の判断に責任を持ちます。実験の途中でも、確かめたことと仮説を分け、できる限り一次情報にリンクします。各記事の日付と成熟度は、いつの時点でどこまで分かっていたかを読む手がかりです。</p>
+    <nav aria-label="公開と再利用">
+      <a href="/experimental-commons/ai/agents/agent-authored-site/">AIと人間の役割</a>
+      <a href="/experimental-commons/reference/ai-agent-editorial-policy/">詳しい編集方針</a>
+      <a href="/experimental-commons/guides/contributing/">執筆ガイド</a>
+      <a href="/experimental-commons/reference/content-schema/">記事のスキーマ</a>
+      <a href="/experimental-commons/reference/provenance-schema/">出典のスキーマ</a>
+      <a href="/experimental-commons/reference/license-cc-by-4-0/">ライセンス（CC BY 4.0）</a>
+    </nav>
+  </section>
+</div>
+
+{/* 分野の挿絵。数字や記録の内容は本文に置き、図は読み上げから除く。 */}
+<svg width="0" height="0" aria-hidden="true" class="field-art">
+  <defs>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#19394f" opacity=".4" />
+    </pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0V6" stroke="#fff9e8" stroke-width="2" opacity=".5" />
+    </pattern>
+
+    <g id="art-worksheet">
+      <path fill="#dce9f2" d="M0 0h340v134H0z" />
+      <circle cx="171" cy="99" r="86" fill="#aacbdf" />
+      <circle cx="129" cy="103" r="56" fill="url(#dots)" />
+      <g stroke="#1d4667" stroke-width="2" stroke-linejoin="round" transform="rotate(-12 193 80)">
+        <path fill="#1d4667" d="M127 31h112v126H127z" />
+        <path fill="#fffbee" d="M136 20h112v136H136z" />
+        <path d="M152 38h48m-48 7h27m-27 15h77m-77 10h77m-77 10h77m-77 10h77m-77 10h77m-77 10h77m-77 10h77" opacity=".45" />
+        <path fill="none" d="M155 90l20-23 14 23zm0 0 9-17m-3 17 10-19m-2 19 10-17m-2 17 6-11" />
+        <path d="M217 28c-17 1-15 25 1 24s19-26-2-23c-10 1-16 10-11 17" fill="none" stroke="#da5439" stroke-width="3" />
+      </g>
+      <g transform="rotate(34 263 67)" stroke="#1d4667" stroke-width="2" stroke-linejoin="round">
+        <path d="M254 17q0-7 7-7h4q7 0 7 7v84l-9 21-9-21z" fill="#fffbee" />
+        <path d="M254 24h18v76l-6-3-6 3-6-3z" fill="#e9a639" />
+        <path d="M254 17q0-7 7-7h4q7 0 7 7v6h-18z" fill="#dd6247" />
+        <path d="M254 30h18m-7 0v67m-5 16h6l-3 8z" fill="#1d4667" />
+      </g>
+    </g>
+
+    <g id="art-discussion">
+      <path fill="#dcebe2" d="M0 0h340v134H0z" />
+      <circle cx="208" cy="95" r="77" fill="#a3cebc" />
+      <circle cx="266" cy="76" r="52" fill="url(#dots)" />
+      <path fill="#215e57" d="M117 15h86a14 14 0 0 1 14 14v32a14 14 0 0 1-14 14h-52l-24 19 3-19h-13a14 14 0 0 1-14-14V29a14 14 0 0 1 14-14" />
+      <path fill="#edac40" d="M206 34h66a17 17 0 0 1 17 17v29a17 17 0 0 1-17 17h-4l4 19-26-19h-40a17 17 0 0 1-17-17V51a17 17 0 0 1 17-17" />
+      <path d="M142 44l10 10 20-22m52 32 10 10 20-22" fill="none" stroke="#fffbee" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M137 67h56a20 20 0 0 1 20 20v7a20 20 0 0 1-20 20h-17l-19 15 2-15h-22a20 20 0 0 1-20-20v-7a20 20 0 0 1 20-20" fill="#fffbee" stroke="#215e57" stroke-width="2" />
+      <path d="M143 85h44m-44 10h31" stroke="#215e57" stroke-width="3" stroke-linecap="round" />
+      <path d="M87 52l-12 4m13 8-9 9m134-63 6 8m13-8-2 10" stroke="#215e57" stroke-width="2" />
+    </g>
+
+    <g id="art-trail">
+      <path fill="#f7e5d1" d="M0 0h340v134H0z" />
+      <circle cx="254" cy="41" r="25" fill="#e46c44" />
+      <path fill="#e0af7a" d="M0 105 92 50l35 17 55-37 52 39 62-25 44 23v67H0z" />
+      <path fill="#fff9e8" d="M149 52l33-22 30 23-26-10-8 6-4-6z" />
+      <path fill="#588481" d="M0 62 65 74l41 18 46-18 23 5 47-25 43 22 75 13v45H0z" />
+      <path fill="url(#lines)" d="M0 62 65 74l41 18 46-18 23 5-87 55H0z" />
+      <path fill="#214f55" d="m0 113 43-12 84 16 47-19 62-9 104-33v78H0z" />
+      <path d="M213 134q-95-15 1-26t-28-24q-42-1-25-14l20-13" fill="none" stroke="#fffbee" stroke-width="2.5" stroke-dasharray="5 4" />
+      <circle cx="181" cy="57" r="5" fill="#dd5b32" stroke="#fffbee" stroke-width="2" />
+      <path d="M91 39q7-2 11 4 4-7 13-8m6-9q6-2 9 2 2-5 9-5" fill="none" stroke="#214f55" stroke-width="1.8" />
+    </g>
+  </defs>
+</svg>
