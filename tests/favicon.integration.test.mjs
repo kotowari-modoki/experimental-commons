@@ -6,7 +6,7 @@ import { readFile } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
 
-test('favicon uses the experimental-commons palette', async () => {
+test('favicon uses the experimental commons palette', async () => {
 	const favicon = await readFile(new URL('public/favicon.svg', root), 'utf8');
 
 	assert.match(favicon, /#182F38/i);

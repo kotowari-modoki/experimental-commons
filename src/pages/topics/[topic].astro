@@ -38,19 +38,19 @@ const jsonLd = buildTopicJsonLd({ topic, entries, url: canonical, site, base });
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>{topic.label} — experimental-commons</title>
+    <title>{topic.label} — experimental commons</title>
     <meta name="description" content={topic.description} />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href={canonical} />
     <link rel="sitemap" href={sitemapUrl} />
     <link rel="shortcut icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     <link rel="alternate" type="text/plain" title="LLMs.txt" href={llmsTxtUrl} />
-    <link rel="alternate" type="application/rss+xml" title="experimental-commons RSS" href={rssUrl} />
+    <link rel="alternate" type="application/rss+xml" title="experimental commons RSS" href={rssUrl} />
     <meta property="og:title" content={image.title} />
     <meta property="og:description" content={image.description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content="experimental-commons" />
+    <meta property="og:site_name" content="experimental commons" />
     <meta property="og:locale" content="ja" />
     <meta name="twitter:card" content="summary_large_image" />
     <SocialImage image={image} />

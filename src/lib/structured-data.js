@@ -2,7 +2,7 @@
 // ABOUTME: Maps repository frontmatter fields (date, tags, author, provenance) to structured data.
 import { formatPageDate } from '../components/page-metadata.js';
 
-export const SITE_NAME = 'experimental-commons';
+export const SITE_NAME = 'experimental commons';
 export const SITE_DESCRIPTION = 'まだ本になっていない知識の公共財';
 export const SITE_LICENSE = 'https://creativecommons.org/licenses/by/4.0/';
 export const REPO_URL = 'https://github.com/kotowari-modoki/experimental-commons';

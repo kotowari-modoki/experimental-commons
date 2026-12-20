@@ -33,7 +33,7 @@ const markdownUrl =
 {articleMetaTags.map((attrs) => <meta property={attrs.property} content={attrs.content} />)}
 {markdownUrl && <link rel="alternate" type="text/markdown" title="Markdown" href={markdownUrl} />}
 <link rel="alternate" type="text/plain" title="LLMs.txt" href={llmsTxtUrl} />
-<link rel="alternate" type="application/rss+xml" title="experimental-commons RSS" href={rssUrl} />
+<link rel="alternate" type="application/rss+xml" title="experimental commons RSS" href={rssUrl} />
 <meta name="google-site-verification" content="ysuEj023oFjddObiBNrkXRESp6QvqewPEAm0d0Ak61c" />
 {jsonLd && <script is:inline type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />}
 

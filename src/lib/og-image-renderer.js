@@ -61,7 +61,7 @@ export async function renderImage(image) {
 	</svg>`);
 	logo ??= readFile(resolve('public/favicon.svg')).then((svg) => sharp(svg).resize(62, 62).png().toBuffer());
 	const [brand, tagline, section, title, description, status, date, icon] = await Promise.all([
-		renderText('experimental-commons', { size: 27, width: 620, height: 36 }),
+		renderText('experimental commons', { size: 27, width: 620, height: 36 }),
 		renderText('まだ本になっていない知識の公共財', { size: 17, width: 680, height: 24, color: '#b7c5cb' }),
 		renderText(image.section, { size: 19, width: 900, height: 28, color: accent }),
 		renderText(image.title, { size: 64, width: 1064, height: 214 }),

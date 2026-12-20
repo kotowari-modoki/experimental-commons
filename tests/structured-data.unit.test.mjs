@@ -18,7 +18,7 @@ test('buildDocJsonLd emits WebSite and Organization graph for the home page', ()
 		entry: {
 			id: '',
 			data: {
-				title: 'experimental-commons',
+				title: 'experimental commons',
 				description: '完成前の知識を公開するサイト。',
 				date: new Date('2026-07-11T00:00:00.000Z'),
 				status: 'growing',
@@ -34,7 +34,7 @@ test('buildDocJsonLd emits WebSite and Organization graph for the home page', ()
 	assert.ok(Array.isArray(jsonLd['@graph']));
 	const website = jsonLd['@graph'].find((node) => node['@type'] === 'WebSite');
 	const org = jsonLd['@graph'].find((node) => node['@type'] === 'Organization');
-	assert.equal(website.name, 'experimental-commons');
+	assert.equal(website.name, 'experimental commons');
 	assert.equal(website.url, 'https://kotowari-modoki.github.io/experimental-commons/');
 	assert.equal(website.license, 'https://creativecommons.org/licenses/by/4.0/');
 	assert.deepEqual(org.sameAs, ['https://github.com/kotowari-modoki/experimental-commons']);
@@ -96,7 +96,7 @@ test('buildDocJsonLd emits Article, citations, and BreadcrumbList for content pa
 	assert.match(article.author.name, /AI/i);
 
 	assert.equal(breadcrumb.itemListElement.length, 3);
-	assert.equal(breadcrumb.itemListElement[0].name, 'experimental-commons');
+	assert.equal(breadcrumb.itemListElement[0].name, 'experimental commons');
 	assert.equal(breadcrumb.itemListElement[1].name, 'AI & Agents');
 	assert.equal(breadcrumb.itemListElement[2].name, 'AI Agentが執筆するサイトです');
 });

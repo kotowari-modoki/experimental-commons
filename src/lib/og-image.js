@@ -56,7 +56,7 @@ export function createTagImage(tag) {
 export function createTagIndexImage() {
 	return {
 		title: 'すべてのタグ',
-		description: 'experimental-commons に蓄積された知識をタグから探索する。',
+		description: 'experimental commons に蓄積された知識をタグから探索する。',
 		section: 'EXPLORE THE COMMONS',
 		status: '',
 		date: '',

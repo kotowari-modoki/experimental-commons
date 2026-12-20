@@ -18,12 +18,12 @@ test('built output exposes robots.txt, llms.txt, llms-full.txt, and rss.xml', ()
 	assert.match(robots, /Sitemap:\s*https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/sitemap-index\.xml/);
 
 	const llms = readFileSync('dist/llms.txt', 'utf8');
-	assert.match(llms, /^# experimental-commons\n/);
+	assert.match(llms, /^# experimental commons\n/);
 	assert.match(llms, /\/experimental-commons\/ai\/agents\/agent-authored-site\//);
 	assert.doesNotMatch(llms, /\/404\//);
 
 	const llmsFull = readFileSync('dist/llms-full.txt', 'utf8');
-	assert.match(llmsFull, /# experimental-commons — Full Corpus/);
+	assert.match(llmsFull, /# experimental commons — Full Corpus/);
 	assert.ok(llmsFull.length > llms.length, 'llms-full.txt should include full article bodies');
 
 	const rss = readFileSync('dist/rss.xml', 'utf8');

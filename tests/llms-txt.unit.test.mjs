@@ -11,7 +11,7 @@ const BASE = '/experimental-commons';
 const SAMPLE_DOCS = [
 	{
 		id: '',
-		data: { title: 'experimental-commons', description: 'Top page', date: new Date('2026-07-11'), status: 'growing', tags: [] },
+		data: { title: 'experimental commons', description: 'Top page', date: new Date('2026-07-11'), status: 'growing', tags: [] },
 		body: 'Top body',
 	},
 	{
@@ -58,7 +58,7 @@ const SAMPLE_DOCS = [
 test('buildLlmsTxt follows llmstxt.org structure and excludes drafts and system pages', () => {
 	const output = buildLlmsTxt(SAMPLE_DOCS, SITE, BASE);
 
-	assert.match(output, /^# experimental-commons\n/);
+	assert.match(output, /^# experimental commons\n/);
 	assert.match(output, /CC BY 4\.0/);
 	assert.match(output, /https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/llms-full\.txt/);
 	assert.match(output, /https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/ai\/agents\/agent-authored-site\//);
@@ -71,7 +71,7 @@ test('buildLlmsTxt follows llmstxt.org structure and excludes drafts and system 
 test('buildLlmsFullTxt includes metadata and markdown body for published articles only', () => {
 	const output = buildLlmsFullTxt(SAMPLE_DOCS, SITE, BASE);
 
-	assert.match(output, /# experimental-commons — Full Corpus/);
+	assert.match(output, /# experimental commons — Full Corpus/);
 	assert.match(output, /# IUT理論 入門/);
 	assert.match(output, /入門テキスト。/);
 	assert.match(output, /# AI Agentが執筆するサイトです/);
