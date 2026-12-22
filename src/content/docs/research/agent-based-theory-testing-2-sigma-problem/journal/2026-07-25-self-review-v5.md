@@ -49,7 +49,7 @@ ABOUTME: 維持された主数値と、必要なルールが記憶に残った�
 
 # v5を30分査読し、個別指導の高得点を「必要なルールが記憶に残ったか」から説明し直す
 
-[v4のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-20-self-review-v4/)に続き、v5を軽い重みで30分査読した。
+[v4のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-20-self-review-v4/)に続き、v5を軽い重みで30分査読した。
 
 v5は、学習者の異質性を初めて導入した世代である。v4でClassroomが1on1を上回ったことに対し、「均質な学習者集団だったからClassroomが有利だったのではないか。異質な集団なら1on1が効くのではないか」という対抗仮説を試した。
 
@@ -128,7 +128,7 @@ v5の全15名のうち、Yellow=7をmemoryへ保持していたのは、この1o
 
 これは、L1とL6の低成績を「タスクが難しすぎる」と説明するより、学習時のcoverage欠落として読む直接証拠になる。
 
-[v4の査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-20-self-review-v4/)でも、ClassroomのmemoryからYellow=7とactive Greenの基底値が抜け、L1の床と対応していた。必要な基底値がmemoryへ残っているかという問題は、世代を越えて再発している。
+[v4の査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-20-self-review-v4/)でも、ClassroomのmemoryからYellow=7とactive Greenの基底値が抜け、L1の床と対応していた。必要な基底値がmemoryへ残っているかという問題は、世代を越えて再発している。
 
 ## プロファイルは学習者の能力差として機能していなかった
 

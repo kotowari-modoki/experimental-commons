@@ -46,7 +46,7 @@ ABOUTME: 維持された主数値、訂正した床効果の説明、Bloom理論
 
 # v4を25分で査読し、集団授業の高得点をBloom理論の反証と読まない
 
-[v1–v3のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-19-self-review-v1-v3/)に続き、最初の本番runであるv4を査読した。今回は軽い重みで25分かけ、主張と実行runの対応、主数値、1on1 tutoringの実装、タスク変更、床効果の説明を確認した。
+[v1–v3のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-19-self-review-v1-v3/)に続き、最初の本番runであるv4を査読した。今回は軽い重みで25分かけ、主張と実行runの対応、主数値、1on1 tutoringの実装、タスク変更、床効果の説明を確認した。
 
 v4は、Classroom、1on1、教育なしの3条件を初めて本番比較した世代である。1on1には、教授、診断質問、フィードバックと修正、再診断という4 exchange・8ターンのfeedback loopを導入した。
 

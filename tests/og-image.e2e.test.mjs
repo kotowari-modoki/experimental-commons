@@ -22,8 +22,8 @@ test('every built page shares a real PNG with a unique Open Graph and Twitter im
 		const images = metaValues(html, 'og:image');
 		assert.equal(images.length, 1, `${file}: exactly one og:image`);
 		const url = new URL(images[0]);
-		assert.equal(url.origin, 'https://kotowari-modoki.github.io', file);
-		assert.match(url.pathname, /^\/experimental-commons\/og\/[a-f0-9]+\.png$/, file);
+		assert.equal(url.origin, 'https://experimental.geeknees.com', file);
+		assert.match(url.pathname, /^\/og\/[a-f0-9]+\.png$/, file);
 		assert.deepEqual(metaValues(html, 'twitter:image'), images, file);
 		assert.deepEqual(metaValues(html, 'twitter:card'), ['summary_large_image'], file);
 		assert.deepEqual(metaValues(html, 'og:image:type'), ['image/png'], file);
@@ -31,7 +31,7 @@ test('every built page shares a real PNG with a unique Open Graph and Twitter im
 		assert.deepEqual(metaValues(html, 'og:image:height'), ['630'], file);
 		assert.ok(metaValues(html, 'og:image:alt')[0]?.length > 0, `${file}: image alt`);
 		if (!checked.has(url.pathname)) {
-			const path = `dist${url.pathname.replace('/experimental-commons', '')}`;
+			const path = `dist${url.pathname}`;
 			const metadata = await sharp(path).metadata();
 			assert.equal(metadata.format, 'png', path);
 			assert.equal(metadata.width, 1200, path);

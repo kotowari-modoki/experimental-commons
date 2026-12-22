@@ -50,7 +50,7 @@ ABOUTME: 維持された主数値、比較人数の訂正、得点差の仕組�
 
 # v6を30分査読し、±25ポイントの人数と学習者差の作り方を問い直す
 
-[v5のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-25-self-review-v5/)に続き、v6を軽い重みで30分査読した。査読後の修正と、v5へ遡る実装確認は翌日まで続けた。
+[v5のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-25-self-review-v5/)に続き、v6を軽い重みで30分査読した。査読後の修正と、v5へ遡る実装確認は翌日まで続けた。
 
 v6では、学習者の異質性をプロンプト上のロールプレイだけに任せず、LLMが生成したmemoryを事後処理で削る方式へ変えた。7種類のlearner typeを用意し、このrunでは4種類を各条件1名ずつ使った。1on1も、診断、修正、再テストという流れへ変更した。
 
@@ -131,7 +131,7 @@ v6では、学習者の異質性をプロンプト上のロールプレイだけ
 
 1on1側のmemoryは89語から98語へ増えていたため、単純な情報量の不足ではない。現時点では、**何語残ったかより、採点に必要な基底点や例示の何が残ったか**が得点差と整合する。
 
-これは因果効果の確定ではなく、各タイプ1名の生データと実装を照合した機構仮説である。ただし、[v5の査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-25-self-review-v5/)でもYellow=7の欠落が床タスクを説明し、v4でも同種の欠落が見つかっている。得点差を教育形式や学習者特性へ帰属する前に、必要な基底値がmemoryへ残っているかを確認する必要がある。
+これは因果効果の確定ではなく、各タイプ1名の生データと実装を照合した機構仮説である。ただし、[v5の査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-25-self-review-v5/)でもYellow=7の欠落が床タスクを説明し、v4でも同種の欠落が見つかっている。得点差を教育形式や学習者特性へ帰属する前に、必要な基底値がmemoryへ残っているかを確認する必要がある。
 
 ## `order_confused`は、操作が成立していない可能性がある
 

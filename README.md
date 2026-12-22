@@ -45,7 +45,7 @@ pnpm dev
 pnpm test
 ```
 
-ローカル確認は `http://localhost:4321/experimental-commons` を使います。
+ローカル確認は `http://localhost:4321/` を使います。
 
 ## テストの実行
 

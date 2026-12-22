@@ -10,8 +10,8 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 
 export default defineConfig({
-  site: "https://kotowari-modoki.github.io/",
-  base: "/experimental-commons",
+  site: "https://experimental.geeknees.com/",
+  base: "/",
   markdown: {
     syntaxHighlight: {
       type: "shiki",
@@ -51,7 +51,7 @@ export default defineConfig({
           tag: "link",
           attrs: {
             rel: "sitemap",
-            href: "https://kotowari-modoki.github.io/experimental-commons/sitemap-index.xml",
+            href: "https://experimental.geeknees.com/sitemap-index.xml",
           },
         },
       ],

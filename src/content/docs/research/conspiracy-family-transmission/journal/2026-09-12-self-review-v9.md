@@ -138,9 +138,9 @@ v9では、既存の人間研究8本を比較用に整理し、そこから作�
 
 v9のセルフ査読は完了し、14件の所見すべてに処置を付けた。生成レポートには、信念変化の読み直し、介入前の低下、介入の不在、判定境界の根拠不足、未報告だった指標を追記した。数値表を全面的に作り直したわけではなく、開示したことで測定や設計の問題まで直ったわけでもない。
 
-[v8の査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)では、何を尋ねるかに加えて、どれくらい柔らかく尋ねるかが気になった。今回の感想はその続きにある。ただ、柔らかさだけを変えれば済むとも思えなくなった。感情に配慮することと、主張を認めることが、相手にどう区別されるかも見なければならない。
+[v8の査読](/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)では、何を尋ねるかに加えて、どれくらい柔らかく尋ねるかが気になった。今回の感想はその続きにある。ただ、柔らかさだけを変えれば済むとも思えなくなった。感情に配慮することと、主張を認めることが、相手にどう区別されるかも見なければならない。
 
-次に確かめたいのは、不安や孤独に応じながら、主張の中身には同意していないことも伝わる対話を、どう設計し、どう評価できるかという問いである。そのためにも、信念の自己申告、行動を変えるという宣言、その後に実際に示す行動を別々に追いたい。[過去の発話を与えた予備試行](/experimental-commons/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)で分けた、口調の模倣と行動の持続という問いにもつながる。
+次に確かめたいのは、不安や孤独に応じながら、主張の中身には同意していないことも伝わる対話を、どう設計し、どう評価できるかという問いである。そのためにも、信念の自己申告、行動を変えるという宣言、その後に実際に示す行動を別々に追いたい。[過去の発話を与えた予備試行](/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)で分けた、口調の模倣と行動の持続という問いにもつながる。
 
 これは次の実験仕様を確定したという記録ではない。入力と採点の修正、人間研究の出典・効果量の確認、行動の持続を観察する設計が残っている。人間の家族への有効な対応が分かったわけでもないため、この日誌は芽の段階（`seed`）とする。
 
@@ -149,5 +149,5 @@ v9のセルフ査読は完了し、14件の所見すべてに処置を付けた�
 - 著者によるv9実行時の考察（2026-07-08）
 - 著者によるv9セルフ査読と、信念・感情についての振り返り（2026-09-12）
 - [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
-- [v8のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)
-- [過去の発話を与えた6件の予備試行](/experimental-commons/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)
+- [v8のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)
+- [過去の発話を与えた6件の予備試行](/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)

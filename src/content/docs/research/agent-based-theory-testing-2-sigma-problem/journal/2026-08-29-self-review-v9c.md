@@ -54,7 +54,7 @@ ABOUTME: 37ポイント差の観測値と、討論効果として解釈できな
 
 # v9cを30分査読し、37ポイント差を討論の効果と読まない
 
-[v9bのセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-22-self-review-v9b/)では、共通講義後の理解が58%にとどまり、討論参加者には講義後の記憶データも渡っていなかった。その状態では、クラスサイズや発言責任の効果を判断できないと結論した。
+[v9bのセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-22-self-review-v9b/)では、共通講義後の理解が58%にとどまり、討論参加者には講義後の記憶データも渡っていなかった。その状態では、クラスサイズや発言責任の効果を判断できないと結論した。
 
 v9cは、「事前知識が足りなかったから、v9bでは発言責任の効果が見えなかったのではないか」という仮説を確かめるための実験だった。6,493字の固定講義を用意し、4種類の準備確認を追加した。全体で80%に届かなければ、前提知識が整っていないと判定する基準も導入した。
 
@@ -174,5 +174,5 @@ v9cのセルフ査読そのものは完了した。論文全体の監査、v9c2�
 - 著者によるv9cセルフ査読メモ（2026-08-29）
 - [geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem)
 - [Working paper and research artifact v1.0.0](https://doi.org/10.5281/zenodo.21186083)
-- [v9bのセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-22-self-review-v9b/)
-- [v8のセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)
+- [v9bのセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-22-self-review-v9b/)
+- [v8のセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)

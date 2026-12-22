@@ -70,10 +70,10 @@ Rubyは「プログラマーを幸せにする」ことを設計目標に掲げ�
 
 ## 開発日誌
 
-- [Rubyの「幸福」は人間のためのものだった DHHの基調講演と並べて読む](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-24-contrast-with-dhh-rails-world-2026/)
-- [価値の概念で測り直しても、言語差は消えた](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-23-phase3-results-and-publication/)
-- [「Rustが一番幸せ」に見えた結果から、仮説を立て直す](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)
-- [AIの「楽しさ」を測れる形にする 無料GPUでの試行と最初のつまずき](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-17-measuring-emotion-probes-poc/)
+- [Rubyの「幸福」は人間のためのものだった DHHの基調講演と並べて読む](/research/does-programming-language-affect-ai-happiness/journal/2026-10-24-contrast-with-dhh-rails-world-2026/)
+- [価値の概念で測り直しても、言語差は消えた](/research/does-programming-language-affect-ai-happiness/journal/2026-10-23-phase3-results-and-publication/)
+- [「Rustが一番幸せ」に見えた結果から、仮説を立て直す](/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)
+- [AIの「楽しさ」を測れる形にする 無料GPUでの試行と最初のつまずき](/research/does-programming-language-affect-ai-happiness/journal/2026-10-17-measuring-emotion-probes-poc/)
 
 ## 次に残っていること
 

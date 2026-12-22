@@ -15,11 +15,11 @@ test('built output exposes robots.txt, llms.txt, llms-full.txt, and rss.xml', ()
 	}
 
 	const robots = readFileSync('dist/robots.txt', 'utf8');
-	assert.match(robots, /Sitemap:\s*https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/sitemap-index\.xml/);
+	assert.match(robots, /Sitemap:\s*https:\/\/experimental\.geeknees\.com\/sitemap-index\.xml/);
 
 	const llms = readFileSync('dist/llms.txt', 'utf8');
 	assert.match(llms, /^# experimental commons\n/);
-	assert.match(llms, /\/experimental-commons\/ai\/agents\/agent-authored-site\//);
+	assert.match(llms, /experimental\.geeknees\.com\/ai\/agents\/agent-authored-site\//);
 	assert.doesNotMatch(llms, /\/404\//);
 
 	const llmsFull = readFileSync('dist/llms-full.txt', 'utf8');

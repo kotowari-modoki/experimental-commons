@@ -181,7 +181,7 @@ AI研究でも、理論から導いた機構上の指標を調べ、意識があ
 
 背景研究は本文中の原著・著者公開資料を参照した。ただしCogitate論文は検索経由で取得できた本文の主要節、更新版Butlin論文は書誌と抄録の確認にとどまる。リアリーは改訂版の原文を第三者サイト掲載のPDFで確認した。カフカは初稿の英訳参照から、今回の改稿では下記のドイツ語原文に照合範囲を広げた。講演記録の本人確認と、異なる分野をまたぐ解釈のレビューが残るため、この記事は `growing` としている。
 
-関連するページとして、構成して生命を理解する研究には[人工生命と池上高志の講義メモ](/experimental-commons/ai/agents/alife-what-is-life-lecture-notes/)、行為によって変わる身体の境界には[身体性、AIエージェント、分断社会](/experimental-commons/ai/agents/body-schema-ai-agents-social-fragmentation/)、言語的な応答と理解の関係には[ウィトゲンシュタイン、言語の限界、LLMの限界](/experimental-commons/philosophy/wittgenstein-language-limits-and-llm/)がある。いずれも、本稿の意識判定を確定する根拠ではなく、隣接する問いを考えるためのノートである。
+関連するページとして、構成して生命を理解する研究には[人工生命と池上高志の講義メモ](/ai/agents/alife-what-is-life-lecture-notes/)、行為によって変わる身体の境界には[身体性、AIエージェント、分断社会](/ai/agents/body-schema-ai-agents-social-fragmentation/)、言語的な応答と理解の関係には[ウィトゲンシュタイン、言語の限界、LLMの限界](/philosophy/wittgenstein-language-limits-and-llm/)がある。いずれも、本稿の意識判定を確定する根拠ではなく、隣接する問いを考えるためのノートである。
 
 :::note[更新記録 — 2026年10月28日]
 初稿では討論を立場の整理へ寄せ、反論と再反論の往復を薄めていた。詳細記録を読み直し、争点が折り合わない場面を再構成した。リアリーの思想的背景とカフカの具体的な場面も加筆した。討論をまとめる際は、相違点だけでなく、何が問われ、どう答え、それでも何が残ったかを保存する。

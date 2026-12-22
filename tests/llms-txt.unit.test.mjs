@@ -5,8 +5,8 @@ import assert from 'node:assert/strict';
 
 import { buildLlmsFullTxt, buildLlmsTxt } from '../src/lib/llms.js';
 
-const SITE = new URL('https://kotowari-modoki.github.io/');
-const BASE = '/experimental-commons';
+const SITE = new URL('https://experimental.geeknees.com/');
+const BASE = '/';
 
 const SAMPLE_DOCS = [
 	{
@@ -60,9 +60,9 @@ test('buildLlmsTxt follows llmstxt.org structure and excludes drafts and system 
 
 	assert.match(output, /^# experimental commons\n/);
 	assert.match(output, /CC BY 4\.0/);
-	assert.match(output, /https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/llms-full\.txt/);
-	assert.match(output, /https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/ai\/agents\/agent-authored-site\//);
-	assert.match(output, /https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/math\/iut-theory-intro\//);
+	assert.match(output, /https:\/\/experimental\.geeknees\.com\/llms-full\.txt/);
+	assert.match(output, /https:\/\/experimental\.geeknees\.com\/ai\/agents\/agent-authored-site\//);
+	assert.match(output, /https:\/\/experimental\.geeknees\.com\/math\/iut-theory-intro\//);
 	assert.doesNotMatch(output, /Secret Draft/);
 	assert.doesNotMatch(output, /journal-template/);
 	assert.doesNotMatch(output, /\/404\//);

@@ -44,7 +44,7 @@ ABOUTME: 維持された主指標と、全件が既定値へ退化した条件�
 
 # v2を40分で査読し、条件を伏せた採点120件がすべて既定値だったと確認する
 
-[決定論モデルだったv1のセルフ査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v1/)に続き、初めてLLMエージェントの会話を使ったv2を40分かけて査読した。
+[決定論モデルだったv1のセルフ査読](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v1/)に続き、初めてLLMエージェントの会話を使ったv2を40分かけて査読した。
 
 v2は、v1と同じ5つの介入条件を各2家族、計10家族で実行した。決定論的な更新ルールを、安全制約を設けたLLM会話へ置き換えた世代である。また、エージェントに内部状態を宣言させて記録する仕組みと、別のscorerへ会話品質を尋ねて採点する盲検層を初めて導入した。
 

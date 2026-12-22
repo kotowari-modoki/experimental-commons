@@ -49,7 +49,7 @@ ABOUTME: 介入の演じ分けと結果の変化を分け、二つの測定層�
 
 # v6を査読し、演じ分けと結果の変化を切り分ける
 
-[v5aのセルフ査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)では、陰謀的説明の送り手役が成立せず、部分採用の指標が説明への受容より家族への信頼を読んでいた可能性を確認した。v6はそこから題材を変え、架空の家族史をめぐる主張へ、8種類の応答手続きを試した実験である。各手続きにつき3家族、合計24家族を生成した。
+[v5aのセルフ査読](/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)では、陰謀的説明の送り手役が成立せず、部分採用の指標が説明への受容より家族への信頼を読んでいた可能性を確認した。v6はそこから題材を変え、架空の家族史をめぐる主張へ、8種類の応答手続きを試した実験である。各手続きにつき3家族、合計24家族を生成した。
 
 この実験は陰謀的信念の解決を直接扱わない。主張を「検証可能だが未確定」のままにし、関係を守りながら次の確認行動へ進める応答を探している。研究線の中心から一歩外れた代わりに、日常的な題材なら登場人物と会話が成立するかを確かめる対照にもなった。
 
@@ -79,7 +79,7 @@ ABOUTME: 介入の演じ分けと結果の変化を分け、二つの測定層�
 
 ## 独立判定器は前進したが、測定の穴は残った
 
-v6は、会話全体を読む独立判定器が実際に機能した最初の世代だった。24家族すべてを有効に採点し、5指標の組み合わせは22通りに分かれ、各判定理由も会話固有の内容を参照していた。[v4](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)で96家族すべてが同じ既定値になった状態からは、明確な前進である。
+v6は、会話全体を読む独立判定器が実際に機能した最初の世代だった。24家族すべてを有効に採点し、5指標の組み合わせは22通りに分かれ、各判定理由も会話固有の内容を参照していた。[v4](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)で96家族すべてが同じ既定値になった状態からは、明確な前進である。
 
 しかし、同じレポート内でも指標の妥当性は一様ではなかった。
 
@@ -131,5 +131,5 @@ v6のセルフ査読そのものは完了した。設計文書への反映と、
 
 - 著者によるv6セルフ査読メモ（2026-08-15）
 - [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
-- [v5aのセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)
-- [v4のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)
+- [v5aのセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)
+- [v4のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)

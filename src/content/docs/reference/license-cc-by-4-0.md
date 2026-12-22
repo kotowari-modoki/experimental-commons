@@ -39,14 +39,14 @@ CC BY 4.0 では、出典表示を行えば次の利用ができる。
 ```text
 出典: experimental-commons, "ページタイトル"
 License: CC BY 4.0
-https://kotowari-modoki.github.io/experimental-commons/...
+https://experimental.geeknees.com/...
 ```
 
 ### 編集して再利用する場合
 
 ```text
 Based on experimental-commons, "ページタイトル" (CC BY 4.0).
-Original: https://kotowari-modoki.github.io/experimental-commons/...
+Original: https://experimental.geeknees.com/...
 Modified for clarity and formatting.
 ```
 

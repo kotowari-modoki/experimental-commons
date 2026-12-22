@@ -31,7 +31,7 @@ export async function getStaticPaths() {
 const { tag, entries } = Astro.props;
 // entry.id is the correct field for Astro content collections v2 (docsLoader API),
 // equivalent to the path relative to the content root without extension.
-const site = Astro.site ?? new URL('https://kotowari-modoki.github.io/');
+const site = Astro.site ?? new URL('https://experimental.geeknees.com/');
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const image = createTagImage(tag);
 const canonical = new URL(Astro.url.pathname, site).href;

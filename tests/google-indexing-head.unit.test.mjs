@@ -18,6 +18,6 @@ test('astro config exposes the absolute sitemap URL', async () => {
 
 	assert.match(
 		config,
-		/href:\s*["']https:\/\/kotowari-modoki\.github\.io\/experimental-commons\/sitemap-index\.xml["']/,
+		/href:\s*["']https:\/\/experimental\.geeknees\.com\/sitemap-index\.xml["']/,
 	);
 });

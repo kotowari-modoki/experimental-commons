@@ -90,7 +90,7 @@ v8を実行した時点の考察は、結果をかなり率直に記録してい
 
 ## 測定器は前進していたが、1件を見逃していた
 
-[v7のセルフ査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)では、盲検判定の値がほとんど同じ場所へ集まり、条件差を細かく見分けられなかった。v8では、10項目の値が項目ごとに6通りから12通りへ分かれた。少なくとも、数値の細かさは前進していた。
+[v7のセルフ査読](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)では、盲検判定の値がほとんど同じ場所へ集まり、条件差を細かく見分けられなかった。v8では、10項目の値が項目ごとに6通りから12通りへ分かれた。少なくとも、数値の細かさは前進していた。
 
 人間の読みとも重なった。私は各条件から1家族ずつ、合計7家族を盲検で読み、7家族すべてに異なる特徴を付けた。条件を開示して照合すると、4件は意図した応答と強く一致し、2件は部分的に一致し、1件は一致しなかった。
 
@@ -159,6 +159,6 @@ v8のセルフ査読そのものは完了した。8件の所見には処置を�
 - 著者によるv8セルフ査読メモ（2026-08-29）
 - 著者による当日の作業リズムについての振り返り（2026-08-29）
 - [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
-- [v7のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)
-- [v6のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)
-- [v4のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)
+- [v7のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)
+- [v6のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)
+- [v4のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)

@@ -15,7 +15,7 @@ tags:
 
 # AIエージェント時代の学習空間
 
-このページは、[身体性、AIエージェント、分断社会](/experimental-commons/ai/agents/body-schema-ai-agents-social-fragmentation/) の続編です。
+このページは、[身体性、AIエージェント、分断社会](/ai/agents/body-schema-ai-agents-social-fragmentation/) の続編です。
 
 前の記事では、道具は握られたから身体になるのではなく、行為、観測、失敗、修正のループに入ったとき身体図式に取り込まれる、と整理しました。AIエージェントも同じで、単にツールを持つだけではなく、世界に作用し、結果から反証される構造を持ってはじめて「身体」のように機能します。
 

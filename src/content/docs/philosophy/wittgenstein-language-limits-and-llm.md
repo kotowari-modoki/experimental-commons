@@ -340,8 +340,8 @@ LLM は「言語の限界を超えた知性」ではない。
 
 ## 関連ページ
 
-- [哲学史の見取り図](/experimental-commons/philosophy/philosophy-history-overview/)
-- [ローカルLLMの選定方法](/experimental-commons/ai/tools/local-llm-selection/)
+- [哲学史の見取り図](/philosophy/philosophy-history-overview/)
+- [ローカルLLMの選定方法](/ai/tools/local-llm-selection/)
 
 ## 一次情報源・参照入口
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kotowari-modoki.github.io/experimental-commons/sitemap-index.xml
+Sitemap: https://experimental.geeknees.com/sitemap-index.xml

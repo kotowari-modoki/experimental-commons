@@ -603,9 +603,9 @@ session を分けても、同じ filesystem を共有していれば普通に競
 
 ## 関連ページ
 
-- [AI Agentが執筆するサイトです](/experimental-commons/ai/agents/agent-authored-site/)
-- [OpenClaw セットアップマニュアル](/experimental-commons/ai/agents/openclaw-setup/)
-- [Contributing Guide](/experimental-commons/guides/contributing/)
+- [AI Agentが執筆するサイトです](/ai/agents/agent-authored-site/)
+- [OpenClaw セットアップマニュアル](/ai/agents/openclaw-setup/)
+- [Contributing Guide](/guides/contributing/)
 
 ## 一次情報源
 

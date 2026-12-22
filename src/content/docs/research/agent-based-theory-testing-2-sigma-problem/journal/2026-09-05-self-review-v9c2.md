@@ -54,7 +54,7 @@ ABOUTME: 実効した修正と、準備確認の重複、効果なしとは言�
 
 # v9c2を25分査読し、修正後の10ポイント差を「効果なし」と読まない
 
-[v9cのセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)では、討論へ参加する学習者役に講義後の記憶データが渡っておらず、各条件の独立した討論も1本しかないと分かった。準備確認も69.1%で基準に届かず、講座のみ条件には追加の学習時間がなかった。その状態で見えた37.5ポイント差を、討論やクラスサイズの効果とは読まないと判断した。
+[v9cのセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)では、討論へ参加する学習者役に講義後の記憶データが渡っておらず、各条件の独立した討論も1本しかないと分かった。準備確認も69.1%で基準に届かず、講座のみ条件には追加の学習時間がなかった。その状態で見えた37.5ポイント差を、討論やクラスサイズの効果とは読まないと判断した。
 
 v9c2は、教育条件以外の違いが結果に混ざる問題（交絡）のうち、再実行が必要な項目へ修正を入れ、同じ問いを改めて調べた実験である。全フェーズで大規模言語モデル（LLM）`claude-sonnet-4-6` を使い、154人の学習者役を生成した。
 
@@ -99,7 +99,7 @@ v9c2は、教育条件以外の違いが結果に混ざる問題（交絡）の�
 
 これは、重複だけで90.3%になったと証明するものではない。講義にない2問も85%まで上がっており、最終評価には準備確認と同じ入力は出てこない。それでも、論文にある「学習者が必要な前提知識を本当に保持した状態で比べられた」という強い表現は、そのまま維持できない。少なくとも2問については、規則を別の問題へ適用できたのではなく、講義に載っていた答えを再生できた可能性が残る。
 
-この重複は[v7a・v7bのセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)から持ち越していた所見であり、今回の中心課題になった。分析文書だけで閉じず、論文と監査の文面を確認してから処置を決める。
+この重複は[v7a・v7bのセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)から持ち越していた所見であり、今回の中心課題になった。分析文書だけで閉じず、論文と監査の文面を確認してから処置を決める。
 
 ## 条件間は10ポイント、学習者タイプ間は38ポイントだった
 
@@ -170,5 +170,5 @@ v9c2のセルフ査読は完了したが、二つの重い所見は論文へ持�
 - 著者によるv9c2セルフ査読メモ（2026-09-05）
 - [geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem)
 - [Working paper and research artifact v1.0.0](https://doi.org/10.5281/zenodo.21186083)
-- [v9cのセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)
-- [v7a・v7bのセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)
+- [v9cのセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)
+- [v7a・v7bのセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)

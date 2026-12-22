@@ -104,4 +104,4 @@ ABOUTME: AIによる確認の限界と、一件のデータ紛失を含む再現
 
 ## 関連する開発日誌
 
-- [7世代の負の結果から、交絡を監査するまで](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-04-seven-generation-negative-result/)
+- [7世代の負の結果から、交絡を監査するまで](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-04-seven-generation-negative-result/)

@@ -43,7 +43,7 @@ ABOUTME: 事前登録した結論、後から足した確認、データ欠落�
 
 # 価値の概念で測り直しても、言語差は消えた
 
-[前回の日誌](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)で固定した計画に沿って、10月21日から23日にかけて第3段階（Phase 3）を実行しました。
+[前回の日誌](/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)で固定した計画に沿って、10月21日から23日にかけて第3段階（Phase 3）を実行しました。
 この日誌は、その結果と、結論をZenn記事として公開するまでの記録です。
 
 ## この記事で使う用語

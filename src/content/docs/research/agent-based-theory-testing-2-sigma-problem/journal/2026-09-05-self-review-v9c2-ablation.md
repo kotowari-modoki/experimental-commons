@@ -57,7 +57,7 @@ ABOUTME: 25ポイント差を単一要因へ帰属できない理由と、L6の�
 
 # 反復数だけ戻した実験を20分査読し、25ポイント差とL6採点経路を問い直す
 
-[v9c2のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)では、各討論条件を独立に5本生成すると、教育条件間の最大差が約10ポイントになった。一つ前のv9cは各条件1本の討論で、最大差は37.5ポイントだった。そこで、v9c2のほかの修正を残したまま、独立討論だけを各条件1本へ戻す切り分け実験を行っていた。
+[v9c2のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)では、各討論条件を独立に5本生成すると、教育条件間の最大差が約10ポイントになった。一つ前のv9cは各条件1本の討論で、最大差は37.5ポイントだった。そこで、v9c2のほかの修正を残したまま、独立討論だけを各条件1本へ戻す切り分け実験を行っていた。
 
 結果の最大差は25ポイントだった。37.5ポイントと約10ポイントの中間なので、討論を複数生成して平均することが差の縮小へ関係したようにも見える。しかし、この実行では学習前提を確かめる準備確認も53%まで低下していた。戻したつもりの要因は一つでも、比較時に動いた要因は一つではない。私はこの25ポイントを、独立討論数だけの効果とは読まない。
 
@@ -173,7 +173,7 @@ L6は主要得点から外れているため、この不具合で25ポイント�
 
 分析文書はこれらの表を根拠にしていないため、25ポイント差と準備確認53%の記述には影響しない。それでも、生成レポートを外部へ一次資料として示すなら、対象外の列と古い判定を注記する必要がある。DBがないので、表示を直して同じ実行から再生成することもできない。
 
-高い確信を示した誤答率について、今回の15%は生成レポートと一致した。一方、分析文書が比較対象を「v9cの15%」とした箇所は、[v9c2のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)で確認したv9c本番の実測12.9%と食い違う。今回の値そのものと、過去世代の比較値を分け、後者を12.9%（整数表示なら13%）へそろえる必要がある。
+高い確信を示した誤答率について、今回の15%は生成レポートと一致した。一方、分析文書が比較対象を「v9cの15%」とした箇所は、[v9c2のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)で確認したv9c本番の実測12.9%と食い違う。今回の値そのものと、過去世代の比較値を分け、後者を12.9%（整数表示なら13%）へそろえる必要がある。
 
 ## 査読を終えて残した判断
 
@@ -197,6 +197,6 @@ L6は主要得点から外れているため、この不具合で25ポイント�
 - 著者によるv9c2切り分け実験のセルフ査読メモ（2026-09-05。冒頭日付は要確認）
 - [geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem)
 - [Working paper and research artifact v1.0.0](https://doi.org/10.5281/zenodo.21186083)
-- [v9c2のセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)
-- [v9cのセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)
-- [v8のセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)
+- [v9c2のセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)
+- [v9cのセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)
+- [v8のセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)
