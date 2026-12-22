@@ -74,7 +74,7 @@ ABOUTME: 個別の修正が済んだことと、論文本体の査読・全体�
 
 ## 同じ4人でも、会話は1本・2本・4本だった
 
-[v8のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)から持ち越していたのが、会話数の分母に共通講義が混ざる問題だった。
+[v8のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)から持ち越していたのが、会話数の分母に共通講義が混ざる問題だった。
 
 元の監査表は、全体討論、少人数討論、個別指導の3条件を、いずれも「部分的な疑似反復」としていた。私は集計スクリプトを再実行し、監査表と同じ数値が出ることを確認した。その後、何を数えているかを実装とデータへ戻って調べた。
 
@@ -94,13 +94,13 @@ ABOUTME: 個別の修正が済んだことと、論文本体の査読・全体�
 
 ## 是正した世代が、監査表に載っていなかった
 
-もう一つ大きかったのは、監査表がv9cで止まっていたことだ。[v9c2](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)は、それまでに見つけた問題を是正するために実行した世代なのに、その結果が入っていなかった。
+もう一つ大きかったのは、監査表がv9cで止まっていたことだ。[v9c2](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)は、それまでに見つけた問題を是正するために実行した世代なのに、その結果が入っていなかった。
 
 古い表だけを読むと、どの世代も同じ会話を複数人に共有したまま終わったように見える。実際には、v9c2の4つの討論条件では、異なる会話が各5本あることを監査時の再実行で確認できた。
 
 そこで、v9c2を実行の対応表、会話数の表、学習者・教師役の構成表、まとめへ追加した。討論の疑似反復については、是正されたことが読み取れるようにした。ただし、これは討論条件についての修正であり、学習量の非対称や講座＋自己省察条件の反復不足まで解消したという意味ではない。
 
-[独立討論を1本へ戻した切り分け実験](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)も、対応表と会話数の表へ追記した。こちらは元のデータベースが失われているため、保存された実行結果レポートからの転記であり、元データから再計算できたv9c2とは根拠の強さが違う。
+[独立討論を1本へ戻した切り分け実験](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)も、対応表と会話数の表へ追記した。こちらは元のデータベースが失われているため、保存された実行結果レポートからの転記であり、元データから再計算できたv9c2とは根拠の強さが違う。
 
 実験を直したら、その結果を監査表にも戻す。今回の訂正で、これも是正作業の一部だと分かった。問題を見逃さないことに加えて、直した問題を古いまま残さないことも必要だった。
 
@@ -134,7 +134,7 @@ v5とv6の学習者プロファイルは、監査表では5種類とされてい
 
 ## 最後の通読では、訂正が全体へ届いているかを見る
 
-日誌化にあたって記録を照合すると、[前回訂正した最大差の両端](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)についても、古い要約が残っていた。v9c2の最大差は8人討論と4人討論の10.5ポイントであり、v9cや切り分け実験と同じ2人討論と講座条件の組み合わせではない。この点も全体を読むときに照合する必要がある。
+日誌化にあたって記録を照合すると、[前回訂正した最大差の両端](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)についても、古い要約が残っていた。v9c2の最大差は8人討論と4人討論の10.5ポイントであり、v9cや切り分け実験と同じ2人討論と講座条件の組み合わせではない。この点も全体を読むときに照合する必要がある。
 
 個別の訂正が済んでいても、その訂正が研究全体の説明へ届いたとは限らない。今回、監査表に是正後の世代が載っていなかったことも、その一つだった。
 
@@ -151,6 +151,6 @@ v5とv6の学習者プロファイルは、監査表では5種類とされてい
 - 著者による世代横断監査のセルフ査読と訂正・持ち越し事項の記録（2026-09-12）
 - 著者による全体通読を前にした振り返り（2026-09-12）
 - [geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem)
-- [v8のセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)
-- [v9c2のセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)
-- [独立討論を1本へ戻した切り分け実験の査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)
+- [v8のセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)
+- [v9c2のセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)
+- [独立討論を1本へ戻した切り分け実験の査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)

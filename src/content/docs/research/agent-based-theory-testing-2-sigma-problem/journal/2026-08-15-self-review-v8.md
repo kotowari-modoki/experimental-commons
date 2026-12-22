@@ -49,7 +49,7 @@ ABOUTME: 自由記述の採点不良と、条件ごとに異なる独立した�
 
 # v8を50分査読し、自由記述0%と「4人分」の独立性を問い直す
 
-[v7a・v7bのセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)では、観測された得点は再現できても、強制的なやり取りや手順を混乱する学習者役が意図どおり成立していないと分かった。v8では設計を反転学習へ変え、全条件が先に同じ役割の前提講義と理解確認を受けた後、最後の対話形式だけを変えている。講義文面と長さが条件間で同一だったわけではない。
+[v7a・v7bのセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)では、観測された得点は再現できても、強制的なやり取りや手順を混乱する学習者役が意図どおり成立していないと分かった。v8では設計を反転学習へ変え、全条件が先に同じ役割の前提講義と理解確認を受けた後、最後の対話形式だけを変えている。講義文面と長さが条件間で同一だったわけではない。
 
 比べたのは、追加対話なし、全体討論、小グループ討論、1対1の補修指導の4条件である。各条件に4人の学習者役を置き、1人10問へ答えた。問いは、前提知識をそろえた後なら、討論と1対1のどちらが学習を支えるかだった。
 
@@ -149,4 +149,4 @@ v8の分析文書では、次の3点を修正した。
 - 著者によるv8セルフ査読メモ（2026-08-15）
 - [geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem)
 - [Working paper and research artifact v1.0.0](https://doi.org/10.5281/zenodo.21186083)
-- [v7a・v7bのセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)
+- [v7a・v7bのセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)

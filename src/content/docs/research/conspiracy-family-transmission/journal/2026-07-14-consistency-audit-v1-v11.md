@@ -125,8 +125,8 @@ C は設計時に想定した表の構成と、実際に出力された表がず
 
 ## 関連する開発日誌
 
-- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
-- [第3弾に陰謀論を選んだ理由](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-13-why-conspiracy-theory/)
+- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
+- [第3弾に陰謀論を選んだ理由](/research/conspiracy-family-transmission/journal/2026-07-13-why-conspiracy-theory/)
 
 ## 一次情報源
 

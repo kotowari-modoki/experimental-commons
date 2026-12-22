@@ -15,7 +15,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
 export const GET: APIRoute = async ({ props, site }) => {
 	const body = formatDocMarkdown(
 		props.entry as CorpusDoc,
-		site ?? 'https://kotowari-modoki.github.io/',
+		site ?? 'https://experimental.geeknees.com/',
 		import.meta.env.BASE_URL,
 	);
 	return new Response(body, {

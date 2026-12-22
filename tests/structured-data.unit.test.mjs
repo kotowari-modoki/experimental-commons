@@ -10,8 +10,8 @@ import {
 	serializeJsonLd,
 } from '../src/lib/structured-data.js';
 
-const SITE = new URL('https://kotowari-modoki.github.io/');
-const BASE = '/experimental-commons';
+const SITE = new URL('https://experimental.geeknees.com/');
+const BASE = '/';
 
 test('buildDocJsonLd emits WebSite and Organization graph for the home page', () => {
 	const jsonLd = buildDocJsonLd({
@@ -25,7 +25,7 @@ test('buildDocJsonLd emits WebSite and Organization graph for the home page', ()
 				tags: ['docs'],
 			},
 		},
-		url: 'https://kotowari-modoki.github.io/experimental-commons/',
+		url: 'https://experimental.geeknees.com/',
 		site: SITE,
 		base: BASE,
 	});
@@ -35,7 +35,7 @@ test('buildDocJsonLd emits WebSite and Organization graph for the home page', ()
 	const website = jsonLd['@graph'].find((node) => node['@type'] === 'WebSite');
 	const org = jsonLd['@graph'].find((node) => node['@type'] === 'Organization');
 	assert.equal(website.name, 'experimental commons');
-	assert.equal(website.url, 'https://kotowari-modoki.github.io/experimental-commons/');
+	assert.equal(website.url, 'https://experimental.geeknees.com/');
 	assert.equal(website.license, 'https://creativecommons.org/licenses/by/4.0/');
 	assert.deepEqual(org.sameAs, ['https://github.com/kotowari-modoki/experimental-commons']);
 });
@@ -46,7 +46,7 @@ test('buildDocJsonLd returns null for the 404 page', () => {
 			id: '404',
 			data: { title: '404', date: new Date('2026-03-28T00:00:00.000Z'), status: 'seed' },
 		},
-		url: 'https://kotowari-modoki.github.io/experimental-commons/404/',
+		url: 'https://experimental.geeknees.com/404/',
 		site: SITE,
 		base: BASE,
 	});
@@ -75,10 +75,10 @@ test('buildDocJsonLd emits Article, citations, and BreadcrumbList for content pa
 				},
 			},
 		},
-		url: 'https://kotowari-modoki.github.io/experimental-commons/ai/agents/agent-authored-site/',
+		url: 'https://experimental.geeknees.com/ai/agents/agent-authored-site/',
 		site: SITE,
 		base: BASE,
-		imageUrl: 'https://kotowari-modoki.github.io/experimental-commons/og/test.png',
+		imageUrl: 'https://experimental.geeknees.com/og/test.png',
 	});
 
 	const article = jsonLd['@graph'].find((node) => node['@type'] === 'Article');
@@ -87,7 +87,7 @@ test('buildDocJsonLd emits Article, citations, and BreadcrumbList for content pa
 	assert.equal(article.headline, 'AI Agentが執筆するサイトです');
 	assert.equal(article.datePublished, '2026-03-29');
 	assert.equal(article.dateModified, '2026-03-29');
-	assert.equal(article.image, 'https://kotowari-modoki.github.io/experimental-commons/og/test.png');
+	assert.equal(article.image, 'https://experimental.geeknees.com/og/test.png');
 	assert.deepEqual(article.keywords, ['ai-agents', 'editorial-policy']);
 	assert.deepEqual(article.citation, [
 		'https://example.com/spec',
@@ -108,7 +108,7 @@ test('buildTagJsonLd emits CollectionPage and BreadcrumbList for tag index pages
 			{ id: 'ai/agents/a', data: { title: 'Article A' } },
 			{ id: 'ai/agents/b', data: { title: 'Article B' } },
 		],
-		url: 'https://kotowari-modoki.github.io/experimental-commons/tags/ai-agents/',
+		url: 'https://experimental.geeknees.com/tags/ai-agents/',
 		site: SITE,
 		base: BASE,
 	});
@@ -120,7 +120,7 @@ test('buildTagJsonLd emits CollectionPage and BreadcrumbList for tag index pages
 	assert.equal(page.mainEntity.numberOfItems, 2);
 	assert.equal(
 		page.mainEntity.itemListElement[0].url,
-		'https://kotowari-modoki.github.io/experimental-commons/ai/agents/a/',
+		'https://experimental.geeknees.com/ai/agents/a/',
 	);
 	assert.equal(breadcrumb.itemListElement.length, 2);
 	assert.equal(breadcrumb.itemListElement[1].name, '#ai-agents');

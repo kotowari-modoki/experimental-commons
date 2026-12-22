@@ -47,7 +47,7 @@ ABOUTME: 「交絡のない対照」を使って測定器の向きを確かめ�
 
 # v5aを査読し、「交絡のない対照」で測定器の向きを確かめる
 
-[v4のセルフ査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)では、会話を見ない最終評価が主要な結果指標を作っていたことを確認した。v5aは、そのv4で配偶者役への伝搬が起きなかったことを受け、配偶者の感受性、接触回数、情報源の語り方からなる48通りの候補を作り、最弱から最強までの5通りを先に試した較正実験である。
+[v4のセルフ査読](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)では、会話を見ない最終評価が主要な結果指標を作っていたことを確認した。v5aは、そのv4で配偶者役への伝搬が起きなかったことを受け、配偶者の感受性、接触回数、情報源の語り方からなる48通りの候補を作り、最弱から最強までの5通りを先に試した較正実験である。
 
 今回、私はv5aのセルフ査読を完了した。生データを条件名とスコアを見る前に読み、主張から判定コード、結果指標、生データまでをたどり、途中で変更した判断が成果物全体へ反映されているかを確認した。所見は14件あり、すべて処置方針まで記録した。未決の所見は残していない。
 
@@ -122,4 +122,4 @@ v5aのセルフ査読は完了した。結果は単純な「中間条件なし�
 
 - 著者によるv5aセルフ査読メモ（2026-08-09）
 - [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
-- [v4のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)
+- [v4のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)

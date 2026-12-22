@@ -50,7 +50,7 @@ ABOUTME: 討論参加者への記憶データの渡し忘れ、独立反復の�
 
 # v9bを45分査読し、ルールを持たない討論をクラスサイズ効果と読まない
 
-[v8のセルフ査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)では、反転学習後の4条件を比べ、条件別順位そのものは再現できた。一方、自由記述0%は採点不良で、最高得点の全体討論を支えた独立した討論は1本しかなかった。
+[v8のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)では、反転学習後の4条件を比べ、条件別順位そのものは再現できた。一方、自由記述0%は採点不良で、最高得点の全体討論を支えた独立した討論は1本しかなかった。
 
 v9bは、その次にクラスサイズを動かした実験である。全員が共通講義と理解確認を受けた後、追加討論なし、2人、4人、8人、16人の5条件へ分かれた。討論条件では、誰が発言するかを指名する度合いも変えた。合計34人の学習者役が、各自10問へ答えている。
 
@@ -119,7 +119,7 @@ v9bには、一定点に届かなければ先へ進まない仕組みがない�
 
 ## 後から書かれた注記と、前世代の訂正を先に探す
 
-v9bの分析文書は、v8より講義が短かったことを、得点低下の主因として挙げていた。しかし、比較に使ったv8の講義長は[v8の査読](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)で誤りと確認済みだった。実測ではv8の最長が12,300字、v9bが11,094字で、ほぼ同じ範囲にある。講義長による説明を撤回し、理解確認58%との対応へ読み替えた。
+v9bの分析文書は、v8より講義が短かったことを、得点低下の主因として挙げていた。しかし、比較に使ったv8の講義長は[v8の査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)で誤りと確認済みだった。実測ではv8の最長が12,300字、v9bが11,094字で、ほぼ同じ範囲にある。講義長による説明を撤回し、理解確認58%との対応へ読み替えた。
 
 この修正で、世代間比較の表は参照先の訂正を自動では引き継がないと改めて分かった。さらに、最初の分析から数日後に方法論注記が追加され、主結論の解釈可能性を否定している場合もある。世代を査読するときは、主分析だけでなく、後から追加された注記の有無と日付を先に確認する必要がある。
 
@@ -143,4 +143,4 @@ v9bのセルフ査読は完了した。分析文書内の矛盾とv8から伝播
 - 著者によるv9bセルフ査読メモ（2026-08-22）
 - [geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem)
 - [Working paper and research artifact v1.0.0](https://doi.org/10.5281/zenodo.21186083)
-- [v8のセルフ査読日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)
+- [v8のセルフ査読日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)

@@ -40,7 +40,7 @@ ABOUTME: 身近な経験の影響を残しつつ、関係者のプライバシ�
 
 # 第3弾に陰謀論を選んだ理由
 
-第2弾の[`Agent-Based-Theory-Testing-2-Sigma-Problem`](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/)では、自分の仕事の中でも大きな位置を占める教育を扱いました。
+第2弾の[`Agent-Based-Theory-Testing-2-Sigma-Problem`](/research/agent-based-theory-testing-2-sigma-problem/)では、自分の仕事の中でも大きな位置を占める教育を扱いました。
 
 研究を終えたあと、次も同じくらい真剣になれるテーマを選べるだろうか、と考えました。教育にはまだ調べたいことがあります。ただ、第3弾も教育にすると、同じ場所を続けて掘ることになります。少し違う方向へ進みたい気持ちがありました。
 
@@ -108,4 +108,4 @@ ABOUTME: 身近な経験の影響を残しつつ、関係者のプライバシ�
 
 ## 関連する開発日誌
 
-- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
+- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)

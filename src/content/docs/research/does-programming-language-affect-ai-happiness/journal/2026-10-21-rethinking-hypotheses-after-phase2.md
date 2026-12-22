@@ -45,7 +45,7 @@ ABOUTME: 見かけの言語差の疑い方、取り下げた前提、価値概�
 
 # 「Rustが一番幸せ」に見えた結果から、仮説を立て直す
 
-[前回の日誌](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-17-measuring-emotion-probes-poc/)で設計を固めた本実験（Phase 2）を、10月17日から20日にかけて回しました。
+[前回の日誌](/research/does-programming-language-affect-ai-happiness/journal/2026-10-17-measuring-emotion-probes-poc/)で設計を固めた本実験（Phase 2）を、10月17日から20日にかけて回しました。
 この日誌は、その結果と、結果を受けて10月21日に仮説を立て直した経緯の記録です。
 
 ## この記事で使う用語

@@ -59,7 +59,7 @@ ABOUTME: Teal型の協調原理とPoCの成果、今後の改善余地を区別�
 
 ## 開発日誌
 
-- [第一弾のソロ研究を6日間で形にする](/experimental-commons/research/decentralized-multi-agent/journal/2026-05-05-first-solo-research/)
+- [第一弾のソロ研究を6日間で形にする](/research/decentralized-multi-agent/journal/2026-05-05-first-solo-research/)
 
 この日誌では、ソロ研究、非階層型エージェント、AI主体の論文執筆を同時に試した動機と、公開までの経緯を振り返ります。
 

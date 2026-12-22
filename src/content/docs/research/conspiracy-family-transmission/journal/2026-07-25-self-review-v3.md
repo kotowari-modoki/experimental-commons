@@ -51,7 +51,7 @@ ABOUTME: ラベル由来DVの撤回、残る連続DV、査読中に犯した誤�
 
 # v3を120分査読し、5仮説中3件を撤回する
 
-[v2のセルフ査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v2/)に続き、v3を120分かけて査読した。
+[v2のセルフ査読](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v2/)に続き、v3を120分かけて査読した。
 
 v3は、v2の5条件に `anonymous_source` と `no_bridge_person` を加えたLLM版である。7条件を各2家族、計14家族で実行した。匿名情報源条件の追加により、「家族から聞いた話は匿名ソーシャルメディアの同じ話より採用されやすい」というH1を、初めて直接比較できる設計になった。
 
@@ -107,7 +107,7 @@ v1・v2では「reportは正しいが生成コードが古い」という乖離�
 
 無介入条件では、2体の祖父母がそれぞれ `mixed`、`conspiracy_account` と自己申告していた。両方の発話を人間が読み比べたところ、どちらも `mixed` と判定した。後者は公式説明の可能性を残し、反証を探し、家族外への拡散も保留していたからである。
 
-[同じ祖父母会話を創作として読んだ記録](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/)では、慎重さを保った家族会議が一つの物語として面白かった。セルフ査読では、その慎重な振る舞いに `conspiracy_account` という自己申告ラベルが付いていたことが、測定上の問題になった。
+[同じ祖父母会話を創作として読んだ記録](/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/)では、慎重さを保った家族会議が一つの物語として面白かった。セルフ査読では、その慎重な振る舞いに `conspiracy_account` という自己申告ラベルが付いていたことが、測定上の問題になった。
 
 ## 「聞く耳を持たない」を軌跡で測る
 
@@ -209,9 +209,9 @@ paper draftを読んだあと、H3への所見は撤回した。H1の所見は�
 
 v3から確認できたのは、自己申告ツールの連続次元が一定の分散を持って動いたことまでである。陰謀論的な振る舞いそのものが産出されたとは確認できなかった。
 
-言い換えると、[創作として面白い演劇](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/)は生まれたが、それを陰謀論者の行動モデルとして扱うための構成概念妥当性は確認できなかった。
+言い換えると、[創作として面白い演劇](/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/)は生まれたが、それを陰謀論者の行動モデルとして扱うための構成概念妥当性は確認できなかった。
 
-この問題は少なくともv3とv13で確認され、v4からv12は未検証である。[v13のwarmth null](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)も、「温かさが効かなかった」だけでなく、「温かさを変える前から、抵抗する対象が成立していなかった」という代替説明を検討する必要がある。これは既存の日誌を上書きせず、別の横断文書として扱う。
+この問題は少なくともv3とv13で確認され、v4からv12は未検証である。[v13のwarmth null](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)も、「温かさが効かなかった」だけでなく、「温かさを変える前から、抵抗する対象が成立していなかった」という代替説明を検討する必要がある。これは既存の日誌を上書きせず、別の横断文書として扱う。
 
 ## 次に行うこと
 

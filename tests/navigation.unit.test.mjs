@@ -9,7 +9,7 @@ import {
 	selectRelatedDocs,
 } from '../src/lib/navigation.js';
 
-const BASE = '/experimental-commons';
+const BASE = '/';
 
 test('buildBreadcrumbs returns empty array for home and 404 pages', () => {
 	assert.deepEqual(buildBreadcrumbs({ id: '' }, BASE), []);
@@ -24,11 +24,11 @@ test('buildBreadcrumbs links parent research index and project page for journal 
 	);
 
 	assert.deepEqual(crumbs, [
-		{ label: 'Top', href: '/experimental-commons/' },
-		{ label: 'Research & Papers', href: '/experimental-commons/research/' },
+		{ label: 'Top', href: '/' },
+		{ label: 'Research & Papers', href: '/research/' },
 		{
 			label: 'conspiracy-family-transmission',
-			href: '/experimental-commons/research/conspiracy-family-transmission/',
+			href: '/research/conspiracy-family-transmission/',
 		},
 	]);
 });
@@ -37,8 +37,8 @@ test('buildBreadcrumbs links topic landing page for standard articles', () => {
 	const crumbs = buildBreadcrumbs({ id: 'ai/agents/openclaw-setup' }, BASE);
 
 	assert.deepEqual(crumbs, [
-		{ label: 'Top', href: '/experimental-commons/' },
-		{ label: 'AI & Agents', href: '/experimental-commons/topics/ai-agents/' },
+		{ label: 'Top', href: '/' },
+		{ label: 'AI & Agents', href: '/topics/ai-agents/' },
 	]);
 });
 

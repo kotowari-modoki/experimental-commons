@@ -48,7 +48,7 @@ ABOUTME: 操作が受け手へ届かなかったことと、結果を生む発�
 
 # v7を査読し、順序と用量の実験で出力制御の難しさに突き当たる
 
-[v6のセルフ査読](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)では、8種類の応答手続きの演じ分けは確認できた一方、その違いを主要な結果指標では検出できなかった。v7は、v6の構成要素を組み直し、**どちらの手続きを先に出すか**と、**いくつの手続きを重ねるか**を比べた実験である。非陰謀の家族史をめぐる同じ題材で、6条件を各3家族、合計18家族に試した。
+[v6のセルフ査読](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)では、8種類の応答手続きの演じ分けは確認できた一方、その違いを主要な結果指標では検出できなかった。v7は、v6の構成要素を組み直し、**どちらの手続きを先に出すか**と、**いくつの手続きを重ねるか**を比べた実験である。非陰謀の家族史をめぐる同じ題材で、6条件を各3家族、合計18家族に試した。
 
 今回、私は60分のセルフ査読を完了した。条件とスコアを伏せたまま介入と結果を読み、その後に仮説、測定コード、生成レポート、生データをたどった。所見は17件あり、すべて処置方針まで記録した。未決の所見は残していない。
 
@@ -120,4 +120,4 @@ v7のセルフ査読そのものは完了した。生成レポートには、差
 
 - 著者によるv7セルフ査読メモ（2026-08-22）
 - [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
-- [v6のセルフ査読日誌](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)
+- [v6のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)

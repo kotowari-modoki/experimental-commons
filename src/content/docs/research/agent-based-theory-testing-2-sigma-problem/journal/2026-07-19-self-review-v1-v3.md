@@ -47,7 +47,7 @@ ABOUTME: 確認できた主張、訂正した説明、査読作業の負荷と�
 
 # v1–v3を80分かけて査読し、天井効果の説明を直す
 
-[実行データを公開対象へ戻した](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-14-include-run-data-before-self-review/)あと、私はセルフ査読を始めた。最初の対象は、分析ドキュメントを持たないパイロット世代のv1からv3である。
+[実行データを公開対象へ戻した](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-14-include-run-data-before-self-review/)あと、私はセルフ査読を始めた。最初の対象は、分析ドキュメントを持たないパイロット世代のv1からv3である。
 
 査読には約80分かかった。実行runを対応づけ、論文や開発ログの主張をデータとコードへ戻って確かめる作業は、思った以上に集中力を求められた。結構大変だった一方で、当時の実装が何を測っていたのかを理解し直す勉強にもなった。
 
@@ -88,7 +88,7 @@ v1からv3までを「測定装置が成立するまでのパイロット世代�
 
 ## 訂正1：v1の天井は評価問題へのルール漏洩ではなかった
 
-[以前の日誌](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-04-seven-generation-negative-result/)では、v1とv2の天井をまとめて「評価プロンプトにルールが残っていたため」と説明していた。コードと実行データへ戻ると、この説明はv1には当てはまらなかった。
+[以前の日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-04-seven-generation-negative-result/)では、v1とv2の天井をまとめて「評価プロンプトにルールが残っていたため」と説明していた。コードと実行データへ戻ると、この説明はv1には当てはまらなかった。
 
 v1では、評価問題にもsolverのプロンプトにもルール全文は直接渡されていない。教師・チューターが授業を行うために受け取ったルールが、講義や対話を経て学習メモリへ入っていた。当時のメモリには語数制限もルール露出の制限もなかったため、ルールブックに近い内容をそのまま保持できた。solverは、そのメモリを使って全問正解していた。
 

@@ -6,7 +6,7 @@ import { buildRssXml } from '../lib/rss.js';
 
 export const GET: APIRoute = async ({ site }) => {
 	const docs = await getCollection('docs');
-	const xml = buildRssXml(docs, site ?? 'https://kotowari-modoki.github.io/', import.meta.env.BASE_URL);
+	const xml = buildRssXml(docs, site ?? 'https://experimental.geeknees.com/', import.meta.env.BASE_URL);
 	return new Response(xml, {
 		headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' },
 	});

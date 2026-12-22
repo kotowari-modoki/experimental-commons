@@ -196,7 +196,7 @@ curl http://127.0.0.1:8081/v1/chat/completions \
 
 ## 関連ページ
 
-- [ローカルLLMの選定方法](/experimental-commons/ai/tools/local-llm-selection/)
+- [ローカルLLMの選定方法](/ai/tools/local-llm-selection/)
 
 ## 一次情報源
 

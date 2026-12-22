@@ -59,7 +59,7 @@ ABOUTME: 世代ごとの対抗仮説、負の結果、交絡監査、今後の�
 
 この日誌は、まず研究のベースとなる過程を記録するものです。論文の自己査読はまだ終わっていません。自分で本文とコードを読み直した記録は、別の日に追加します。
 
-> **Update（2026-07-19）:** v1–v3のセルフ査読により、v1の天井原因とv3の`no_education`の数値に訂正が必要だと分かりました。このページには当時の理解を残し、訂正内容は[v1–v3を80分かけて査読し、天井効果の説明を直す](/experimental-commons/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-19-self-review-v1-v3/)に記録しています。
+> **Update（2026-07-19）:** v1–v3のセルフ査読により、v1の天井原因とv3の`no_education`の数値に訂正が必要だと分かりました。このページには当時の理解を残し、訂正内容は[v1–v3を80分かけて査読し、天井効果の説明を直す](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-19-self-review-v1-v3/)に記録しています。
 
 ## この記事で使う用語
 
@@ -74,7 +74,7 @@ ABOUTME: 世代ごとの対抗仮説、負の結果、交絡監査、今後の�
 
 ## 第2弾は、もう少し大きな研究にする
 
-第一弾の[`decentralized-multi-agent`](/experimental-commons/research/decentralized-multi-agent/journal/2026-05-05-first-solo-research/)で、着想からworking paper公開までの流れを一度経験しました。
+第一弾の[`decentralized-multi-agent`](/research/decentralized-multi-agent/journal/2026-05-05-first-solo-research/)で、着想からworking paper公開までの流れを一度経験しました。
 そこで第2弾は規模を広げ、自分が長く関心を持ってきた教育をテーマに選びました。
 
 焦点を当てたのは、Bloomの2シグマ問題です。1対1のマスタリー・チュータリングを受けた学習者は、通常の集団指導より約2標準偏差高い成績を示すという主張です。

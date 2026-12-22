@@ -6,7 +6,7 @@ import { buildLlmsFullTxt } from '../lib/llms.js';
 
 export const GET: APIRoute = async ({ site }) => {
 	const docs = await getCollection('docs');
-	const body = buildLlmsFullTxt(docs, site ?? 'https://kotowari-modoki.github.io/', import.meta.env.BASE_URL);
+	const body = buildLlmsFullTxt(docs, site ?? 'https://experimental.geeknees.com/', import.meta.env.BASE_URL);
 	return new Response(body, {
 		headers: { 'Content-Type': 'text/plain; charset=utf-8' },
 	});

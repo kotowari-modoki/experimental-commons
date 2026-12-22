@@ -122,6 +122,6 @@ Claude Sonnet 5を使い、与える文脈を3種類に分けた。それぞれ2
 
 - 著者による `gpt-6-astra` との壁打ちと6件の予備試行の報告（2026-09-05）
 - [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
-- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
-- [v13：温かさは変わったが、孤立関連指標は動かなかった](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)
-- [v7を査読し、順序と用量の実験で出力制御の難しさに突き当たる](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)
+- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
+- [v13：温かさは変わったが、孤立関連指標は動かなかった](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)
+- [v7を査読し、順序と用量の実験で出力制御の難しさに突き当たる](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)

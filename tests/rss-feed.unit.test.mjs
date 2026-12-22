@@ -5,8 +5,8 @@ import assert from 'node:assert/strict';
 
 import { buildRssXml } from '../src/lib/rss.js';
 
-const SITE = new URL('https://kotowari-modoki.github.io/');
-const BASE = '/experimental-commons';
+const SITE = new URL('https://experimental.geeknees.com/');
+const BASE = '/';
 
 test('buildRssXml generates valid RSS 2.0 items sorted by date descending and escapes XML', () => {
 	const xml = buildRssXml(

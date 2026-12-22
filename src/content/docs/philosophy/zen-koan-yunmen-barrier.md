@@ -102,7 +102,7 @@ tags:
 
 ## 関連ページ
 
-- [哲学史の見取り図](/experimental-commons/philosophy/philosophy-history-overview/)
+- [哲学史の見取り図](/philosophy/philosophy-history-overview/)
 
 ## 一次情報源への入口
 

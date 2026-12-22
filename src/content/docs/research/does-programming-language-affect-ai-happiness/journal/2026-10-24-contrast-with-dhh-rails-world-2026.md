@@ -50,7 +50,7 @@ ABOUTME: 「AIは人ではない」という研究者の解釈と、データが
 
 # Rubyの「幸福」は人間のためのものだった DHHの基調講演と並べて読む
 
-[前回の日誌](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-23-phase3-results-and-publication/)で結論を公開した後、この結果は、DHH（David Heinemeier Hansson）がRails World 2026で語ったことと対比すると面白い、と私は考えました。
+[前回の日誌](/research/does-programming-language-affect-ai-happiness/journal/2026-10-23-phase3-results-and-publication/)で結論を公開した後、この結果は、DHH（David Heinemeier Hansson）がRails World 2026で語ったことと対比すると面白い、と私は考えました。
 そこから出てきた私の解釈は、「AIは人ではないと言える」というものです。
 
 この日誌は、その対比と、解釈がデータからどこまで言えるかを分けて記録します。
@@ -150,7 +150,7 @@ Rubyが人間を楽しくさせる仕組み、つまり書きやすさ、美し�
 ただし、データが直接支えるのは、もっと狭い範囲です。
 
 - **言えること**: Qwen3-4Bの1つの層では、人間の幸福を設計目標にした言語を書いても、感情・価値概念の内部表現は他の言語と変わらなかった。言語の違いより、テストの成否のほうがずっと大きく効いていた
-- **言えないこと**: 人間の脳や心の中で同じ測定をして比べたわけではない。人間がRubyで実際に幸福になることも、この研究では前提にしていない（[前提を取り下げた経緯](/experimental-commons/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)）
+- **言えないこと**: 人間の脳や心の中で同じ測定をして比べたわけではない。人間がRubyで実際に幸福になることも、この研究では前提にしていない（[前提を取り下げた経緯](/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)）
 - **関係しないこと**: AIに主観的な感情や経験があるかどうか。この研究は内部表現の数値しか扱っていない
 
 そのため、この日誌では「AIは人ではない」を、「人間と同じ理由で言語に反応しているとは言えない」という意味に限って使います。

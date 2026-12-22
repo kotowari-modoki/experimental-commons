@@ -68,22 +68,22 @@ ABOUTME: 未公開研究の境界を守りながら、著者が公開を認め�
 
 ## 開発日誌
 
-- [v9を査読し、信念と感情が絡み合う対話の難しさを考える](/experimental-commons/research/conspiracy-family-transmission/journal/2026-09-12-self-review-v9/)
-- [過去の発話を与えても、「送らないで」を押し切る振る舞いは再現しなかった](/experimental-commons/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)
-- [v8を査読し、予想外の結果と採点の異常を見直す](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)
-- [v7を査読し、順序と用量の実験で出力制御の難しさに突き当たる](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)
-- [v6を査読し、演じ分けと結果の変化を切り分ける](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)
-- [v5aを査読し、「交絡のない対照」で測定器の向きを確かめる](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)
-- [v4を120分査読し、会話を見ない最終評価がv13まで伝播していたと確認する](/experimental-commons/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)
-- [YouTube経由の浸透を語る現地観察から、研究の切迫性を感じる](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-29-youtube-recommendation-concern/)
-- [v3を120分査読し、5仮説中3件を撤回する](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/)
-- [v3のログから、「月光ガラス」と「ため息エネルギー」の町が立ち上がる](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/)
-- [v2を40分で査読し、条件を伏せた採点120件がすべて既定値だったと確認する](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v2/)
-- [v1をセルフ査読し、生成コードとレポートの食い違いを直す](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v1/)
-- [v13：温かさは変わったが、孤立関連指標は動かなかった](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)
-- [v1–v11を遡って不整合を点検する](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-14-consistency-audit-v1-v11/)
-- [第3弾に陰謀論を選んだ理由](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-13-why-conspiracy-theory/)
-- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/experimental-commons/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
+- [v9を査読し、信念と感情が絡み合う対話の難しさを考える](/research/conspiracy-family-transmission/journal/2026-09-12-self-review-v9/)
+- [過去の発話を与えても、「送らないで」を押し切る振る舞いは再現しなかった](/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)
+- [v8を査読し、予想外の結果と採点の異常を見直す](/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)
+- [v7を査読し、順序と用量の実験で出力制御の難しさに突き当たる](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)
+- [v6を査読し、演じ分けと結果の変化を切り分ける](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)
+- [v5aを査読し、「交絡のない対照」で測定器の向きを確かめる](/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)
+- [v4を120分査読し、会話を見ない最終評価がv13まで伝播していたと確認する](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)
+- [YouTube経由の浸透を語る現地観察から、研究の切迫性を感じる](/research/conspiracy-family-transmission/journal/2026-07-29-youtube-recommendation-concern/)
+- [v3を120分査読し、5仮説中3件を撤回する](/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/)
+- [v3のログから、「月光ガラス」と「ため息エネルギー」の町が立ち上がる](/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/)
+- [v2を40分で査読し、条件を伏せた採点120件がすべて既定値だったと確認する](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v2/)
+- [v1をセルフ査読し、生成コードとレポートの食い違いを直す](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v1/)
+- [v13：温かさは変わったが、孤立関連指標は動かなかった](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)
+- [v1–v11を遡って不整合を点検する](/research/conspiracy-family-transmission/journal/2026-07-14-consistency-audit-v1-v11/)
+- [第3弾に陰謀論を選んだ理由](/research/conspiracy-family-transmission/journal/2026-07-13-why-conspiracy-theory/)
+- [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
 
 この日誌は途中から始まります。
 v10以前の査読・開発メモは将来遡って追加する可能性がありますが、現時点では予定を確定していません。
@@ -107,7 +107,7 @@ v10以前の査読・開発メモは将来遡って追加する可能性があ�
 - 情報源側の強さ（`source-side strength`）と採用の関係
 - v10以前の判断を再構成できる資料があるか
 
-記録を追加するときは[論文開発日誌テンプレート](/experimental-commons/research/journal-template/)を使います。
+記録を追加するときは[論文開発日誌テンプレート](/research/journal-template/)を使います。
 
 ## 公開境界
 
