@@ -1,0 +1,226 @@
+---
+// ABOUTME: Renders one of three interactive humidity simulators: basics, aircon, or winter.
+// ABOUTME: Pairs a WebGL2 scene with native controls and text results that work without the canvas.
+import { GLAZING, MODES } from '../../lib/humidity.js';
+
+interface Props {
+	scene: 'basics' | 'aircon' | 'winter';
+}
+const { scene } = Astro.props;
+
+const titles = {
+	basics: '空気の箱',
+	aircon: 'エアコンの中',
+	winter: '冬の窓',
+};
+const id = `humidity-${scene}`;
+---
+
+<humidity-simulator class="not-content" data-scene={scene} role="group" aria-labelledby={`${id}-title`}>
+	<div class="bar">
+		<strong id={`${id}-title`}>シミュレーター：{titles[scene]}</strong>
+		<button type="button" data-toggle hidden>動きを止める</button>
+	</div>
+
+	<div class="stage">
+		<canvas role="img" aria-describedby={`${id}-summary`} aria-label={`${titles[scene]}の模式図`}></canvas>
+		<p class="fallback" hidden>このブラウザではWebGL2の図を表示できません。下の操作と数値はそのまま使えます。</p>
+	</div>
+
+	{scene === 'basics' && (
+		<>
+			<p class="legend"><span>左：1m³の空気。粒1つが水蒸気 約0.125g</span><span>右：枠の高さが「入れる量」、中身が「入っている量」、横の青があふれた水</span></p>
+			<div class="controls">
+				<label><span>気温 <output data-out="temperature" /></span><input type="range" name="temperature" min="0" max="35" step="1" value="25" /></label>
+				<label><span>箱の中の水の量 <output data-out="water" /></span><input type="range" name="water" min="2" max="30" step="0.5" value="14" /></label>
+			</div>
+			<div class="buttons" role="group" aria-label="例を試す">
+				<button type="button" data-set="25,14">最初の状態</button>
+				<button type="button" data-set="12,14">そのまま12℃に冷やす</button>
+				<button type="button" data-set="25,10.5">水を取ってから25℃に戻す</button>
+				<button type="button" data-set="5,5">冬の朝の外気</button>
+				<button type="button" data-set="22,5">その空気を22℃に暖める</button>
+			</div>
+			<dl class="readouts">
+				<div><dt>湿度（相対湿度）</dt><dd data-out="humidity"></dd></div>
+				<div><dt>入れる量</dt><dd data-out="capacity"></dd></div>
+				<div><dt>入っている水蒸気</dt><dd data-out="vapour"></dd></div>
+				<div><dt>水滴になった量</dt><dd data-out="liquid"></dd></div>
+			</dl>
+		</>
+	)}
+
+	{scene === 'aircon' && (
+		<>
+			<ol class="stations">
+				<li><b>吸い込む</b><span data-out="intake"></span></li>
+				<li><b>冷やして水を取る</b><span data-out="cooled"></span></li>
+				<li><b data-out="outletLabel">部屋へ戻す</b><span data-out="outlet"></span></li>
+			</ol>
+			<div class="buttons" role="radiogroup" aria-label="運転モード">
+				{Object.entries(MODES).map(([value, mode]) => (
+					<label class="choice"><input type="radio" name="mode" value={value} checked={value === 'cooling'} />{mode.label}</label>
+				))}
+			</div>
+			<div class="buttons" role="radiogroup" aria-label="季節">
+				<label class="choice"><input type="radio" name="season" value="summer" checked />真夏（外33℃・65%）</label>
+				<label class="choice"><input type="radio" name="season" value="rainy" />梅雨（外22℃・85%）</label>
+			</div>
+			<div class="controls">
+				<label><span>運転前の室温 <output data-out="temperature" /></span><input type="range" name="temperature" min="18" max="34" step="1" value="30" /></label>
+				<label><span>運転前の湿度 <output data-out="humidity" /></span><input type="range" name="humidity" min="40" max="90" step="5" value="70" /></label>
+			</div>
+			<div class="table">
+				<table>
+					<caption>60分後の部屋（冷房は26℃、除湿は湿度50%で止まる設定。電力は一般的な傾向）</caption>
+					<thead><tr><th scope="col">運転</th><th scope="col">室温</th><th scope="col">湿度</th><th scope="col">取れた水</th><th scope="col">電力</th></tr></thead>
+					<tbody>
+						{Object.entries(MODES).map(([value, mode]) => (
+							<tr data-mode={value}><th scope="row">{mode.label}</th><td></td><td></td><td></td><td>{mode.power}</td></tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+		</>
+	)}
+
+	{scene === 'winter' && (
+		<>
+			<div class="scale">
+				<div class="track" aria-hidden="true">
+					<span class="mark surface" data-mark="surface"><b>窓の表面</b></span>
+					<span class="mark dew" data-mark="dew"><b>露点</b></span>
+				</div>
+				<div class="ticks" aria-hidden="true"><span>−10℃</span><span>0℃</span><span>10℃</span><span>20℃</span></div>
+			</div>
+			<div class="controls">
+				<label><span>室温 <output data-out="indoor" /></span><input type="range" name="indoor" min="10" max="26" step="1" value="20" /></label>
+				<label><span>室内の湿度 <output data-out="humidity" /></span><input type="range" name="humidity" min="20" max="90" step="1" value="60" /></label>
+				<label><span>外の気温 <output data-out="outdoor" /></span><input type="range" name="outdoor" min="-10" max="15" step="1" value="0" /></label>
+			</div>
+			<div class="buttons" role="radiogroup" aria-label="窓ガラス">
+				{Object.entries(GLAZING).map(([value, glass]) => (
+					<label class="choice"><input type="radio" name="glass" value={value} checked={value === 'single'} />{glass.label}</label>
+				))}
+			</div>
+			<div class="buttons" role="group" aria-label="部屋でできること">
+				<button type="button" data-action="add">部屋干しで水蒸気を増やす</button>
+				<button type="button" data-action="dry">除湿機で減らす</button>
+				<button type="button" data-action="vent">空気を半分入れ替える</button>
+				<button type="button" data-action="reset">最初に戻す</button>
+			</div>
+			<dl class="readouts">
+				<div><dt>窓の表面温度</dt><dd data-out="surface"></dd></div>
+				<div><dt>室内の空気の露点</dt><dd data-out="dew"></dd></div>
+				<div><dt>室内の水蒸気</dt><dd data-out="vapour"></dd></div>
+				<div><dt>窓際の湿度</dt><dd data-out="surfaceHumidity"></dd></div>
+			</dl>
+		</>
+	)}
+
+	<p class="summary" id={`${id}-summary`} data-out="summary" aria-live="polite"></p>
+	<noscript><p>操作と計算にはJavaScriptが必要です。仕組みは本文だけでも読めます。</p></noscript>
+</humidity-simulator>
+
+<script>
+	import './simulator';
+</script>
+
+<style>
+	humidity-simulator {
+		display: block;
+		margin-block: 1.5rem;
+		border: 1px solid var(--rule);
+		border-radius: 0.35rem;
+		overflow: hidden;
+		line-height: 1.6;
+		background: var(--paper);
+		color: var(--ink);
+	}
+	humidity-simulator > :global(*) { margin: 0; }
+	.bar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1rem;
+		justify-content: space-between;
+		align-items: center;
+		min-height: 3.25rem;
+		padding: 0.5rem 1rem;
+		border-bottom: 1px solid var(--rule);
+	}
+	canvas { display: block; width: 100%; aspect-ratio: 16 / 9; }
+	.stage { border-bottom: 1px solid var(--rule); }
+	.fallback { margin: 0; padding: 1rem; background: var(--wash); }
+	.legend {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.15rem 1.25rem;
+		padding: 0.75rem 1rem 0;
+		font-size: 0.875rem;
+		color: var(--muted);
+	}
+	.controls {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+		gap: 0.75rem 1.5rem;
+		padding: 1rem 1rem 0;
+	}
+	.controls label { display: grid; gap: 0.25rem; }
+	.controls span { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.95rem; }
+	output { font-weight: 700; font-variant-numeric: tabular-nums; }
+	input[type='range'] { width: 100%; height: 1.75rem; margin: 0; accent-color: var(--link); }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.85rem 1rem 0; }
+	button, .choice {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		min-height: 2.25rem;
+		padding: 0.3rem 0.75rem;
+		border: 1px solid var(--rule);
+		border-radius: 0.35rem;
+		background: var(--paper);
+		color: var(--link);
+		font: inherit;
+		font-size: 0.9rem;
+		cursor: pointer;
+	}
+	button[hidden] { display: none; }
+	button:hover, .choice:hover { background: var(--wash); }
+	.choice { color: var(--ink); }
+	.choice:has(:checked) { border-color: var(--link); background: var(--wash); font-weight: 700; }
+	.choice input { margin: 0; accent-color: var(--link); }
+	.readouts {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+		gap: 0.75rem 1rem;
+		padding: 1rem 1rem 0;
+	}
+	dt { font-size: 0.85rem; color: var(--muted); }
+	dd { margin: 0; font-size: 1.3rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+	.stations {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 0.5rem;
+		padding: 0.75rem 1rem;
+		list-style: none;
+		border-bottom: 1px solid var(--rule);
+	}
+	.stations li { display: grid; align-content: start; font-size: 0.9rem; }
+	.stations span { white-space: pre-line; font-variant-numeric: tabular-nums; }
+	.table { overflow-x: auto; padding: 1rem 1rem 0; }
+	table { display: table; width: 100%; margin: 0; border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+	caption { text-align: start; padding-bottom: 0.4rem; color: var(--muted); }
+	th, td { padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--rule); text-align: start; white-space: nowrap; }
+	tr[aria-current] { background: var(--wash); font-weight: 700; }
+	.scale { padding: 2.25rem 1rem 0; }
+	.track { position: relative; height: 0.5rem; margin-bottom: 2.25rem; border-radius: 0.25rem; background: linear-gradient(90deg, #3380db, #73b899 78%, #ed8038); }
+	.mark { position: absolute; top: -0.25rem; width: 4px; height: 1rem; margin-left: -2px; background: var(--ink); outline: 2px solid var(--paper); transition: left 0.25s; }
+	.mark b { position: absolute; left: 50%; translate: -50%; white-space: nowrap; font-size: 0.85rem; }
+	.surface b { bottom: 1.1rem; }
+	.dew b { top: 1.1rem; }
+	.ticks { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
+	.summary { margin-top: 1rem; padding: 0.85rem 1rem; background: var(--wash); min-height: 4.9rem; }
+	noscript p { margin: 0; padding: 0.85rem 1rem; }
+	@media (width < 30rem) { th, td { padding-inline: 0.3rem; } table { font-size: 0.85rem; } }
+	@media (prefers-reduced-motion: reduce) { .mark { transition: none; } }
+</style>
