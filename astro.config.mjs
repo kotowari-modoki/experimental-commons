@@ -236,6 +236,10 @@ export default defineConfig({
               label: "光速と電磁波の速度は同じ? ― 光と電磁波の違い",
               link: "/science/light-speed-electromagnetic-waves/",
             },
+            {
+              label: "除湿の仕組みを動かして理解する",
+              link: "/science/dehumidification-simulator/",
+            },
           ],
         },
         {
