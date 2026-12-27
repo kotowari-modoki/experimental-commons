@@ -1,9 +1,9 @@
 ---
-// ABOUTME: Lists the most recently dated articles for the top page's "新着" section.
-// ABOUTME: Sorts by frontmatter `date` descending and shows title, date, and status.
+// ABOUTME: Lists the most recently published or updated articles for the top page's "新着" section.
+// ABOUTME: Sorts by last modification and marks dates that come from an update.
 import { getCollection } from 'astro:content';
 import { getRecentDocs } from '../lib/navigation.js';
-import { formatPageDate, getStatusEmoji } from './page-metadata.js';
+import { formatPageDate, getLastModified, getStatusEmoji } from './page-metadata.js';
 
 interface Props {
   /** How many entries to show. Defaults to 10. */
@@ -26,8 +26,11 @@ const recent = getRecentDocs(await getCollection('docs'), limit);
             <span class="recent-title">
               {getStatusEmoji(entry.data.status)} {entry.data.title}
             </span>
-            {formatPageDate(entry.data.date) && (
-              <time class="recent-date">{formatPageDate(entry.data.date)}</time>
+            {formatPageDate(getLastModified(entry.data)) && (
+              <span class="recent-date">
+                {entry.data.updated && '更新 '}
+                <time>{formatPageDate(getLastModified(entry.data))}</time>
+              </span>
             )}
           </a>
         </li>

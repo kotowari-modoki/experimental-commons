@@ -1,5 +1,6 @@
 // ABOUTME: Provides topic definitions, breadcrumbs, related-page ranking, and tag directory helpers.
 // ABOUTME: Keeps usability and internal-linking logic pure, deterministic, and testable.
+import { getLastModified } from '../components/page-metadata.js';
 import { SECTION_LABELS } from './structured-data.js';
 
 const EXCLUDED_IDS = new Set(['', 'index', '404', 'research/journal-template']);
@@ -182,7 +183,7 @@ export function getTaggableDocs(docs) {
 }
 
 /**
- * @template {{ id: string; data: { date?: Date | string; draft?: boolean } }} T
+ * @template {{ id: string; data: { date?: Date | string; updated?: Date | string; draft?: boolean } }} T
  * @param {T[]} docs
  * @param {number} limit
  * @returns {T[]}
@@ -196,7 +197,11 @@ export function getRecentDocs(docs, limit) {
 				!SITE_GUIDANCE_IDS.has(entry.id) &&
 				!entry.id.startsWith('reference/'),
 		)
-		.sort((a, b) => toTime(b.data.date) - toTime(a.data.date))
+		.sort(
+			(a, b) =>
+				toTime(getLastModified(b.data)) - toTime(getLastModified(a.data)) ||
+				toTime(b.data.date) - toTime(a.data.date),
+		)
 		.slice(0, limit);
 }
 

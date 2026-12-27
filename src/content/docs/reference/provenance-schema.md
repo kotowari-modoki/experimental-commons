@@ -2,6 +2,7 @@
 title: Provenance Schema
 description: 知識の由来、AI処理、確信度、過去ノートとの関係を残すための optional metadata。
 date: 2026-05-21
+updated: 2026-12-27
 status: growing
 tags:
   - reference
@@ -133,7 +134,7 @@ AIが関与していても、最終的な編集責任は人間レビューとリ
 ## Reweave Suggestions の例
 
 - keep both: 古い仮説と新しい観察を並べて残す
-- add update note: 旧ページの冒頭に更新注記を加える
+- add update note: 記事は末尾の更新履歴へ、研究日誌は冒頭へ更新注記を加える
 - mark old note as superseded: 古い説明を置き換え済みにする
 - create comparison note: 対立する説明を比較する新規ノートを作る
 - update index / MOC: 関連ページの入口を更新する
@@ -141,3 +142,8 @@ AIが関与していても、最終的な編集責任は人間レビューとリ
 - split overloaded note: 1ページに詰め込みすぎた論点を分ける
 - merge related notes: 重複する短いノートを統合する
 - ask human for judgment: 価値判断や公開リスクがある場合は人間へ戻す
+
+## 更新履歴
+
+- **2026年12月27日** — 更新注記の置き場所を、記事は末尾の更新履歴、研究日誌は冒頭に分けました。
+- **2026年5月21日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/401739f500d89936d332d24d7d5860bf3bd5d085/src/content/docs/reference/provenance-schema.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/reference/provenance-schema.md)は GitHub で読めます。

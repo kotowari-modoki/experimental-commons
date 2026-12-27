@@ -2,6 +2,7 @@
 title: 7世代の負の結果から、交絡を監査するまで
 description: Bloomの2シグマ問題をLLMエージェントで検証し、v1からv9c2まで測定、対抗仮説、交絡統制を重ねた約7週間の研究記録。
 date: 2026-07-04
+updated: 2026-07-19
 status: growing
 tags:
   - research

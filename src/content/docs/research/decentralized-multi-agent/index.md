@@ -1,7 +1,8 @@
 ---
 title: AIエージェントをTeal型組織として動かす
 description: bash、SQLite、tmux、Claude Code CLIで分散型マルチエージェントを構築し、自己選択ロール、提案、投票、成果物生成を検証した開発記録。
-date: 2026-07-13
+date: 2026-07-11
+updated: 2026-07-13
 status: evergreen
 tags:
   - research

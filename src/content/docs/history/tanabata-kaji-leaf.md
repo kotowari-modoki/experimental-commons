@@ -1,7 +1,8 @@
 ---
 title: 七夕と梶の葉 ― 短冊の前身をたどる
 description: 七夕の願いごとは、もともと短冊ではなく「梶の葉」に書かれていた。奈良時代の宮中儀礼から寺子屋、そして紙の短冊への移り変わりを「梶の葉から短冊へ」という視点で整理し、忘れられた「梶の葉飾り」と五色の短冊の由来までたどる。
-date: 2026-12-27
+date: 2026-07-14
+updated: 2026-12-27
 status: growing
 tags:
   - tanabata
@@ -37,10 +38,6 @@ knowledge_status:
     - /history/modern-japanese-poetry-history/
   contradiction_review: none
 ---
-
-:::note[更新記録 — 2026年12月27日]
-出典と照合し、時代の置き方を直しました。梶の葉に和歌を書く習慣は、出典では平安時代からの話なので、奈良時代の行から外しました。五節句と「梶の葉売り」は、出典では「江戸時代」とあるだけなので、「江戸中期」「江戸では」という限定をやめました。梶の名の由来は「カミソ」ではなく「カゾ」の転訛説です。空ページになっていた参考リンクは、保存版に差し替えました。
-:::
 
 七夕といえば、笹に色とりどりの短冊を吊るす光景が思い浮かびます。ところが、七夕が「笹の節句」と呼ばれるようになったのは、実はそれほど古い話ではありません。願いごとを託す対象も、はじめから紙の短冊だったわけではないのです。
 
@@ -131,3 +128,8 @@ knowledge_status:
 - 世界の民謡・童謡「梶の葉と七夕の関係は?」: [worldfolksong.com](https://www.worldfolksong.com/calendar/tanabata/kajinoha-tanabata.html) ― 『後拾遺和歌集』上総乳母の和歌と、梶／楫の掛詞
 - 季語と歳時記「梶の葉」: [kigosai.sub.jp](https://kigosai.sub.jp/001/archives/5383) ― 七枚の梶の葉に歌を書く風習、蕪村・一茶らの句
 - カジノキ(*Broussonetia papyrifera*): [Wikipedia日本語版](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B8%E3%83%8E%E3%82%AD) / [コトバンク](https://kotobank.jp/word/%E3%81%8B%E3%81%98%E3%81%AE%E3%81%8D-3147304)
+
+## 更新履歴
+
+- **2026年12月27日** — 出典と照合し、時代の置き方を直しました。梶の葉に和歌を書く習慣は、出典では平安時代からの話なので、奈良時代の行から外しました。五節句と「梶の葉売り」は、出典では「江戸時代」とあるだけなので、「江戸中期」「江戸では」という限定をやめました。梶の名の由来は「カミソ」ではなく「カゾ」の転訛説です。空ページになっていた参考リンクは、保存版に差し替えました。
+- **2026年7月14日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/e94464bc88d33de221880d705a5b3e90b5b74d7e/src/content/docs/history/tanabata-kaji-leaf.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/history/tanabata-kaji-leaf.md)は GitHub で読めます。

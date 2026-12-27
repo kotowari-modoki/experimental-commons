@@ -110,3 +110,28 @@ test('getRecentDocs lists newest articles without drafts or site guidance pages'
 		['guides/new', 'mid'],
 	);
 });
+
+test('getRecentDocs places an updated older article ahead of newer untouched ones', () => {
+	const docs = [
+		{ id: 'guides/new', data: { date: new Date('2026-06-01') } },
+		{ id: 'guides/revised', data: { date: new Date('2026-01-01'), updated: new Date('2026-07-01') } },
+	];
+
+	assert.deepEqual(
+		getRecentDocs(docs, 2).map((entry) => entry.id),
+		['guides/revised', 'guides/new'],
+	);
+});
+
+test('getRecentDocs puts the newest publication first when updates share a day', () => {
+	const updated = new Date('2026-12-27');
+	const docs = [
+		{ id: 'arts/older', data: { date: new Date('2026-07-05'), updated } },
+		{ id: 'science/newer', data: { date: new Date('2026-12-26'), updated } },
+	];
+
+	assert.deepEqual(
+		getRecentDocs(docs, 2).map((entry) => entry.id),
+		['science/newer', 'arts/older'],
+	);
+});

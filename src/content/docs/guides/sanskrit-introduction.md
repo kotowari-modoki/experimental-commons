@@ -1,7 +1,8 @@
 ---
 title: サンスクリット語入門
 description: サンスクリット語を初めて学ぶ人向けに、文字、発音、文法、デーヴァナーガリーの位置づけ、中国語・英語・ギリシャ語・ラテン語との関係を整理する。
-date: 2026-12-27
+date: 2026-06-20
+updated: 2026-12-27
 status: seed
 tags:
   - sanskrit
@@ -33,10 +34,6 @@ knowledge_status:
 ---
 
 # サンスクリット語入門
-
-:::note[更新記録 — 2026年12月27日]
-出典と照合し、漢訳語の表の説明を直しました。初稿は、表に意味を訳した語も並ぶとしていましたが、挙げた語はすべて音写です。格の数は「など」を外して8つと明記しました。文字の種類については、Britannica の本文を確認できなかったため、確認できた Omniglot の解説に出典を替えました。
-:::
 
 このページは、サンスクリット語をこれから学ぶ人向けの地図です。
 文字を全部覚える前に、「何を学ぶ言語なのか」「どこでつまずきやすいのか」
@@ -244,3 +241,8 @@ flowchart TD
 このページの `status` を `seed` にしているのは、
 初心者向けの地図としては使える一方で、個別語源、仏典翻訳史、文字史、比較言語学の細部は
 まだ専門的な確認を要するためです。
+
+## 更新履歴
+
+- **2026年12月27日** — 出典と照合し、漢訳語の表の説明を直しました。初稿は、表に意味を訳した語も並ぶとしていましたが、挙げた語はすべて音写です。格の数は「など」を外して8つと明記しました。文字の種類については、Britannica の本文を確認できなかったため、確認できた Omniglot の解説に出典を替えました。
+- **2026年6月20日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/d4da16fd6f8259bba2d93d2ede7543b2cad24a25/src/content/docs/guides/sanskrit-introduction.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/guides/sanskrit-introduction.md)は GitHub で読めます。

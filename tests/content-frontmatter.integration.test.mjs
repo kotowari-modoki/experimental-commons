@@ -37,3 +37,15 @@ test('content provenance uses the repository schema when present', () => {
 		assert.match(frontmatter, /^\s+confidence: (low|medium|high)$/m, `${file} provenance missing confidence`);
 	}
 });
+
+test('an update date is later than the publication date it follows', () => {
+	for (const file of contentFiles()) {
+		const frontmatter = frontmatterFor(file);
+		const updated = /^updated: (\S+)$/m.exec(frontmatter)?.[1];
+		if (!updated) continue;
+
+		const date = /^date: (\S+)$/m.exec(frontmatter)?.[1];
+		assert.match(updated, /^\d{4}-\d{2}-\d{2}$/, `${file} updated must be YYYY-MM-DD`);
+		assert.ok(updated > date, `${file} updated must be later than date`);
+	}
+});

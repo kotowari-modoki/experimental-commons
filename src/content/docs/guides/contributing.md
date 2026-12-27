@@ -1,7 +1,8 @@
 ---
 title: 執筆フロー
 description: 個人の実験記録である experimental-commons に、編集者とAIエージェントがページを追加・更新するときの手順。
-date: 2026-12-27
+date: 2026-03-28
+updated: 2026-12-27
 status: growing
 tags:
   - workflow

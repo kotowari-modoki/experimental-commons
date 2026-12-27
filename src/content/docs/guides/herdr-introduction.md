@@ -1,7 +1,8 @@
 ---
 title: Herdr 入門 ― AIエージェント時代の terminal multiplexer
 description: 複数の AI coding agent を並行運用するための terminal multiplexer「Herdr」の全体像と、Session→Workspace→Tab→Pane→Agent の階層モデルを整理する。detach/stop/delete の違いや状態復元など、実運用でつまずきやすい点を解説する。
-date: 2026-12-27
+date: 2026-07-05
+updated: 2026-12-27
 status: evergreen
 tags:
   - herdr
@@ -31,13 +32,9 @@ knowledge_status:
   contradiction_review: none
 ---
 
-:::note[更新記録 — 2026年12月27日]
-この記事が扱うのは、terminal の中で動く multiplexer「Herdr TUI」です。2026年12月時点の公式サイトでは、「Herdr」は別製品のデスクトップアプリを指し、両者は agent を共有しません。初稿の公開後に名前の指すものが変わったため、リンク先を Herdr TUI のページに直しました。
-
-あわせて公式ドキュメントと照合し、Windows の対応状況、integration が渡す情報の違い、session の削除手順、親 workspace の閉じ方を改めました。default config の出力が既存の設定を上書きすることも補いました。現在の公式資料に見当たらない「terminal emulator や browser dashboard ではない」という引用は、README で確認できる説明に替えました。
-:::
-
 [Herdr TUI](https://herdr.dev/tui/)（以下 Herdr）は、Claude Code・Codex・OpenCode・Hermes といった AI coding agent を**複数同時に動かす**ことを前提にした terminal multiplexer です。
+2026年12月時点の公式サイトでは、「Herdr」という名前は別製品のデスクトップアプリを指します。この記事の対象は Herdr TUI で、両者は agent を共有しません。
+
 この文書の目的は、**Herdr の全体像を掴んだうえで、階層モデル・agent 状態・detach/stop/delete の違いといった、実運用でつまずきやすい点を整理すること**です。
 
 前半で Herdr とは何か・基本概念を説明し、後半で状態保存や integration など運用のハマりどころを扱います。
@@ -599,3 +596,10 @@ Herdr は「terminal を増やす道具」ではなく、**複数 agent を並�
 
 - [Herdr TUI 公式サイト](https://herdr.dev/tui/)
 - [Herdr TUI ドキュメント](https://herdr.dev/tui/docs/)
+
+## 更新履歴
+
+- **2026年12月27日** — 初稿の公開後に、公式サイトの「Herdr」が別製品のデスクトップアプリを指すようになりました。対象が Herdr TUI であることを明記し、リンク先を直しました。
+
+  あわせて公式ドキュメントと照合し、Windows の対応状況、integration が渡す情報の違い、session の削除手順、親 workspace の閉じ方を改めました。default config の出力が既存の設定を上書きすることも補いました。現在の公式資料に見当たらない「terminal emulator や browser dashboard ではない」という引用は、README で確認できる説明に替えました。
+- **2026年7月5日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/7f6ae06321bc5cbd592141e4b2ba8c457d15d6ab/src/content/docs/guides/herdr-introduction.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/guides/herdr-introduction.md)は GitHub で読めます。
