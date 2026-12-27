@@ -2,7 +2,7 @@
 title: 7世代の負の結果から、交絡を監査するまで
 description: Bloomの2シグマ問題をLLMエージェントで検証し、v1からv9c2まで測定、対抗仮説、交絡統制を重ねた約7週間の研究記録。
 date: 2026-07-04
-updated: 2026-07-19
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -24,12 +24,14 @@ provenance:
     - https://doi.org/10.5281/zenodo.21186083
     - https://geeknees.github.io/web-nikki/posts/2021-11-10/
     - https://geeknees.github.io/web-nikki/posts/2026-07-04/
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - summarize
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -50,6 +52,18 @@ ABOUTME: 世代ごとの対抗仮説、負の結果、交絡監査、今後の�
 -->
 
 # 7世代の負の結果から、交絡を監査するまで
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースから、この日誌の数値を計算し直しました。あわせて、後の査読で説明が変わった点をまとめます。以下の本文は当時の記録として残します。
+
+- **v3の数値**: 正しくは、教育なし13%（8問中1問）、教育あり25〜50%です。
+- **v5の「能力や誤解を指定しても変わらない」**: 能力と誤解の設定は、学習者役へ渡っていませんでした。指定しても効かないことの証拠にはなりません（[v6の査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-31-self-review-v6/)）。
+- **v6の±25ポイント**: 各タイプ4名ではなく、各条件・各タイプ1名の、8問中2問の差でした（[v6の査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-31-self-review-v6/)）。
+- **v7aの「強制的なやり取りを支持する結果」**: 支持する根拠とは扱いません。訂正の発話は「Correct.」だけで、中身のある訂正は起きていませんでした。最高得点は、一方向の講義を受けた条件の88%です（[v7a・v7bの査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)）。
+- **v7bの「手続き的な欠損」による説明**: 撤回しました。12名全員の記憶に正しい手順が残っていて、手順を混乱する学習者役は成立していませんでした（[v1.1公開時の日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-22-self-review-complete-v1-1/)）。
+- **v9cの37ポイント差**: 講座のみを37ポイント上回ったのは、2名の2人討論だけです。ほかの討論条件の差は12.5〜30ポイントでした。
+- **「7世代を通じて集団指導は1対1と同等以上」**: 1対1を比べたのはv8までで、v9系列に1対1の条件はありません。v8で1対1（77.5%）を上回った集団条件は、全体討論（82.5%）だけです。
+:::
 
 2026年5月13日に実験を始め、7月4日にworking paperと研究成果物を公開しました。
 週末のサイドプロジェクトとして進めながら、約7週間でv1からv9c2まで設計を更新しています。

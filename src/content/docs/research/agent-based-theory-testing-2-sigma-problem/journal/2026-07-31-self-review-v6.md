@@ -2,6 +2,7 @@
 title: v6を30分査読し、±25ポイントの人数と学習者差の作り方を問い直す
 description: 学習後の記憶データへ制約を加えて学習者の異質性を導入したv6を、実験データベース、生データ、実装へ戻って査読した。主数値は維持しつつ、タイプ別の±25ポイントが各条件1名・8問中2問の差だったことを訂正し、得点差を記憶に残った内容から読み直す。
 date: 2026-07-31
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -22,6 +23,7 @@ provenance:
     - "User follow-up to v5 self-review: profile injection asymmetry, 2026-07-31"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -30,6 +32,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -49,6 +52,14 @@ ABOUTME: 維持された主数値、比較人数の訂正、得点差の仕組�
 -->
 
 # v6を30分査読し、±25ポイントの人数と学習者差の作り方を問い直す
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **「89語から98語へ増えた」**: 98語は別のタイプの学習者の値だった。手順混乱タイプの記憶は、集団授業でも1対1でも89語で、語数の差はなかった。
+- **例示が3本から1本へ減った理由**: 100語の上限で削られたのではない。削る処理は、残存誤解と不確かな規則を例示より先に消すが、その両方が残っていた。要約した時点で例示が1本しか書かれなかったとみられる（処理前の記憶は保存されていないため、確定はできない）。
+- **学習者本人に渡った情報**: 興味と注意力の2項目が渡ったのは、1対1の場合だけである。集団授業では何も渡っていない。
+:::
 
 [v5のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-25-self-review-v5/)に続き、v6を軽い重みで30分査読した。査読後の修正と、v5へ遡る実装確認は翌日まで続けた。
 

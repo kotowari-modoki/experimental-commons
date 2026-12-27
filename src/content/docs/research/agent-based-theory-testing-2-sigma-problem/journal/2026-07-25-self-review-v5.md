@@ -2,6 +2,7 @@
 title: v5を30分査読し、個別指導の高得点を「必要なルールが記憶に残ったか」から説明し直す
 description: 学習者の異質性を初めて導入したv5を、実験データベースと学習後の記憶データへ戻って査読した。主数値は維持しつつ、個別指導の高得点を誤概念修正へ帰属した説明を、必要なルールが記憶に残っていたことへ訂正した。
 date: 2026-07-25
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -21,6 +22,7 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v5, 2026-07-25"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -29,6 +31,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -48,6 +51,13 @@ ABOUTME: 維持された主数値と、必要なルールが記憶に残った�
 -->
 
 # v5を30分査読し、個別指導の高得点を「必要なルールが記憶に残ったか」から説明し直す
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **最高得点の学習者**: 「ルールが完全に近かった」のではなく、必要な基礎値3つが15名の中で唯一そろっていた。Redが右隣を2倍にする規則は記憶に残っておらず、それが必要な3問はすべて落としていた。
+- **能力差を作れなかった理由**: 能力や誤概念の設定は教師役にだけ渡り、学習者役には届いていなかった。1対1の学習者役に渡ったのは興味と注意力だけで、集団授業では何も渡っていない。したがって、プロンプトで指定しても能力差が出ない、とは言えない（[v6の査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-31-self-review-v6/)）。
+:::
 
 [v4のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-20-self-review-v4/)に続き、v5を軽い重みで30分査読した。
 

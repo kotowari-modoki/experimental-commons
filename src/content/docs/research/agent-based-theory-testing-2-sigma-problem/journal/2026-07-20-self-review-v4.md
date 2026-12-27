@@ -2,6 +2,7 @@
 title: v4を25分で査読し、集団授業の高得点をBloom理論の反証と読まない
 description: 最初の本番実験で得た集団授業47%、1対1指導28%、教育なし0%をデータベースと生データへ戻って確認した。主数値は維持しつつ、低得点タスクの説明を訂正し、4往復で終わる1対1指導を完全習得型の個別指導と同一視できない限界を記録する。
 date: 2026-07-20
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -20,12 +21,14 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v4, 2026-07-20"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -45,6 +48,14 @@ ABOUTME: 維持された主数値、訂正した床効果の説明、Bloom理論
 -->
 
 # v4を25分で査読し、集団授業の高得点をBloom理論の反証と読まない
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **所要時間の約21時間**: 確認できた。本番runの作成から最後の採点までは21時間2分で、そのうち約20時間は二つの長い空白だった。
+- **L6の0%と採点方式**: 完全一致採点の影響ではない。v4のL6は数値で答える問題で、11名の回答はどれも正答の11ではなかった。
+- **L5の置き換え**: 対象はv2・v3の問題である。v1にL5はなかった。
+:::
 
 [v1–v3のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-19-self-review-v1-v3/)に続き、最初の本番runであるv4を査読した。今回は軽い重みで25分かけ、主張と実行runの対応、主数値、1on1 tutoringの実装、タスク変更、床効果の説明を確認した。
 

@@ -2,6 +2,7 @@
 title: セルフ査読の前に、実行データを公開対象へ戻す
 description: 自分で十分に確認しきれないため外していた実行データを、AIによる内容確認と再現性の観点から公開対象へ含めると決めた記録。
 date: 2026-07-14
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -20,11 +21,13 @@ provenance:
   source_ref:
     - "User retrospective: pre-self-review decision to include run data, 2026-07-14"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: high
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -43,6 +46,10 @@ ABOUTME: AIによる確認の限界と、一件のデータ紛失を含む再現
 -->
 
 # セルフ査読の前に、実行データを公開対象へ戻す
+
+:::note[更新記録 — 2026年12月27日]
+紛失した「一件」が何かを書いていなかったので補います。失ったのは、v9c2の切り分け実験のデータベース一つです。この実行の得点表、記憶、会話記録、レポートは、公開リポジトリの実行ディレクトリに残っています。残っていないのは、評価問題への個々の回答本文です。以下の本文は当時の記録として残します。
+:::
 
 `Agent-Based-Theory-Testing-2-Sigma-Problem`のセルフ査読へ入る前に、公開する研究成果物の範囲を確認していました。
 

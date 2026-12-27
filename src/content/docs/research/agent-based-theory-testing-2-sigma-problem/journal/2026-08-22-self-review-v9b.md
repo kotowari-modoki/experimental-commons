@@ -2,6 +2,7 @@
 title: v9bを45分査読し、ルールを持たない討論をクラスサイズ効果と読まない
 description: クラスサイズと発言責任を比べたv9bをセルフ査読した。得点は再現できたが、討論参加者へ講義後の記憶が渡らず、各条件の独立した討論も1本だったため、教育形式の効果としては解釈できないと判断した。
 date: 2026-08-22
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -22,6 +23,7 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v9b, 2026-08-22"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -30,6 +32,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -49,6 +52,25 @@ ABOUTME: 討論参加者への記憶データの渡し忘れ、独立反復の�
 -->
 
 # v9bを45分査読し、ルールを持たない討論をクラスサイズ効果と読まない
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **読み取れない回答が不正解に数えられていた**: 学習者役が途中で計算し直し、答えを2回以上返すと、集計プログラムが読み取れず不正解にしていた。最終評価340回答のうち44件、理解確認102回答のうち29件が該当する。
+
+  | | 記録値 | 最後の答えで採点した場合 |
+  | --- | ---: | ---: |
+  | 理解確認 | 58% | 83% |
+  | 講座のみ | 60.0% | 67.5% |
+  | 2人討論 | 60.0% | 70.0% |
+  | 4人討論 | 47.5% | 60.0% |
+  | 8人討論 | 45.0% | 58.8% |
+  | 16人討論 | 46.9% | 55.6% |
+
+  指示は「JSONだけを返す」だったので、最後の答えを採るのは後からの選択である。本文の得点は記録値として残す。ただし、**「前提知識が確立していなかった」という説明は、58%という値だけからは言えない。** 公開中の論文v1.1.0には、この影響をまだ反映していない。
+- **「講座のみと2人討論が同率」**: 2人討論だけは、4つの学習者タイプのうち得点が高めの2タイプしか含まない。講座のみを同じ2タイプに絞ると、記録値は70.0%対60.0%になる。
+- **討論参加者へ記憶が渡らない不備**: v9bとv9cだけでなく、v8の全体討論にもあった（[v1.1公開時の日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-22-self-review-complete-v1-1/)）。
+:::
 
 [v8のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-15-self-review-v8/)では、反転学習後の4条件を比べ、条件別順位そのものは再現できた。一方、自由記述0%は採点不良で、最高得点の全体討論を支えた独立した討論は1本しかなかった。
 
