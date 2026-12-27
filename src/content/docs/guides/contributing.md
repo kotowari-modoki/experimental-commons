@@ -1,15 +1,17 @@
 ---
-title: Contributing Guide
-description: experimental-commons にページを追加・更新するときの最小フロー。
-date: 2026-03-28
+title: 執筆フロー
+description: 個人の実験記録である experimental-commons に、編集者とAIエージェントがページを追加・更新するときの手順。
+date: 2026-12-27
 status: growing
 tags:
-  - contributing
   - workflow
   - docs
 ---
 
-# Contributing Guide
+# 執筆フロー
+
+このページは、編集者の geeknees と、一緒に作業するAIエージェントのための手順書です。
+外部からの Pull Request は募集していません。誤りの指摘や感想は[お問い合わせ](/contact/)からお寄せください。
 
 このリポジトリは「完成した知識の保管庫」ではなく、「実験中の知識の公開面」です。
 そのため、うまく書き切れていないページでも、前提と不確かさが明示されていれば公開対象になります。
@@ -76,7 +78,7 @@ knowledge_status:
 このサイトでは、ディレクトリ構成とサイドバー上のカテゴリを完全には一致させていません。
 保管場所よりも、読者が何をしに来たかで辿れることを優先しています。
 
-- `Start Here`: このサイトの前提、参加方法、執筆フロー
+- `Start Here`: このサイトの前提、執筆フロー、お問い合わせ
 - `Publishing`: frontmatter、ライセンス、公開基準
 - `Tools`: ツールのセットアップ、運用メモ、実践的な手引き
 - `Notes`: 読書メモ、講義メモ、理論入門、比較メモ、実験途中の観察
@@ -89,6 +91,10 @@ knowledge_status:
 - サイドバー構成は `astro.config.mjs` で管理する
 - frontmatter の型は `src/content.config.ts` で管理する
 - 公開トップは `src/content/docs/index.mdx`
+
+## 更新メモ
+
+- 2026-12-27: 題名を「Contributing Guide」から「執筆フロー」に変えました。当初は外部からの参加も想定した書き方でしたが、個人の実験記録としての性格が強くなったため、実態に合わせています。
 
 ## 参考
 

@@ -7,7 +7,7 @@ ABOUTME: セットアップ、執筆ルール、テスト、開発フローの�
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
-まだ本になっていない知識を、実験しながら公開するデジタルガーデンです。
+まだ本になっていない知識を、実験しながら公開する個人のデジタルガーデンです。
 完成度より鮮度と誠実さを優先し、未整理の仮説や運用知見も「未完成であること」を明示して公開します。
 
 ## このリポジトリが扱うもの
@@ -18,6 +18,12 @@ ABOUTME: セットアップ、執筆ルール、テスト、開発フローの�
 
 Astro + Starlight で構築し、GitHub Pages で 公開します。
 ライセンスは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) です。詳細は [`reference/license-cc-by-4-0.md`](src/content/docs/reference/license-cc-by-4-0.md) を参照してください。
+
+## 運営について
+
+[geeknees](https://github.com/geeknees) が編集する個人の実験記録です。外部からの Pull Request は募集していません。
+誤りの指摘や感想は[お問い合わせフォーム](https://experimental.geeknees.com/contact/)からお寄せください。
+内容は CC BY 4.0 の範囲で自由に再利用できます。
 
 ## 現在のドキュメント構成
 
