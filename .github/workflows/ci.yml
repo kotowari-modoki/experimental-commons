@@ -1,9 +1,12 @@
 name: CI
 
+# Pushes to main run these checks through deploy.yml, which publishes only if they pass.
 on:
   pull_request:
-  push:
-    branches: [main]
+  workflow_call:
+
+permissions:
+  contents: read
 
 jobs:
   test:
