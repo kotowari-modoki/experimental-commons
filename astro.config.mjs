@@ -3,11 +3,13 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
+import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 import starlightThemeGalaxy from "starlight-theme-galaxy";
 import rehypeMermaid from "rehype-mermaid";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
+import { isIndexablePage } from "./src/lib/sitemap.js";
 
 export default defineConfig({
   site: "https://experimental.geeknees.com/",
@@ -26,6 +28,8 @@ export default defineConfig({
     }),
   },
   integrations: [
+    // Starlight adds its own unfiltered sitemap unless one is configured here.
+    sitemap({ filter: (page) => isIndexablePage(page) }),
     starlight({
       plugins: [starlightThemeGalaxy()],
       title: "experimental commons",

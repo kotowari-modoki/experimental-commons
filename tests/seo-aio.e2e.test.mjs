@@ -2,7 +2,7 @@
 // ABOUTME: Checks llms.txt, llms-full.txt, rss.xml, robots.txt, JSON-LD, and discovery links.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 function extractJsonLd(html) {
 	const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
@@ -29,6 +29,18 @@ test('built output exposes robots.txt, llms.txt, llms-full.txt, and rss.xml', ()
 	const rss = readFileSync('dist/rss.xml', 'utf8');
 	assert.match(rss, /<rss version="2\.0"/);
 	assert.match(rss, /<item>/);
+});
+
+test('sitemap lists indexable pages and omits noindex pages', () => {
+	const urls = readdirSync('dist')
+		.filter((file) => /^sitemap-\d+\.xml$/.test(file))
+		.flatMap((file) => [...readFileSync(`dist/${file}`, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)])
+		.map(([, url]) => new URL(url).pathname);
+
+	assert.ok(urls.includes('/'));
+	assert.ok(urls.includes('/ai/agents/agent-authored-site/'));
+	assert.ok(urls.includes('/tags/ai-agents/'));
+	assert.ok(!urls.includes('/tags/cooking/'), 'single-article tag pages are noindex');
 });
 
 test('home, article, tag, and 404 pages render expected JSON-LD, robots, and discovery links', () => {
