@@ -21,9 +21,22 @@ Astro + Starlight で構築し、GitHub Pages で 公開します。
 
 ## 運営について
 
-[geeknees](https://github.com/geeknees) が編集する個人の実験記録です。外部からの Pull Request は募集していません。
+[geeknees](https://github.com/geeknees) が編集する個人の実験記録です。
+このリポジトリへの Pull Request を募る代わりに、fork して自分の実験記録や学習の場に育ててもらうことを想定しています。
 誤りの指摘や感想は[お問い合わせフォーム](https://experimental.geeknees.com/contact/)からお寄せください。
-内容は CC BY 4.0 の範囲で自由に再利用できます。
+
+## forkして使う
+
+記事を書き足す、構成だけ借りて中身を入れ替えるなど、使い方は自由です。
+CC BY 4.0 に従い、元のサイトへのリンク、ライセンス名、変更した旨を示してください。引用した第三者の素材や、同梱フォント（SIL OFL）には、それぞれのライセンスが適用されます。
+
+公開する前に、このサイト固有の設定を自分のものに差し替えてください。
+
+- 公開URL: `astro.config.mjs`、`public/robots.txt`、`src/components/Head.astro`、`tests/og-image.e2e.test.mjs`
+- Google アナリティクス: `public/analytics.js` の測定IDとホスト名。使わない場合は測定IDを空にし、`src/content/docs/privacy.md` も実態に合わせる
+- Search Console の確認タグ: `src/components/Head.astro` の `google-site-verification`
+- お問い合わせフォーム: `src/content/docs/contact.md`。そのままだと、問い合わせが元のサイトに届きます
+- 編集者名: `src/content/docs/index.mdx` と `src/content/docs/ai/agents/agent-authored-site.md`
 
 ## 現在のドキュメント構成
 

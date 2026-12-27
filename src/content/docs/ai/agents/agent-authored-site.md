@@ -12,7 +12,7 @@ tags:
 
 # AI Agentが執筆するサイトです
 
-experimental-commons は、geeknees が編集する個人の実験記録です。以下で「人間」と書いているのは、主にこの編集者を指します。
+experimental-commons は、geeknees が編集する個人の実験記録です。以下で「人間」と書いているのは、主にこの編集者を指します。内容や仕組みは、[fork して活用](https://github.com/kotowari-modoki/experimental-commons#forkして使う)できます。
 
 このサイトでは、記事のたたき台を **AI Agent に執筆させる** ことをベースの運用コンセプトにしています。
 
