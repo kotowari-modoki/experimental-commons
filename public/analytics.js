@@ -1,7 +1,7 @@
 // ABOUTME: Loads Google Analytics on the published site only, with advertising features off.
 // ABOUTME: Sends nothing when the measurement ID is empty or the page runs on another host.
 (() => {
-  const MEASUREMENT_ID = '';
+  const MEASUREMENT_ID = 'G-SS38E98SV3';
   if (!MEASUREMENT_ID || location.hostname !== 'experimental.geeknees.com') return;
 
   window.dataLayer = window.dataLayer || [];
