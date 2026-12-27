@@ -2,6 +2,7 @@
 title: v1–v11を遡って不整合を点検する
 description: 実験を一段ずつ進める中でドキュメントと実際の進行がずれるため、v1からv11まで遡って整合性を点検し、最低値に張り付いた主指標などに由来する不整合5件と、生成物を元から作り直す修正方針を記録する。
 date: 2026-07-14
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -17,11 +18,13 @@ provenance:
   source_ref:
     - "User research memo: backdated consistency audit across v1-v11, 2026-07-14"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -41,6 +44,14 @@ ABOUTME: 監査の動機、発見した不整合5件、生成物を元から作�
 -->
 
 # v1–v11を遡って不整合を点検する
+
+:::note[更新記録 — 2026年12月27日]
+実験の記録に照らして、この日誌を確かめ直しました。不整合の内容は記録と一致しましたが、次の点は改めます。以下の本文は当時の記録として残します。
+
+- **表の5件は、v1〜v11ではなくv12のレポートの不整合でした。** 全24家族や、後日様子を尋ねる条件もv12のものです。v1〜v11の監査は別に行っており、その結果はこの日誌に載っていません。題名と説明は当時のまま残します。
+- **`family_avoidance_intent`（家族を避ける意図）**: 「記録する予定だった」と書きましたが、実際に記録され、仮説の判定にも使われていました。なかったのは、表の列だけです。
+- **MDE（最小検出可能効果）**: 実験の前に見込んだ値ではなく、実行後に、同じ条件の家族どうしのばらつきから計算した値でした。
+:::
 
 この研究日誌は途中から始まり、論文と研究全体はまだ未公開です。
 この日誌は、v1からv11までを遡って整合性監査することにした判断と、その理由、そして実際に見つかった不整合を記録します。

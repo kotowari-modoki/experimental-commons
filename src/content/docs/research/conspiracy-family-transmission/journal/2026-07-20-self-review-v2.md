@@ -2,6 +2,7 @@
 title: v2を40分で査読し、条件を伏せた採点120件がすべて既定値だったと確認する
 description: 初のLLM版を主張、コード、生データへ戻って査読した。主指標はレポートと一致した一方、条件を伏せた採点120件はすべて既定値へ退化しており、会話品質を測れていなかった。
 date: 2026-07-20
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -18,12 +19,14 @@ provenance:
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v2, 2026-07-20"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -43,6 +46,14 @@ ABOUTME: 維持された主指標と、全件が既定値へ退化した条件�
 -->
 
 # v2を40分で査読し、条件を伏せた採点120件がすべて既定値だったと確認する
+
+:::note[更新記録 — 2026年12月27日]
+実験の生データとコードに照らして、この日誌を確かめ直した。5条件×6指標の集計値と、既定値だった120件の件数は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **「陰謀信念率が14.3%から0%へ下がった」**: 低下ではなかった。介入の直前に陰謀的説明を採用していたのは、直接否定の1人だけで、ほかの条件は0人だった。14.3%という差は、介入なしの2家族で、祖父母役が最後の回答で1人ずつ採用へ動いたことから生まれていた。
+- **最終の値が何を見ていたか**: 最終の信念状態は、最後の介入に答えたときの自己申告だった。そのとき渡されていたのは人物設定と介入の文だけで、それまでの会話は渡されていない。
+- **盲検の採点120件**: 「信号を一つも返しておらず」とは言えない。プログラムが返答を読み取る場所を誤っていたため、判定モデルが何を返しても既定値になる作りだった。同じ不具合はv3とv4にもあり、v5aで見つけて直していた。
+:::
 
 [決定論モデルだったv1のセルフ査読](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v1/)に続き、初めてLLMエージェントの会話を使ったv2を40分かけて査読した。
 

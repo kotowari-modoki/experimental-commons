@@ -2,6 +2,7 @@
 title: 第一弾のソロ研究を6日間で形にする
 description: ソロ研究者、非階層型AIエージェント、AI主体の論文執筆という3つの問いを、約1週間で公開途中稿として実装・公開した記録。
 date: 2026-05-05
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -19,12 +20,14 @@ provenance:
     - "User retrospective: solo research and AI-authored paper experiment, 2026-07-13"
     - https://github.com/geeknees/decentralized-multi-agent
     - https://doi.org/10.5281/zenodo.20034240
+    - "Claude Code session: fact check against public repository and release, 2026-12-27"
   ai_process:
     - summarize
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/decentralized-multi-agent/
@@ -42,6 +45,13 @@ ABOUTME: 非階層型エージェントの実験とAI主体の論文執筆実験
 -->
 
 # 第一弾のソロ研究を6日間で形にする
+
+:::note[更新記録 — 2026年12月27日]
+公開しているコードとサンプル実験の記録に照らして、この日誌を確かめ直しました。件数と所要時間は一致しましたが、次の点は改めます。以下の本文は当時の記録として残します。
+
+- **`database is locked` が起きた時点**: 本文は、公開したサンプル実験の途中で起きたように読めます。公開した実行の記録に、ロックの発生はありませんでした。待ち時間（busy timeout）の設定も、この実行の開始時には入っていました。ロックが起きたのは、それより前の試行とみられます。
+- **「再現可能なサンプル実験」**: 実行時のコードには、まだコミットしていない変更が含まれていました。手順と記録は公開していますが、当時とまったく同じ状態からの再実行はできません。
+:::
 
 `decentralized-multi-agent` は、2026年4月30日の夜に骨組みを作り、5月5日にZenodoへv0.1.0を公開しました。
 期間は6日間、実際に手を動かしたのは4日ほどです。

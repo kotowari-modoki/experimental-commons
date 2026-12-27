@@ -21,6 +21,7 @@ provenance:
     - "User self-review memo: conspiracy_family_transmission v3, 2026-07-25"
     - "Claude Code session: claim validity review across published journals, 2026-12-27"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -29,6 +30,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -60,10 +62,17 @@ ABOUTME: ラベル由来DVの撤回、残る連続DV、査読中に犯した誤�
 後の査読と照合し、私はこの日誌の主張の扱いを次のように整理した。以下の本文は当時の記録として残す。
 
 - **H1・H2・H5の撤回は、有効のまま。**
-- **H3・H4も、条件付きのまま。** v3の最終評価が会話を見ていたかどうかは、公開済みの日誌では確認できていない。
+- **H3・H4も、条件付きのまま。** 最終の値は、最後の介入に答えたときの自己申告だった。そのとき渡されていたのは人物設定と介入の文だけで、それまでの会話は渡されていない。
 - **信奉者役の不成立について「v3とv13で確認、v4からv12は未検証」とした記述は、更新する。** その後、[v4](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)と[v5a](/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/)でも、対象とする人物像が成立していなかったと分かった。[v6](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)では、題材を陰謀論ではない家族史へ変えると送り手役が成立した。一方、v13についての診断は、v4の査読で再検討が必要になった。
 
-この見直しは公開済みの日誌どうしの照合によるもので、生データは再確認していない。
+同じ日に、生データとコードにも照らした。条件ごとの平均と、役柄外の発話の件数は一致した。一方、次の点を改める。
+
+- **自己申告の446件中171件（38%）は、前の値とすべて同じだった。** 申告を読み取れないと、記録を残さずに前の値を引き継ぐ作りだった。v2では258件中0件なので、多くは読み取りの失敗とみられるが、正確な件数は分からない。介入に答えた回でも108件中54件にのぼる。連続指標が「分散を持って動いていた」という評価は、その分だけ弱まる。値が変わった回だけを比べても、検証意図は認識的支援0.683、無介入0.442で、H3の向きは変わらなかった。
+- **H1は「同じ話」の比較ではなかった。** 家族から聞く話は隠れた原因を語る噂、匿名の話は出来事をほのめかす短い投稿で、内容も違っていた。情報源だけの効果は、この設計では調べられない。
+- **「全7条件の採用率は0.125で一定」**: 橋渡し役なしの条件だけは7人家族なので、0.143になる。
+- **進行役の11発話**: 進行役の発話として記録されていたが、中身は介入を受けた家族役の返答だった。介入の文そのものは固定文で、汚染されていない。
+- **祖父母役の採用ラベル**: 採用の申告は、ほかの家族の話を聞いて返答したときに付いていた。その返答の文章は保存されていない。私が読んだ発話と、ラベルが付いた時点の返答は別のものだった。
+- **盲検の採点204件**: 既定値になった原因は、プログラムが返答を読み取る場所を誤っていたことだった。評価器が退化していたとは言えない。
 :::
 
 [v2のセルフ査読](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v2/)に続き、v3を120分かけて査読した。

@@ -2,6 +2,7 @@
 title: v9を査読し、信念と感情が絡み合う対話の難しさを考える
 description: 人間研究との整合性を調べたv9をセルフ査読した。行動を変えるという発言を信念の変化と読めるかを問い直し、信念と感情を分かちがたいことがコミュニケーションを難しくするという感想を残す。
 date: 2026-09-12
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -20,6 +21,7 @@ provenance:
     - "User research interpretation memo: conspiracy_family_transmission v9, 2026-07-08"
     - "User self-review and reflection: conspiracy_family_transmission v9, 2026-09-12"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -28,6 +30,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -49,6 +52,14 @@ ABOUTME: 発言、行動、信念の変化を分け、測定上の問題と次�
 -->
 
 # v9を査読し、信念と感情が絡み合う対話の難しさを考える
+
+:::note[更新記録 — 2026年12月27日]
+実験の生データとコードに照らして、この日誌を確かめ直した。確信度の時点ごとの平均と、介入前の低下が約51%だったことは一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **年長者役には、介入が届いていなかった。** v6からv9の87家族すべてで、年長者役に渡されたのは、人物設定と、どの条件でも同じ固定の指示だけだった。介入の文章も家族の返答も渡されていない。そのため、年長者役の条件差や、時点による変化は、介入の効果とは読めない。介入の文章を受け取っていたのは、ほかの家族役である。本文では、確信度の低下の約半分を介入前のものとして区別した。残りの半分も、介入の効果とは読めない。
+- **「行動を変えることを表明した」という読み**: 年長者役の発話は、家族から実際に何を言われたかを知らずに作られていた。家族の応答を受けて行動を変えると言った、とは読めない。発言と信念の変化を分けて考える、という問いは残す。
+- **介入文の不備は2件ではなく3件だった。** もう1件は、応答の要約だけが残り、家族へ向けた言葉がなかった。3件を除いても、人間研究との8つの整合判定は変わらない。ただし、事前に手口を知らせる応答についての仮説判定は、「弱い支持」から「方向として支持」へ変わった。1家族の扱いで判定が動くほど、標本が小さいということでもある。
+:::
 
 v9を50分かけてセルフ査読した。いちばん残ったのは、**信念と感情を分かちがたいことが、コミュニケーションを困難にしているのではないか**という感想だった。
 

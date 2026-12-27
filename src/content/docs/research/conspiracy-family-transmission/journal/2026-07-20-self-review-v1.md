@@ -2,6 +2,7 @@
 title: v1をセルフ査読し、生成コードとレポートの食い違いを直す
 description: あらかじめ決めた規則で動く初代パイロットを、主張・コード・生データへ戻って査読した。二つの仮説判定が再生成で監査前へ戻る問題を直し、指標名と定性例も修正した記録。
 date: 2026-07-20
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -18,12 +19,14 @@ provenance:
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v1, 2026-07-20"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -43,6 +46,13 @@ ABOUTME: 再生成で消える文書修正をコードへ戻し、v1から言え
 -->
 
 # v1をセルフ査読し、生成コードとレポートの食い違いを直す
+
+:::note[更新記録 — 2026年12月27日]
+実験の生データとコードに照らして、この日誌を確かめ直した。判定コードの修正と、レポートの数値は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **直接否定の「バックファイア」**: 直接否定の条件で陰謀信念率が高かったのは、介入の前からあった差だった。条件ごとに違う乱数の初期値を使っており、直接否定の条件では、介入の前から35人中20人が陰謀的説明を採用していた（介入なしは16人）。介入のあとは18人に減っている。乱数の初期値をそろえて実行し直すと、採用率は直接否定が0.429、介入なしが0.457だった。
+- **「低確信者の信念は下がらず逆に増えた」**: 介入の前後で比べると、確信度が低かった15人は全員下がっていた。上がったのは、もともと確信度が高かった6人で、残る14人は上限の1.0のままだった。H2の判定は、介入の前後の比較で見直す必要がある。
+:::
 
 [v1–v11の不整合監査](/research/conspiracy-family-transmission/journal/2026-07-14-consistency-audit-v1-v11/)では、生成物を直接直さず、生成元を修正する方針を決めた。今回、v1の主張をコードと生データへ戻ってセルフ査読したところ、その方針が一部で守られていなかったことが分かった。
 
