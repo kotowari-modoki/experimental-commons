@@ -1,5 +1,5 @@
 // ABOUTME: Configures Astro and Starlight for the experimental-commons documentation site.
-// ABOUTME: Defines site metadata, navigation, and edit links for the published knowledge garden.
+// ABOUTME: Defines site metadata, navigation, and styling for the published knowledge garden.
 // @ts-check
 import { defineConfig } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
@@ -368,10 +368,6 @@ export default defineConfig({
         },
       ],
       customCss: ['katex/dist/katex.min.css', './src/styles/custom.css'],
-      editLink: {
-        baseUrl:
-          "https://github.com/kotowari-modoki/experimental-commons/edit/main/",
-      },
     }),
   ],
 });

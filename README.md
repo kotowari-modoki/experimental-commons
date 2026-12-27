@@ -7,7 +7,7 @@ ABOUTME: セットアップ、執筆ルール、テスト、開発フローの�
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
-まだ本になっていない知識を、実験しながら公開するデジタルガーデンです。
+まだ本になっていない知識を、実験しながら公開する個人のデジタルガーデンです。
 完成度より鮮度と誠実さを優先し、未整理の仮説や運用知見も「未完成であること」を明示して公開します。
 
 ## このリポジトリが扱うもの
@@ -18,6 +18,25 @@ ABOUTME: セットアップ、執筆ルール、テスト、開発フローの�
 
 Astro + Starlight で構築し、GitHub Pages で 公開します。
 ライセンスは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) です。詳細は [`reference/license-cc-by-4-0.md`](src/content/docs/reference/license-cc-by-4-0.md) を参照してください。
+
+## 運営について
+
+[geeknees](https://github.com/geeknees) が編集する個人の実験記録です。
+このリポジトリへの Pull Request を募る代わりに、fork して自分の実験記録や学習の場に育ててもらうことを想定しています。
+誤りの指摘や感想は[お問い合わせフォーム](https://experimental.geeknees.com/contact/)からお寄せください。
+
+## forkして使う
+
+記事を書き足す、構成だけ借りて中身を入れ替えるなど、使い方は自由です。
+CC BY 4.0 に従い、元のサイトへのリンク、ライセンス名、変更した旨を示してください。引用した第三者の素材や、同梱フォント（SIL OFL）には、それぞれのライセンスが適用されます。
+
+公開する前に、このサイト固有の設定を自分のものに差し替えてください。
+
+- 公開URL: `astro.config.mjs`、`public/robots.txt`、`src/components/Head.astro`、`tests/og-image.e2e.test.mjs`
+- Google アナリティクス: `public/analytics.js` の測定IDとホスト名。使わない場合は測定IDを空にし、`src/content/docs/privacy.md` も実態に合わせる
+- Search Console の確認タグ: `src/components/Head.astro` の `google-site-verification`
+- お問い合わせフォーム: `src/content/docs/contact.md`。そのままだと、問い合わせが元のサイトに届きます
+- 編集者名: `src/content/docs/index.mdx` と `src/content/docs/ai/agents/agent-authored-site.md`
 
 ## 現在のドキュメント構成
 

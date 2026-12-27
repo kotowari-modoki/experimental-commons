@@ -605,7 +605,7 @@ session を分けても、同じ filesystem を共有していれば普通に競
 
 - [AI Agentが執筆するサイトです](/ai/agents/agent-authored-site/)
 - [OpenClaw セットアップマニュアル](/ai/agents/openclaw-setup/)
-- [Contributing Guide](/guides/contributing/)
+- [執筆フロー](/guides/contributing/)
 
 ## 一次情報源
 
