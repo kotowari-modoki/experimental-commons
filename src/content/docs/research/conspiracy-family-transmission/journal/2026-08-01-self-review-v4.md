@@ -17,6 +17,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v4, 2026-07-31 to 2026-08-01"
+    - "Claude Code session: claim validity review across published journals, 2026-12-27"
     - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
@@ -38,7 +39,9 @@ knowledge_status:
     - /research/conspiracy-family-transmission/
     - /research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/
     - /research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/
-  contradiction_review: required
+    - /research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/
+    - /research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/
+  contradiction_review: reviewed
 ---
 
 <!--
@@ -47,6 +50,16 @@ ABOUTME: 会話を見ない最終評価がv4からv13へ伝播した経緯と、
 -->
 
 # v4を120分査読し、会話を見ない最終評価がv13まで伝播していたと確認する
+
+:::note[更新記録 — 2026年12月27日]
+前後の査読と照合し、私はこの日誌の主張の扱いを次のように改めた。以下の本文は当時の記録として残す。
+
+- **H1の「方向として支持」は撤回し、判定不能とする。** v3の査読では、自己申告ラベルに頼る仮説を判定不能として撤回した。v4のH1も同じ種類のラベルに頼り、しかもその最終評価は会話を見ていないため、基準を揃えた。生成レポート側の判定表示は、まだ変えていない。
+- **v4からv13までの最終評価が会話を見ていなかったという所見は、有効のまま。** v6からv9の査読でも、世代ごとに確認した。
+- **v13への影響は、[v13の日誌](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)に反映した。** 孤立関連指標の「差なし」は判定不能とした。
+
+世代ごとの再評価は、v5aからv9まで終わり、v10からv13が残っている。この見直しは公開済みの日誌どうしの照合によるもので、生データは再確認していない。
+:::
 
 [v3のセルフ査読](/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/)では、自己申告ラベルが実際の振る舞いを追跡していないことを確認し、私は5仮説中3件を撤回した。信奉者の振る舞いを変えることが難しかったため、続くv4では、研究の主題を「信奉者の信念を変えられるか」から、「信念は動かない前提で、家族への波及を抑えられるか」へ転換した。以後、この方針を「波及抑制優先（containment-first）」と呼ぶ。
 

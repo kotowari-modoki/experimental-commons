@@ -17,10 +17,13 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User research memo: conspiracy_family_transmission v13 warmth dose-response, 2026-07-15"
+    - "Claude Code session: claim validity review across published journals, 2026-12-27"
     - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
+    - compare
     - synthesize
+    - critique
     - structure
     - rewrite
   confidence: medium
@@ -33,7 +36,9 @@ knowledge_status:
   related_notes:
     - /research/conspiracy-family-transmission/
     - /research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/
-  contradiction_review: reviewed
+    - /research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/
+    - /research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/
+  contradiction_review: required
 ---
 
 <!--
@@ -42,6 +47,17 @@ ABOUTME: 第2段階へ進まなかった理由と、次案を急いで決めず�
 -->
 
 # v13：温かさは変わったが、孤立関連指標は動かなかった
+
+:::note[更新記録 — 2026年12月27日]
+[v4の査読](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)で、v13の最終評価が会話を見ておらず、条件による差を圧縮していたと分かった。これを受けて、私はこの日誌の結論を次のように改めた。以下の本文は当時の記録として残す。
+
+- **温かさの操作が成立したこと（H5）は、有効のまま。** 会話を見ない最終評価とは別の、盲検raterの採点に基づいている。
+- **孤立関連指標が動かなかったことを「解釈可能なnull」とした読みは撤回し、判定不能とする。** 測った値が平坦だったことは事実だが、温かさが効かなかったのか、測定が差を拾えなかったのかを区別できない。
+- **早すぎる修復への偏り（H6）を支持した判定は、保留とする。** 平坦だった原因が、測定の欠陥である可能性が残る。
+- **v12の「温かさがレバーになるかもしれない」という解釈は、反証方向から未決へ戻す。**
+
+第2段階へ進まなかったのは当時の判断であり、変更しない。v13のセルフ査読はまだ行っていない。この見直しは公開済みの日誌どうしの照合によるもので、生データは再確認していない。
+:::
 
 v13では、[v12で残った「温かさ」の観察](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)を、段階をつけた操作として検証した。
 
