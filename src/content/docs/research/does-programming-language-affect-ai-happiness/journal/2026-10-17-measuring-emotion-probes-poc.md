@@ -2,6 +2,7 @@
 title: AIの「楽しさ」を測れる形にする 無料GPUでの試行と最初のつまずき
 description: 手元にGPUがない前提で、Colab無料枠のQwen3-4Bに感情プローブを当て、RubyとPythonを比べる小規模な試行を1日で組んだ記録。happyが何にでも合格したゲートと、同じ値の数えすぎに気づいて手順を直した。
 date: 2026-10-17
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -20,11 +21,13 @@ provenance:
     - "Claude Code research session: Does Programming Language Affect AI Happiness, 2026-10-17 to 2026-10-18"
     - https://www.anthropic.com/research/emotion-concepts-function
     - https://github.com/50s-zerotohero/emotion-qwen
+    - "Claude Code session: fact check against aggregated results and public sources, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/does-programming-language-affect-ai-happiness/
@@ -42,6 +45,15 @@ ABOUTME: 無料GPUという制約、ゲートの作り直し、擬似反復の�
 -->
 
 # AIの「楽しさ」を測れる形にする 無料GPUでの試行と最初のつまずき
+
+:::note[更新記録 — 2026年12月27日]
+実装と公開資料に照らして、この日誌を確かめ直しました。次の2点は改めます。以下の本文は当時の記録として残します。
+
+- **まつもとゆきひろさんの言葉**: 2003年のインタビューでの発言ではありません。まつもとさんが以前に書いたRubyの紹介記事の一節を、[インタビューの聞き手が引用したもの](https://www.artima.com/articles/the-philosophy-of-ruby)です。
+- **感情の方向の作り方**: 「感情ごとの平均と、中立な文章の平均との差」ではありません。正しくは、感情ごとの平均から全感情の平均を引き、中立な文章に共通する成分を取り除いたものです。中立な文章は、zの基準にも使っています。
+
+公開中のZenn記事には、まだ反映していません。
+:::
 
 ## 冗談のような問いから始めた
 

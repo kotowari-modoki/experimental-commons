@@ -2,6 +2,7 @@
 title: プログラミング言語はAIの「幸福」を変えるか 開発日誌
 description: Rubyはプログラマーを幸せにするなら、AIがRubyを書くときにもモデル内部で「楽しさ」に当たる表現が強まるのかを、Qwen3-4Bの内部表現で確かめた研究の開発日誌の入口。
 date: 2026-10-24
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -19,12 +20,14 @@ provenance:
     - https://www.anthropic.com/research/emotion-concepts-function
     - "User reflection: contrast between the study results and DHH's Rails World 2026 keynote, 2026-10-24"
     - https://www.youtube.com/watch?v=vDjW_dRyKXY
+    - "Claude Code session: fact check against aggregated results and public sources, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   review_needed: true
 knowledge_status:
@@ -56,9 +59,9 @@ Rubyは「プログラマーを幸せにする」ことを設計目標に掲げ�
 | 実験 | Phase 1（小規模な試行）、Phase 2（5言語の本実験）、Phase 3（価値概念での読み直し）を完了 |
 | 結論 | 今回の測り方では、AIがRubyを書いても、AI内部の「楽しさ」は他の言語より強くならなかった |
 | 公開 | Zenn記事を公開済み。コードとデータは未公開 |
-| セルフ査読 | 未実施。主張と生データの照合、第三者による追試も未実施 |
+| セルフ査読 | 2026年12月27日に、日誌の主張を集計値と公開資料に照合済み。測定の生データからの再計算と、第三者による追試は未実施 |
 
-最終更新: 2026-10-24。開発期間（2026-10-17〜10-23）を3本の日誌に分けて記録し、公開後に、DHHのRails World 2026基調講演と結果を対比した振り返りを加えました。
+最終更新: 2026-12-27。日誌4本を照合し、言いすぎや誤りを各日誌の冒頭の更新記録で直しました。結論は変わりません。開発期間（2026-10-17〜10-23）を3本の日誌に分けて記録し、公開後に、DHHのRails World 2026基調講演と結果を対比した振り返りを加えました。
 
 ## この研究で使う用語
 
@@ -77,7 +80,8 @@ Rubyは「プログラマーを幸せにする」ことを設計目標に掲げ�
 
 ## 次に残っていること
 
-- 公開した記事の主張と、手元の測定値・コードを照合するセルフ査読
+- 照合で見つかった誤りの、公開済みのZenn記事への反映
+- 測定の生データからの再計算を含むセルフ査読
 - Qwen3-4B以外のモデルや別の層での追試
 - ゲートに落ちて測れなかった概念（不満、満足、安心など）を、基準を後から動かさずに測る方法の検討
 - 実装と測定データの公開範囲の判断
@@ -86,3 +90,8 @@ Rubyは「プログラマーを幸せにする」ことを設計目標に掲げ�
 
 - [Ruby はプログラマーを幸せにする。では AI も幸せにするのか？ LLM の中を覗いて確かめた（Zenn）](https://zenn.dev/geeknees/articles/e144c89d066189)
 - [Anthropic: Emotion Concepts and their Function in a Large Language Model](https://www.anthropic.com/research/emotion-concepts-function)
+
+## 更新履歴
+
+- **2026年12月27日** — 日誌4本を集計値と公開資料に照合し、現在地と残りの作業を改めました。結論は変えていません。
+- **2026年10月24日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/a71fc96f4234fadf817799eac9f75fd07acdd288/src/content/docs/research/does-programming-language-affect-ai-happiness/index.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/research/does-programming-language-affect-ai-happiness/index.md)は GitHub で読めます。

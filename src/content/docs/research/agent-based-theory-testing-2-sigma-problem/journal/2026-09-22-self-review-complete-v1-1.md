@@ -2,6 +2,7 @@
 title: 論文を120分査読し、v1.1公開でセルフ査読を一区切りにする
 description: 全13件のセルフ査読と論文の全体通読を終え、v1.1.0を公開した。数値の確認、機構説明の撤回、未測定値の開示を経て、今回完了したことと研究上残る限界を整理する。
 date: 2026-09-22
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -21,6 +22,7 @@ provenance:
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem/blob/v1.1.0/experiments/bloom_1n_vs_1on1/results/reviews/REVIEW-paper.md
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem/blob/v1.1.0/experiments/bloom_1n_vs_1on1/results/2026-06-16-paper-draft.md
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem/releases/tag/v1.1.0
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - compare
@@ -28,6 +30,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   review_needed: true
 knowledge_status:
@@ -44,6 +47,17 @@ ABOUTME: 説明の訂正、測定上の限界、公開作業の完了を区別�
 -->
 
 # 論文を120分査読し、v1.1公開でセルフ査読を一区切りにする
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データと論文v1.1.0を照合し、次の点を改める。論文にはまだ反映していない。以下の本文は当時の記録として残す。
+
+- **v7bの「8名は手順を教える介入も受けていない」**: 誤りだった。8名も、通常の授業や個別指導の中で正しい順序を教わっていた。言えるのは、教育後の記憶に手順の欠損が見当たらず、混乱を作る処理が手順の欄に触れていなかったことまでである（[v7a・v7bの日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)）。機構の説明を撤回した判断は変わらない。
+- **数値の照合が示すこと**: 一致したのは、保存された採点結果との間である。採点の正しさまでは確かめていなかった。v9bとv9cでは、読み取れなかった回答が不正解に数えられていた（[v9cの日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)）。
+- **「評価課題では同じ傾向が見られず」**: 根拠にしたv9cの17.6%は、34件中18件が読み取り失敗だった。v9c2では、同じ問題の正答率は97.4%で、計算問題の中で最も高い。講義と重なるもう1問は74.0%で目立って高くはなく、重複の影響はどちらとも言えない。
+- **「再計算できない資料」**: 切り分け実験の主な得点は、公開されている得点表から再計算できた（[切り分け実験の日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)）。
+- **規則の組み合わせの50%、85%、12%**: v9cの50%は、最後の答えで採点すると62%になる。大きく振れたことは変わらない。
+- **持ち越し一覧の誤り**: 訂正したのは切り分け実験の査読記録と論文である。持ち越し一覧の項目A5には、「3世代とも2人討論と講義条件が両端」という記述が、処置済みの項目として残っている。
+:::
 
 Agent-Based Theory Testingの査読が終わり、v1.1.0を公開した。これでセルフ査読はいったん完了とする。
 
