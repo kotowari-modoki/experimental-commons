@@ -1,7 +1,8 @@
 ---
-// ABOUTME: Lists the most recently dated docs pages for the top page's "新着" section.
+// ABOUTME: Lists the most recently dated articles for the top page's "新着" section.
 // ABOUTME: Sorts by frontmatter `date` descending and shows title, date, and status.
 import { getCollection } from 'astro:content';
+import { getRecentDocs } from '../lib/navigation.js';
 import { formatPageDate, getStatusEmoji } from './page-metadata.js';
 
 interface Props {
@@ -13,18 +14,7 @@ const { limit = 10 } = Astro.props;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
-/** Pages that are entry points or system pages, not "articles". */
-const EXCLUDED_IDS = new Set(['', 'index', '404']);
-
-const toTime = (value: unknown): number => {
-  const time = new Date(value as string | Date).getTime();
-  return Number.isNaN(time) ? -Infinity : time;
-};
-
-const recent = (await getCollection('docs'))
-  .filter((entry) => !EXCLUDED_IDS.has(entry.id))
-  .sort((a, b) => toTime(b.data.date) - toTime(a.data.date))
-  .slice(0, limit);
+const recent = getRecentDocs(await getCollection('docs'), limit);
 ---
 
 {

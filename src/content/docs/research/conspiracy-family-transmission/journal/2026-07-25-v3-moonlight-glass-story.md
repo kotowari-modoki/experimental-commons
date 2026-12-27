@@ -17,7 +17,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User observation memo: conspiracy_family_transmission v3 grandparent transcript, 2026-07-25"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -175,4 +175,4 @@ v3のセルフ査読では、今回の創作上の面白さと、実験全体か
 ## 一次情報源
 
 - 著者によるv3祖父母エージェント会話の観察メモ（2026-07-25）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）

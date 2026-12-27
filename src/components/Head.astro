@@ -1,6 +1,6 @@
 ---
 // ABOUTME: Extends Starlight's head with social images, structured data, discovery links, and verification.
-// ABOUTME: Renders Mermaid diagrams from pre-mermaid blocks after each page load.
+// ABOUTME: Loads the Mermaid runtime only on pages that contain diagrams, then renders them.
 import StarlightHead from "@astrojs/starlight/components/Head.astro";
 import SocialImage from './SocialImage.astro';
 import { createDocImage, getImageUrl } from '../lib/og-image.js';
@@ -38,12 +38,11 @@ const markdownUrl =
 {jsonLd && <script is:inline type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />}
 
 <script>
-	import mermaid from 'mermaid';
-
-	mermaid.initialize({ startOnLoad: false });
-
-	const renderMermaid = () => {
-		mermaid.run({ querySelector: 'pre.mermaid' });
+	const renderMermaid = async () => {
+		if (!document.querySelector('pre.mermaid')) return;
+		const { default: mermaid } = await import('mermaid');
+		mermaid.initialize({ startOnLoad: false });
+		await mermaid.run({ querySelector: 'pre.mermaid' });
 	};
 
 	if (document.readyState === 'loading') {

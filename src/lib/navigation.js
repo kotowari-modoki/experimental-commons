@@ -4,6 +4,12 @@ import { SECTION_LABELS } from './structured-data.js';
 
 const EXCLUDED_IDS = new Set(['', 'index', '404', 'research/journal-template']);
 
+/** Docs served at `/` or `/404.html`, so `/<id>/` does not exist for them. */
+const UNROUTED_IDS = new Set(['', 'index', '404']);
+
+/** Pages about the site itself; their updates are not news for readers. */
+const SITE_GUIDANCE_IDS = new Set(['contact', 'privacy', 'guides/contributing']);
+
 /**
  * @typedef {{
  *   slug: string;
@@ -164,6 +170,34 @@ export function selectRelatedDocs(docs, currentSlug, tags, limit = 4) {
 		})
 		.slice(0, limit)
 		.map(({ entry }) => entry);
+}
+
+/**
+ * @template {{ id: string; data: { draft?: boolean } }} T
+ * @param {T[]} docs
+ * @returns {T[]}
+ */
+export function getTaggableDocs(docs) {
+	return docs.filter((entry) => !entry.data.draft && !UNROUTED_IDS.has(entry.id));
+}
+
+/**
+ * @template {{ id: string; data: { date?: Date | string; draft?: boolean } }} T
+ * @param {T[]} docs
+ * @param {number} limit
+ * @returns {T[]}
+ */
+export function getRecentDocs(docs, limit) {
+	return docs
+		.filter(
+			(entry) =>
+				!entry.data.draft &&
+				!EXCLUDED_IDS.has(entry.id) &&
+				!SITE_GUIDANCE_IDS.has(entry.id) &&
+				!entry.id.startsWith('reference/'),
+		)
+		.sort((a, b) => toTime(b.data.date) - toTime(a.data.date))
+		.slice(0, limit);
 }
 
 /**

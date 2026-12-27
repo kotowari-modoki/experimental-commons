@@ -17,7 +17,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v4, 2026-07-31 to 2026-08-01"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -156,4 +156,4 @@ v4で機能していた測定は、すべて登場人物を演じたモデル自
 ## 一次情報源
 
 - 著者によるv4セルフ査読メモ（2026-07-31から2026-08-01、未公開研究から公開範囲を指定）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）

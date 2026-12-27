@@ -19,7 +19,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v7, 2026-08-22"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -119,5 +119,5 @@ v7のセルフ査読そのものは完了した。生成レポートには、差
 ## 一次情報源
 
 - 著者によるv7セルフ査読メモ（2026-08-22）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）
 - [v6のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)

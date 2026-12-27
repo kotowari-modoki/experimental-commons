@@ -101,9 +101,8 @@ tags:
 
 ### 一次情報
 
-- [Nissan Institute: Valedictory Lecture – A ‘Class’-Less Society Japan?](https://www.nissan.ox.ac.uk/event/no-title-3)
 - [Oxford DPIR: Valedictory Lecture – A ‘Class’-Less Society Japan?](https://www.politics.ox.ac.uk/event/valedictory-lecture-class-less-society-japan-how-inequality-interpreted-without-concept-class)
-- [録画案内](https://www.nissan.ox.ac.uk/article/professor-takehiko-kariyas-valedictory-lecture-is-now-available-by-request-on-our-official-y)
+- Nissan Institute の講義案内と録画案内は、2026-12-27 時点でサイトごと閲覧できません。案内によると、録画は申請すると視聴できる形式でした。
 
 ## 4. Hugh Whittaker
 
@@ -124,7 +123,7 @@ tags:
 ### 一次情報
 
 - [Oxford DPIR: Valedictory Lecture: Technology Innovation, Entrepreneurship and Governance](https://www.politics.ox.ac.uk/event/valedictory-lecture-technology-innovation-entrepreneurship-and-governance-retrospective-40)
-- [Nissan Institute: Hugh Whittaker Valedictory Lecture](https://www.nissan.ox.ac.uk/event/valedictory-lecture-technology-innovation-entrepreneurship-and-governance-a-retrospective-of-4)
+- Nissan Institute の講義案内は、2026-12-27 時点でサイトごと閲覧できません。
 
 ## 5. 周辺に置きたい講演: Hiroshi Ishii
 

@@ -18,7 +18,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v5a, 2026-08-09"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -121,5 +121,5 @@ v5aのセルフ査読は完了した。結果は単純な「中間条件なし�
 ## 一次情報源
 
 - 著者によるv5aセルフ査読メモ（2026-08-09）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）
 - [v4のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)

@@ -17,7 +17,7 @@ tags:
 「生命とはなにか？ ～ALIFEの研究から～」の内容を、公開情報ベースでまとめたメモです。
 
 講義パートは、[YouTube の公開動画](https://www.youtube.com/watch?v=flanye5m9K8) と
-[東京大学の最終講義案内](https://www.c.u-tokyo.ac.jp/info/news/events/last_lecture_AY2025.html)
+[東京大学の最終講義案内](https://www.u-tokyo.ac.jp/ja/about/info/last_lecture_Mar_AY2025.html)
 を一次情報源としつつ、補助的に
 [非公式の講義録](https://note.com/mass3behappy/n/na324a7ebda0c)
 も参照しています。動画の全文書き起こしをこちらで直接検証できていない箇所はあるため、細部は要検証です。
@@ -148,7 +148,7 @@ tags:
 
 ## 一次情報源と参考
 
-- [池上高志教授 最終講義案内（東京大学）](https://www.c.u-tokyo.ac.jp/info/news/events/last_lecture_AY2025.html)
+- [池上高志教授 最終講義案内（東京大学）](https://www.u-tokyo.ac.jp/ja/about/info/last_lecture_Mar_AY2025.html)
 - [生命とはなにか？ ～ALIFEの研究から～（YouTube）](https://www.youtube.com/watch?v=flanye5m9K8)
 - [Artificial Life online resources](https://alife.org/online-resources/)
 - [Alan Turing, "The Chemical Basis of Morphogenesis" の DOI を辿る解説](https://pmc.ncbi.nlm.nih.gov/articles/PMC4360114/)

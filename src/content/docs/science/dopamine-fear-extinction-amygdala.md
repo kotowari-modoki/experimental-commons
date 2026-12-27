@@ -121,5 +121,5 @@ PTSD や不安障害では、過去の恐怖体験に関連する状況に対し
 ## 参考
 
 - [Zhang, Flick, Rizzo, Pignatelli, Tonegawa. Dopamine induces fear extinction by activating the reward-responding amygdala neurons. PNAS 2025, 122(18):e2501331122](https://doi.org/10.1073/pnas.2501331122)（[PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12067255/)）
-- [MIT News: Dopamine signals when a fear can be forgotten (2025-05-07)](https://news.mit.edu/2025/dopamine-signals-when-a-fear-can-be-forgotten-0507)
+- [MIT News: Dopamine signals when a fear can be forgotten (2025-05-07)](https://news.mit.edu/2025/dopamine-signals-when-fear-can-be-forgotten-0507)
 - [背景研究: Kim, Pignatelli et al. Antagonistic negative and positive neurons of the basolateral amygdala. Nature Neuroscience 2016](https://doi.org/10.1038/nn.4414)

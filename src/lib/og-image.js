@@ -2,6 +2,7 @@
 // ABOUTME: Shares one contract between static image endpoints and HTML head tags.
 import { createHash } from 'node:crypto';
 import { formatPageDate } from '../components/page-metadata.js';
+import { getTaggableDocs } from './navigation.js';
 
 export const IMAGE_WIDTH = 1200;
 export const IMAGE_HEIGHT = 630;
@@ -78,8 +79,7 @@ export function createTopicImage(topic) {
 export function getCollectionImages(docs, includeDrafts = false) {
 	// Match Starlight's production draft policy; PNG files are public assets too.
 	const articles = docs.filter(({ data }) => includeDrafts || !data.draft);
-	// Tag index routes currently cover the full collection, including draft tags.
-	const tags = new Set(docs.flatMap(({ data }) => data.tags ?? []));
+	const tags = new Set(getTaggableDocs(docs).flatMap(({ data }) => data.tags ?? []));
 	return [...articles.map(createDocImage), ...Array.from(tags, createTagImage)];
 }
 
