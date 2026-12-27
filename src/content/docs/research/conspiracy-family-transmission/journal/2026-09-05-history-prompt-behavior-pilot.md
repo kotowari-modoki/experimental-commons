@@ -18,7 +18,7 @@ provenance:
   source_type: ai_session
   source_ref:
     - "User research memo: gpt-6-astra brainstorming and Claude Sonnet 5 six-case pilot, 2026-09-05"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - compare
@@ -121,7 +121,7 @@ Claude Sonnet 5を使い、与える文脈を3種類に分けた。それぞれ2
 ## 一次情報源
 
 - 著者による `gpt-6-astra` との壁打ちと6件の予備試行の報告（2026-09-05）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）
 - [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
 - [v13：温かさは変わったが、孤立関連指標は動かなかった](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)
 - [v7を査読し、順序と用量の実験で出力制御の難しさに突き当たる](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)

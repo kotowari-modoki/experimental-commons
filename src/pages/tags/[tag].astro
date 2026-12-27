@@ -6,11 +6,12 @@ import ThemeProvider from '@astrojs/starlight/components/ThemeProvider.astro';
 import DirectoryHeader from '../../components/DirectoryHeader.astro';
 import SocialImage from '../../components/SocialImage.astro';
 import { formatPageDate, getStatusEmoji } from '../../components/page-metadata.js';
+import { getTaggableDocs } from '../../lib/navigation.js';
 import { createTagImage } from '../../lib/og-image.js';
 import { buildSiteUrl, buildTagJsonLd, serializeJsonLd } from '../../lib/structured-data.js';
 
 export async function getStaticPaths() {
-  const docs = await getCollection('docs');
+  const docs = getTaggableDocs(await getCollection('docs'));
   const tagSet = new Set(docs.flatMap((entry) => entry.data.tags ?? []));
   const toTime = (value: Date | string | undefined) => {
     const t = value ? new Date(value).getTime() : -Infinity;
@@ -22,7 +23,7 @@ export async function getStaticPaths() {
     props: {
       tag,
       entries: docs
-        .filter((entry) => !entry.data.draft && (entry.data.tags ?? []).includes(tag))
+        .filter((entry) => (entry.data.tags ?? []).includes(tag))
         .sort((a, b) => toTime(b.data.date) - toTime(a.data.date)),
     },
   }));

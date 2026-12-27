@@ -19,7 +19,7 @@ provenance:
   source_ref:
     - "User research interpretation memo: conspiracy_family_transmission v9, 2026-07-08"
     - "User self-review and reflection: conspiracy_family_transmission v9, 2026-09-12"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -148,6 +148,6 @@ v9のセルフ査読は完了し、14件の所見すべてに処置を付けた�
 
 - 著者によるv9実行時の考察（2026-07-08）
 - 著者によるv9セルフ査読と、信念・感情についての振り返り（2026-09-12）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）
 - [v8のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)
 - [過去の発話を与えた6件の予備試行](/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/)

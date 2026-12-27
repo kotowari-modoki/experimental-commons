@@ -18,7 +18,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v3, 2026-07-25"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -227,4 +227,4 @@ v3のセルフ査読は一区切りついた。修正予定のreportと判定コ
 ## 一次情報源
 
 - 著者によるv3セルフ査読メモ（2026-07-25、未公開研究から公開範囲を指定）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）

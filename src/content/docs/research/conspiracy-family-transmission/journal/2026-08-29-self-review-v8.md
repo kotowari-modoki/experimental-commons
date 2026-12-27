@@ -21,7 +21,7 @@ provenance:
     - "User research interpretation memo: conspiracy_family_transmission v8, 2026-07-08"
     - "User self-review memo: conspiracy_family_transmission v8, 2026-08-29"
     - "User daily reflection: family plans and review rhythm, 2026-08-29"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - summarize
@@ -158,7 +158,7 @@ v8のセルフ査読そのものは完了した。8件の所見には処置を�
 - 著者によるv8実行時の考察（2026-07-08）
 - 著者によるv8セルフ査読メモ（2026-08-29）
 - 著者による当日の作業リズムについての振り返り（2026-08-29）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）
 - [v7のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)
 - [v6のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)
 - [v4のセルフ査読日誌](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)

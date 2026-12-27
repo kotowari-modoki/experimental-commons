@@ -6,6 +6,8 @@ import assert from 'node:assert/strict';
 import {
 	buildBreadcrumbs,
 	buildTagDirectory,
+	getRecentDocs,
+	getTaggableDocs,
 	selectRelatedDocs,
 } from '../src/lib/navigation.js';
 
@@ -73,4 +75,38 @@ test('buildTagDirectory counts published tags and sorts by count descending then
 		{ tag: 'agents', count: 1 },
 		{ tag: 'math', count: 1 },
 	]);
+});
+
+test('getTaggableDocs keeps only docs that tag pages can link to', () => {
+	const docs = [
+		{ id: 'index', data: { tags: ['garden'] } },
+		{ id: '404', data: { tags: ['site'] } },
+		{ id: 'draft', data: { draft: true, tags: ['secret'] } },
+		{ id: 'research/journal-template', data: { tags: ['template'] } },
+		{ id: 'a', data: { tags: ['ai'] } },
+	];
+
+	assert.deepEqual(
+		getTaggableDocs(docs).map((entry) => entry.id),
+		['research/journal-template', 'a'],
+	);
+});
+
+test('getRecentDocs lists newest articles without drafts or site guidance pages', () => {
+	const docs = [
+		{ id: 'index', data: { date: new Date('2026-12-31') } },
+		{ id: 'contact', data: { date: new Date('2026-12-30') } },
+		{ id: 'privacy', data: { date: new Date('2026-12-30') } },
+		{ id: 'guides/contributing', data: { date: new Date('2026-12-30') } },
+		{ id: 'reference/content-schema', data: { date: new Date('2026-12-30') } },
+		{ id: 'draft', data: { date: new Date('2026-12-29'), draft: true } },
+		{ id: 'old', data: { date: new Date('2026-01-01') } },
+		{ id: 'guides/new', data: { date: new Date('2026-06-01') } },
+		{ id: 'mid', data: { date: new Date('2026-03-01') } },
+	];
+
+	assert.deepEqual(
+		getRecentDocs(docs, 2).map((entry) => entry.id),
+		['guides/new', 'mid'],
+	);
 });

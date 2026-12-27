@@ -16,7 +16,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User research memo: backdated consistency audit across v1-v11, 2026-07-14"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - synthesize
@@ -131,4 +131,4 @@ C は設計時に想定した表の構成と、実際に出力された表がず
 ## 一次情報源
 
 - 著者による整合性監査の研究メモ（2026-07-14、未公開研究から公開範囲を指定）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）

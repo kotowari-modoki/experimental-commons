@@ -32,7 +32,7 @@ provenance:
     - "User observation memo: YouTube recommendations and the spread of conspiratorial narratives, 2026-07-29"
     - https://x.com/rootsy/status/2082027473106301437
     - https://x.com/rootsy/status/2082257460723925302
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - synthesize
@@ -137,4 +137,4 @@ v10以前の査読・開発メモは将来遡って追加する可能性があ�
 - 著者によるYouTubeレコメンドと陰謀論的言説の拡散についての観察メモ（2026-07-29）
 - [地方で聞いた陰謀論的ナラティブについての投稿](https://x.com/rootsy/status/2082027473106301437)
 - [党派性の薄い層とYouTube動画についての続報](https://x.com/rootsy/status/2082257460723925302)
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）

@@ -17,7 +17,7 @@ provenance:
   source_type: manual_note
   source_ref:
     - "User research memo: conspiracy_family_transmission v13 warmth dose-response, 2026-07-15"
-    - https://github.com/geeknees/conspiracy_family_transmission
+    - "geeknees/conspiracy_family_transmission (private repository)"
   ai_process:
     - extract
     - synthesize
@@ -148,4 +148,4 @@ v12では、少数の観察点（n=3）から、温かさが孤立関連の状�
 ## 一次情報源
 
 - 著者によるv13 warmth dose-responseの研究メモ（2026-07-15、未公開研究から公開範囲を指定）
-- [geeknees/conspiracy_family_transmission](https://github.com/geeknees/conspiracy_family_transmission)
+- `geeknees/conspiracy_family_transmission`（非公開リポジトリ）

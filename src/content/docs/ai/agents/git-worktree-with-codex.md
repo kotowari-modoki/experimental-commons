@@ -617,7 +617,7 @@ session を分けても、同じ filesystem を共有していれば普通に競
 - [Gemini CLI: configuration](https://geminicli.com/docs/reference/configuration/)
 - [Gemini CLI: Provide context with GEMINI.md files](https://geminicli.com/docs/cli/gemini-md/)
 - [GitHub Copilot CLI: getting started](https://docs.github.com/en/copilot/how-tos/copilot-cli/cli-getting-started)
-- [GitHub Copilot CLI: using Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli-agents/overview)
+- [GitHub Copilot CLI: using Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview)
 - [GitHub Copilot CLI: configure Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/configure-copilot-cli)
 - [GitHub Copilot CLI: add custom instructions](https://docs.github.com/en/copilot/how-tos/copilot-cli/add-custom-instructions)
 - [Claude Code quickstart](https://code.claude.com/docs/en/quickstart)
