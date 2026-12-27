@@ -2,6 +2,7 @@
 title: 反復数だけ戻した実験を20分査読し、25ポイント差とL6採点経路を問い直す
 description: v9c2の是正のうち独立討論の反復だけを1本へ戻した切り分け実験をセルフ査読した。25ポイント差は準備確認53%と小標本のため反復数へ帰属できず、自由記述では意味判定の結果が正誤欄へ保存されない新しい不具合も見つかった。
 date: 2026-09-05
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -25,6 +26,7 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v9c2 ablation, 2026-09-05"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -33,6 +35,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -56,6 +59,17 @@ ABOUTME: 25ポイント差を単一要因へ帰属できない理由と、L6の�
 -->
 
 # 反復数だけ戻した実験を20分査読し、25ポイント差とL6採点経路を問い直す
+
+:::note[更新記録 — 2026年12月27日]
+この日誌では、元のデータベースがないため再計算できないと書いた。しかし、**対象実行の得点表、記憶、討論の会話は公開リポジトリに残っていて、主な数値は再計算できた。** 以下の本文は当時の記録として残す。
+
+- **再計算できたもの**: 条件別とタイプ別の得点、準備確認の正答数、独立討論の本数。いずれもレポートと一致した。確かめられないのは、回答の原文、確信度、トークン数である。
+- **L6の不具合**: 対象実行でも起きていた。得点表のL6は34件すべてが意味判定を通り、11〜19点が付いていたが、正誤欄は空だった。
+- **25ポイント差**: 2人討論には、4タイプのうち得点が最も高い2タイプしかいなかった。全条件を同じ2タイプに絞ると、2人討論と講座＋自己省察の差は22.2ポイントになり、首位は4人討論（77.8%）に替わる。
+- **3世代の最大差の比較**: v9cの37.5ポイントはL6を含む10問、ほかの2つはL6を除く9問の値だった。9問にそろえると、v9cは41.7、今回は25.0、v9c2は10.6ポイントになる。
+- **準備確認の世代比較**: v9cの「複数規則の組み合わせ」50%には、読み取れず不正解とされた回答が含まれる。最後の答えで採点すると62%である（[v9cの日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-29-self-review-v9c/)）。今回の12%との大きな開きは残る。
+- **高い確信を示した誤答率**: 今回の15%は9問の値なので、並べるべきv9cの値は12.9%ではなく14.1%である。
+:::
 
 [v9c2のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2/)では、各討論条件を独立に5本生成すると、教育条件間の最大差が約10ポイントになった。一つ前のv9cは各条件1本の討論で、最大差は37.5ポイントだった。そこで、v9c2のほかの修正を残したまま、独立討論だけを各条件1本へ戻す切り分け実験を行っていた。
 

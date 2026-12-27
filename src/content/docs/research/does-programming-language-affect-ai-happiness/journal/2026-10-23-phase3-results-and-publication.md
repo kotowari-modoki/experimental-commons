@@ -2,6 +2,7 @@
 title: 価値の概念で測り直しても、言語差は消えた
 description: 本実験の600エピソードを価値に近い5概念で読み直し、自分で書いたコードと他人のコードとして読んだ値を引き算すると、言語差は残らなかった。Google Driveで行が欠けた失敗と、結論をZenn記事として公開するまでの記録。
 date: 2026-10-23
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -18,11 +19,13 @@ provenance:
   source_ref:
     - https://zenn.dev/geeknees/articles/e144c89d066189
     - "Claude Code research session: Does Programming Language Affect AI Happiness, 2026-10-21 to 2026-10-23"
+    - "Claude Code session: fact check against aggregated results and public sources, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/does-programming-language-affect-ai-happiness/
@@ -42,6 +45,16 @@ ABOUTME: 事前登録した結論、後から足した確認、データ欠落�
 -->
 
 # 価値の概念で測り直しても、言語差は消えた
+
+:::note[更新記録 — 2026年12月27日]
+実験の集計値と公開資料に照らして、この日誌を確かめ直しました。表の数値は一致しましたが、次の点は改めます。以下の本文は当時の記録として残します。
+
+- **読むだけでも「まったく同じ並び」**: 正しくは「ほぼ同じ並び」です。Go・JS・Rustが高く、RubyとPythonが低いことは同じですが、JSとRust、PythonとRubyの順は入れ替わっています。
+- **失敗への反応は「言語差のおよそ10倍」**: 多くの感情でRubyとPythonの差と比べた場合の目安です。書いたコードでの5言語の差と比べると、happyで約1.6倍、calmで約6倍でした。guiltyとinspiredでは、言語差のほうが大きくなっています。
+- **「Rubyが人間を楽しくさせるのは」**: 人間がRubyで楽しくなることは、この研究では測っていません。その理由として挙げた書きやすさや文化も、推測です。
+
+**AIがRubyを書いても、AIの中の「楽しさ」が他の言語より強くならなかった、という結論は変わりません。** 公開中のZenn記事には、まだ反映していません。
+:::
 
 [前回の日誌](/research/does-programming-language-affect-ai-happiness/journal/2026-10-21-rethinking-hypotheses-after-phase2/)で固定した計画に沿って、10月21日から23日にかけて第3段階（Phase 3）を実行しました。
 この日誌は、その結果と、結論をZenn記事として公開するまでの記録です。

@@ -2,6 +2,7 @@
 title: Rubyの「幸福」は人間のためのものだった DHHの基調講演と並べて読む
 description: 研究結果を、DHHがRails World 2026の基調講演で語った「人間は英語で指示し、エージェントがRustを書く」という分業と並べ、AIは人ではないという解釈がどこまで言えるかを整理した。
 date: 2026-10-24
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -21,6 +22,7 @@ provenance:
     - https://www.youtube.com/watch?v=vDjW_dRyKXY
     - https://www.rubyevents.org/talks/opening-keynote-rails-world-2026
     - https://zenn.dev/geeknees/articles/e144c89d066189
+    - "Claude Code session: fact check against aggregated results and public sources, 2026-12-27"
   ai_process:
     - extract
     - translate
@@ -49,6 +51,24 @@ ABOUTME: 「AIは人ではない」という研究者の解釈と、データが
 -->
 
 # Rubyの「幸福」は人間のためのものだった DHHの基調講演と並べて読む
+
+:::note[更新記録 — 2026年12月27日]
+実験の集計値と、公式動画の英語字幕に照らして、この日誌を確かめ直しました。次の点は改めます。以下の本文は当時の記録として残します。
+
+**講演について**
+
+- **"Agents like Rust?" は「問いかけの形」**: 疑問符は自動字幕だけにあります。同じ動画のもう一つの英語字幕では、"Agents like Rust." と言い切る形です。分業の話の一部だという読みは変わりません。
+- **「概算では、CPUは99%、メモリは95%減った」**: 概算と述べているのは、その後の、ピーク時の通信もRaspberry Pi 1台でさばけそうだという部分です。99%と95%は言い切っています。
+- **時刻**: 引用に付けた時刻は、実際の発言より最大で1分ほど早いものがあります。
+
+**研究結果について**
+
+- **読むだけでも「同じ順位」**: 正しくは「ほぼ同じ順位」です。値の近いPythonとRubyは入れ替わっています。
+- **失敗への反応は「言語差のおよそ10倍」**: 多くの感情でRubyとPythonの差と比べた場合の目安です。書いたコードでの5言語の差と比べると、happyで約1.6倍、calmで約6倍で、言語差のほうが大きい感情もあります。
+- **「内部表現は他の言語と変わらなかった」**: 言いすぎでした。価値に近い5概念では、コードの文字列への反応を差し引くと、**有意な**言語差は検出されませんでした。課題は12個なので、小さな差は見逃している可能性があります。感情では、inspiredでRubyがPythonより少し高く、その原因は区別できていません。
+- **コードの短さが「内部表現にも影響していました」**: 確かめたのは、コードの長さと値が相関していたことまでです。
+- **「Rubyが人間を楽しくさせる仕組み」**: 人間の側は測っていないので、「人間と同じ形では作用していなかった」とは比べられません。言えるのは、Rubyの設計目標に当たる楽しさの差が、このモデルの内部では見つからなかったことまでです。
+:::
 
 [前回の日誌](/research/does-programming-language-affect-ai-happiness/journal/2026-10-23-phase3-results-and-publication/)で結論を公開した後、この結果は、DHH（David Heinemeier Hansson）がRails World 2026で語ったことと対比すると面白い、と私は考えました。
 そこから出てきた私の解釈は、「AIは人ではないと言える」というものです。

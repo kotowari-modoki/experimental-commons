@@ -2,6 +2,7 @@
 title: 監査文書を30分査読し、最後の全体通読を前にする
 description: 実験世代を横断する監査表をセルフ査読し、会話の数え方、学習者タイプ数、是正後の世代の欠落を修正した。査読の着地点が見えつつある一方、論文本体の査読と全体通読が大きな山場として残っている。
 date: 2026-09-12
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -21,6 +22,7 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing cross-generation audit, 2026-09-12"
     - "User reflection: final read-through and review workload, 2026-09-12"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -29,6 +31,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -52,6 +55,13 @@ ABOUTME: 個別の修正が済んだことと、論文本体の査読・全体�
 -->
 
 # 監査文書を30分査読し、最後の全体通読を前にする
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データと照合し、次の2点を改める。以下の本文は当時の記録として残す。
+
+- **切り分け実験の根拠**: レポートからの転記しかできないと書いたが、得点表などは公開リポジトリに残っていて、条件別得点と討論の本数は再計算できた（[切り分け実験の日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-05-self-review-v9c2-ablation/)）。
+- **v9c2の最大差**: 10.5ポイントは丸めた値どうしの引き算で、正しくは10.6ポイントである。
+:::
 
 今日は、実験世代を横断する監査文書を30分かけてセルフ査読した。個別の実験を読む作業が積み重なり、査読の着地点が見えつつある。
 

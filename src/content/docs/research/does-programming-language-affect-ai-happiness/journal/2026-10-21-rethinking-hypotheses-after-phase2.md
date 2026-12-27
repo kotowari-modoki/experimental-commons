@@ -2,6 +2,7 @@
 title: 「Rustが一番幸せ」に見えた結果から、仮説を立て直す
 description: 5言語・600エピソードの本実験で、RubyのinspiredとRustのhappyが高く見えたが、どちらもコードの短さや見た目で説明できそうだった。「人間はRubyで幸せになる」という前提を取り下げ、言語が打ち出す価値の概念で測り直す計画を固めた記録。
 date: 2026-10-21
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -20,11 +21,13 @@ provenance:
     - "Claude Code research session: Does Programming Language Affect AI Happiness, 2026-10-17 to 2026-10-21"
     - https://breakingapis.org/survey/
     - https://rubyonrails.org/doctrine
+    - "Claude Code session: fact check against aggregated results and public sources, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/does-programming-language-affect-ai-happiness/
@@ -44,6 +47,18 @@ ABOUTME: 見かけの言語差の疑い方、取り下げた前提、価値概�
 -->
 
 # 「Rustが一番幸せ」に見えた結果から、仮説を立て直す
+
+:::note[更新記録 — 2026年12月27日]
+実験の集計値と公開資料に照らして、この日誌を確かめ直しました。表の数値は一致しましたが、次の点は改めます。以下の本文は当時の記録として残します。
+
+- **読むだけでも「順位はまったく同じ」**: 正しくは「ほぼ同じ」です。Rust、Go、JSの順は同じですが、値の近いPythonとRubyは入れ替わっています。
+- **言語名だけの条件で、Rubyのinspiredが「最大」**: AIの返答が始まる位置で測った場合の結果です。文章全体の平均で測ると、Rubyは5言語で最小でした。測る位置で結果が変わるので、言語名の影響を示す根拠としては弱いものです。
+- **失敗への反応の言語差「0.02程度」**: これはRubyとPythonの差です。5言語の最大と最小の差は、感情によって0.02〜0.06でした。RubyとPythonの間では、calmとguiltyの2つで、小さいながら統計的に有意な差が出ていました。
+- **美しさの概念の「結果は逆」**: 美しい版より強く反応したのは、長い醜い版だけです。行数をそろえた醜い版とは、ほぼ区別できませんでした（美しい版のほうが高かったのは47%）。長さが影響した可能性があります。美しさを測る基準に落ちたことは変わりません。
+- **調査の回答者数「約90人」**: Ruby（92人）とRust（88人）の値です。全体では、エコシステムによって20人弱から160人まで幅があります。
+
+公開中のZenn記事には、まだ反映していません。
+:::
 
 [前回の日誌](/research/does-programming-language-affect-ai-happiness/journal/2026-10-17-measuring-emotion-probes-poc/)で設計を固めた本実験（Phase 2）を、10月17日から20日にかけて回しました。
 この日誌は、その結果と、結果を受けて10月21日に仮説を立て直した経緯の記録です。
