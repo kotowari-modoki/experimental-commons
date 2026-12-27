@@ -156,3 +156,24 @@ test('serializeJsonLd escapes closing script characters safely', () => {
 	assert.ok(!serialized.includes('</script>'));
 	assert.equal(JSON.parse(serialized).text, '</script><script>alert(1)</script>');
 });
+
+test('an updated article keeps its publication date and exposes a separate modification date', () => {
+	const entry = {
+		id: 'guides/revised',
+		data: { title: 'Revised', date: new Date('2026-07-05'), updated: new Date('2026-12-27') },
+	};
+	const jsonLd = buildDocJsonLd({
+		entry,
+		url: 'https://experimental.geeknees.com/guides/revised/',
+		site: SITE,
+		base: BASE,
+	});
+	const article = jsonLd['@graph'].find((node) => node['@type'] === 'Article');
+
+	assert.equal(article.datePublished, '2026-07-05');
+	assert.equal(article.dateModified, '2026-12-27');
+	assert.deepEqual(getArticleMetaTags(entry), [
+		{ property: 'article:published_time', content: '2026-07-05' },
+		{ property: 'article:modified_time', content: '2026-12-27' },
+	]);
+});

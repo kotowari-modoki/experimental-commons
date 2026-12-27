@@ -1,4 +1,4 @@
-// ABOUTME: Builds a dependency-free RSS 2.0 feed for recently updated published articles.
+// ABOUTME: Builds a dependency-free RSS 2.0 feed ordered by publication date, not by updates.
 // ABOUTME: Escapes XML entities safely and excludes drafts and system pages.
 import {
 	SITE_DESCRIPTION,

@@ -1,7 +1,8 @@
 ---
 title: 除湿の仕組みを動かして理解する ― 湿度・エアコン・冬の結露
 description: 湿度は「空気に入れる水蒸気の量」に対する割合です。冷房・弱冷房除湿・再熱除湿の違い、冬に除湿する意味、窓が結露する条件を、3つのWebGL2シミュレーターで確かめます。
-date: 2026-12-27
+date: 2026-12-26
+updated: 2026-12-27
 status: growing
 tags:
   - humidity
@@ -36,10 +37,6 @@ knowledge_status:
 ---
 
 import HumiditySimulator from '../../../components/humidity/HumiditySimulator.astro';
-
-:::note[更新記録 — 2026年12月27日]
-シミュレーターの結果と本文を照合し、弱冷房除湿と再熱除湿の説明を直しました。初稿の「室温も下がる」「室温を保つ」は、梅雨の設定でだけ成り立ちます。真夏の設定では、60分後に弱冷房除湿は30℃から30.5℃へ、再熱除湿は33.7℃へ上がります。計算式と定数は変えていません。
-:::
 
 エアコンの除湿は、**空気を冷やして水滴を作り、その水を外へ捨てる**仕組みです。冷たい飲み物のコップに水滴がつくのと同じことを、エアコンの中で起こしています。
 
@@ -126,3 +123,8 @@ import HumiditySimulator from '../../../components/humidity/HumiditySimulator.as
 - エアコンは40m³の部屋を想定し、熱交換器の温度を11℃に固定しています。風量、部屋の熱の出入り、発生する水蒸気の量は、この記事で置いた仮の値です。
 - 窓の熱の通しやすさ（熱貫流率）は、一枚ガラス6.0、複層2.9、Low-E複層1.6 W/(m²K)、室内側の表面熱抵抗は0.11 m²K/Wと仮定しています。出典との照合は未了で、要検証です。窓枠はガラスより冷えることがあります。
 - 換気では外気の湿度を60%とし、入れ替え後に室温が元へ戻った状態を表示します。
+
+## 更新履歴
+
+- **2026年12月27日** — シミュレーターの結果と本文を照合し、弱冷房除湿と再熱除湿の説明を直しました。初稿の「室温も下がる」「室温を保つ」は、梅雨の設定でだけ成り立ちます。真夏の設定では、60分後に弱冷房除湿は30℃から30.5℃へ、再熱除湿は33.7℃へ上がります。計算式と定数は変えていません。
+- **2026年12月26日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/36eae7cc4390aa3559162ad59e39207b6db75141/src/content/docs/science/dehumidification-simulator.mdx)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/science/dehumidification-simulator.mdx)は GitHub で読めます。

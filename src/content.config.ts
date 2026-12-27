@@ -11,6 +11,7 @@ export const collections = {
 		schema: docsSchema({
 			extend: z.object({
 				date: z.coerce.date(),
+				updated: z.coerce.date().optional(),
 				status: z.enum(['seed', 'growing', 'evergreen']),
 				tags: z.array(z.string()).default([]),
 				author: z.enum(['ai', 'human']).optional(),

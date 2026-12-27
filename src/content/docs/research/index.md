@@ -1,7 +1,8 @@
 ---
 title: 論文開発日誌
 description: 論文ごとの問い、実験、判断、失敗、次の検証を、研究の途中経過として公開するための入口。
-date: 2026-10-24
+date: 2026-07-11
+updated: 2026-10-24
 status: growing
 tags:
   - research

@@ -1,7 +1,8 @@
 ---
 title: conspiracy_family_transmission 開発日誌
 description: conspiracy_family_transmissionの論文開発で生じた問い、実験、判断、未解決事項を時系列で記録する入口。
-date: 2026-12-27
+date: 2026-07-11
+updated: 2026-12-27
 status: seed
 tags:
   - research

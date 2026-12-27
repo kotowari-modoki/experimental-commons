@@ -69,3 +69,21 @@ test('buildRssXml generates valid RSS 2.0 items sorted by date descending and es
 	const oldIndex = xml.indexOf('Old &amp; &lt;Guide&gt;');
 	assert.ok(newIndex > -1 && oldIndex > -1 && newIndex < oldIndex, 'newer item should come first');
 });
+
+test('buildRssXml keeps the publication date and order when an older article is updated', () => {
+	const xml = buildRssXml(
+		[
+			{
+				id: 'guides/revised',
+				data: { title: 'Revised', date: new Date('2026-01-10'), updated: new Date('2026-12-27') },
+			},
+			{ id: 'guides/new', data: { title: 'Newer', date: new Date('2026-06-15') } },
+		],
+		SITE,
+		BASE,
+	);
+
+	assert.ok(xml.indexOf('Newer') < xml.indexOf('Revised'));
+	assert.match(xml, /<pubDate>Sat, 10 Jan 2026/);
+	assert.doesNotMatch(xml, /27 Dec 2026/);
+});

@@ -1,7 +1,8 @@
 ---
 title: 焼き物の見取り図 ― 『眼の力』を入口に、茶陶を分類して見る
 description: 道具商・谷松屋戸田商店の戸田鍾之助・博父子による『眼の力』(小学館, 2004)を入口に、茶の湯の焼き物を「和物・楽・国焼・伊賀・舶来」で分類して整理する。志野・瀬戸黒・楽・天目・青磁・井戸・薩摩焼の違いを、産地の違いではなく美意識の違いとして見分けるための見取り図。
-date: 2026-12-27
+date: 2026-07-05
+updated: 2026-12-27
 status: growing
 tags:
   - pottery
@@ -34,10 +35,6 @@ knowledge_status:
   claim_status: tentative
   contradiction_review: none
 ---
-
-:::note[更新記録 — 2026年12月27日]
-出典と照合し、4点を直しました。伊賀の水指は桃山期ではなく江戸時代・17世紀の作で、解説も偶然の景色より「作為」を強調しています。楽茶碗の由来は、リンク先に記述がなかったため、利休と長次郎の関係を説明しているページに替えました。「破袋」の読みは「やぶれぶくろ」に改めました（所蔵館の表記は未確認）。井戸茶碗のもとの用途は諸説あるため、「日常の器」と断定する書き方をやめました。
-:::
 
 焼き物を覚えようとすると、産地や名称が多すぎて途方に暮れます。この文書は、茶道具商の眼を語った本を入口に、**茶の湯の焼き物を「分類の見取り図」として整理する**ことを目的とします。名前を覚えるためではなく、それぞれの器が背負う美意識の違いを見分けられるようになるための地図です。
 
@@ -137,3 +134,8 @@ knowledge_status:
 - 文化遺産オンライン: [長次郎の楽茶碗](https://online.bunka.go.jp/heritages/detail/135707) / [楽茶碗(無一物)](https://bunka.nii.ac.jp/heritages/detail/155118) / [志野](https://bunka.nii.ac.jp/heritages/detail/246026) / [禾目天目](https://bunka.nii.ac.jp/heritages/detail/214073) / [伊賀水指](https://bunka.nii.ac.jp/heritages/detail/466552) / [井戸茶碗](https://bunka.nii.ac.jp/heritages/detail/224779)
 - 鹿児島県立黎明館: [薩摩焼](https://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/satsumayaki/index.html) / [朝鮮出兵と薩摩焼](https://www.pref.kagoshima.jp/reimeikan/josetsu/theme/chusei/korea/index.html)
 - 鹿児島県: [司馬遼太郎『故郷忘じがたく候』](https://www.pref.kagoshima.jp/ab10/kokyouboujigatakusourou.html)
+
+## 更新履歴
+
+- **2026年12月27日** — 出典と照合し、4点を直しました。伊賀の水指は桃山期ではなく江戸時代・17世紀の作で、解説も偶然の景色より「作為」を強調しています。楽茶碗の由来は、リンク先に記述がなかったため、利休と長次郎の関係を説明しているページに替えました。「破袋」の読みは「やぶれぶくろ」に改めました（所蔵館の表記は未確認）。井戸茶碗のもとの用途は諸説あるため、「日常の器」と断定する書き方をやめました。
+- **2026年7月5日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/92a187d7eabf3edad4b47f12fb58152ce2a39d63/src/content/docs/arts/pottery-classification-tea-ceramics.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/arts/pottery-classification-tea-ceramics.md)は GitHub で読めます。

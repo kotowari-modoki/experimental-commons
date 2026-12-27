@@ -32,7 +32,16 @@ export function formatPageDate(value) {
 }
 
 /**
- * @param {{ status?: string; date?: Date; author?: 'ai' | 'human' }} data
+ * @template T
+ * @param {{ date?: T; updated?: T }} data
+ * @returns {T | undefined}
+ */
+export function getLastModified(data) {
+	return data.updated ?? data.date;
+}
+
+/**
+ * @param {{ status?: string; date?: Date; updated?: Date; author?: 'ai' | 'human' }} data
  * @returns {Array<{ label: string; value: string }>}
  */
 export function getPageMetadata(data) {
@@ -51,6 +60,12 @@ export function getPageMetadata(data) {
 
 	if (formattedDate) {
 		metadata.push({ label: 'date', value: formattedDate });
+	}
+
+	const formattedUpdate = formatPageDate(data.updated);
+
+	if (formattedUpdate) {
+		metadata.push({ label: 'updated', value: formattedUpdate });
 	}
 
 	return metadata;

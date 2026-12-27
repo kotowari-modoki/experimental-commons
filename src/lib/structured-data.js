@@ -1,6 +1,6 @@
 // ABOUTME: Builds Schema.org JSON-LD graphs and article Open Graph metadata for SEO and AIO.
 // ABOUTME: Maps repository frontmatter fields (date, tags, author, provenance) to structured data.
-import { formatPageDate } from '../components/page-metadata.js';
+import { formatPageDate, getLastModified } from '../components/page-metadata.js';
 
 export const SITE_NAME = 'experimental commons';
 export const SITE_DESCRIPTION = 'まだ本になっていない知識の公共財';
@@ -44,6 +44,7 @@ export const SECTION_LABELS = {
  *     title: string;
  *     description?: string;
  *     date?: Date | string;
+ *     updated?: Date | string;
  *     status?: string;
  *     tags?: string[];
  *     author?: 'ai' | 'human';
@@ -145,7 +146,7 @@ export function buildDocJsonLd({ entry, url, site, base, imageUrl }) {
 	if (imageUrl) article.image = imageUrl;
 	if (date) {
 		article.datePublished = date;
-		article.dateModified = date;
+		article.dateModified = formatPageDate(getLastModified(entry.data));
 	}
 	if (entry.data.tags && entry.data.tags.length > 0) {
 		article.keywords = entry.data.tags;
@@ -272,7 +273,7 @@ export function buildTopicJsonLd({ topic, entries, url, site, base }) {
 }
 
 /**
- * @param {{ id: string; data: { date?: Date | string; tags?: string[] } }} entry
+ * @param {{ id: string; data: { date?: Date | string; updated?: Date | string; tags?: string[] } }} entry
  * @returns {Array<{ property: string; content: string }>}
  */
 export function getArticleMetaTags(entry) {
@@ -282,6 +283,10 @@ export function getArticleMetaTags(entry) {
 	const date = formatPageDate(entry.data.date);
 	if (date) {
 		tags.push({ property: 'article:published_time', content: date });
+	}
+	const updated = formatPageDate(entry.data.updated);
+	if (updated) {
+		tags.push({ property: 'article:modified_time', content: updated });
 	}
 	for (const tag of entry.data.tags ?? []) {
 		tags.push({ property: 'article:tag', content: tag });

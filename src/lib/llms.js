@@ -32,6 +32,7 @@ const SECTION_ORDER = [
  *     title: string;
  *     description?: string;
  *     date?: Date | string;
+ *     updated?: Date | string;
  *     status?: string;
  *     draft?: boolean;
  *     tags?: string[];
@@ -104,6 +105,8 @@ export function buildLlmsTxt(docs, site, base) {
 			if (entry.data.status) metaParts.push(`status: ${entry.data.status}`);
 			const date = formatPageDate(entry.data.date);
 			if (date) metaParts.push(`date: ${date}`);
+			const updated = formatPageDate(entry.data.updated);
+			if (updated) metaParts.push(`updated: ${updated}`);
 			const metaSuffix = metaParts.length > 0 ? ` [${metaParts.join(', ')}]` : '';
 			const descPart = description ? `: ${description}` : '';
 			lines.push(`- [${entry.data.title}](${url})${descPart}${metaSuffix}`);
@@ -124,6 +127,8 @@ export function formatDocMarkdown(entry, site, base) {
 		`- URL: ${url}`,
 	];
 	if (date) metaLines.push(`- Date: ${date}`);
+	const updated = formatPageDate(entry.data.updated);
+	if (updated) metaLines.push(`- Updated: ${updated}`);
 	if (entry.data.status) metaLines.push(`- Status: ${entry.data.status}`);
 	if (entry.data.author) metaLines.push(`- Author: ${entry.data.author}`);
 	if (entry.data.tags && entry.data.tags.length > 0) {

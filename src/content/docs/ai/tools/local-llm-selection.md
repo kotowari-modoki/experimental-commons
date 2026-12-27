@@ -1,7 +1,8 @@
 ---
 title: ローカルLLMの選定方法
 description: Apple Silicon 環境でローカルLLMを選ぶときの整理軸と、gpt-oss 20b・Qwen3.5・Gemma 4 の位置づけを実務寄りにまとめます。
-date: 2026-04-05
+date: 2026-04-03
+updated: 2026-04-05
 status: seed
 tags:
   - llm

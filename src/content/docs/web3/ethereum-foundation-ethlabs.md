@@ -1,7 +1,8 @@
 ---
 title: Ethereum Foundation の縮小と Ethlabs 設立 ― 「財団中心」から「複数ノード体制」へ?
 description: 2026年6月の Ethereum Foundation 再編、シニア人材の流出、そして元EF研究者による独立R&D組織 Ethlabs の設立を、事実・背景・見方の分岐に分けて整理する。Ethereum の統治が財団中心から複数ノード体制へ移行するのかを論点として検討する。
-date: 2026-12-27
+date: 2026-07-05
+updated: 2026-12-27
 status: growing
 tags:
   - ethereum
@@ -35,14 +36,8 @@ knowledge_status:
   contradiction_review: none
 ---
 
-:::note[更新記録 — 2026年12月27日]
-出典と照合し、役割分担の書き方を改めました。初稿は、Ethlabs が機関投資家対応や制度接続を担うとしていました。しかし、金融機関との窓口を専門にする組織は、初稿の直前の7月1日に発足した [Ethereum Institutional](https://www.aap.com.au/aapreleases/cision20260701ae96154/) です。EF も Institutional Layer を持っています。「マルチノードの未来」の出典も、Ethlabs 自身のページに直しました。
-
-本文は2026年7月時点の整理です。その後、EF は12月8日に、量子計算と AI への耐性（PQAI）を最優先の課題にすると[発表しました](https://blog.ethereum.org/2026/12/08/pqai-2)。The Guardian の記事は本文を取得できず、要約の正確さは要検証です。
-:::
-
 2026年6月、Ethereum Foundation(EF)の組織再編、シニア人材の相次ぐ流出、そして元EF研究者による独立R&D組織 **Ethlabs** の設立が、ほぼ同時期に起きました。
-この文書は、これらの出来事を **事実 / 背景 / 見方の分岐 / 論点** に分けて整理します。主張を先に立てるのではなく、「何が起きたか」と「それをどう読むか」を切り分けることを目的とします。
+この文書は、これらの出来事を **事実 / 背景 / 見方の分岐 / 論点** に分けて整理します。主張を先に立てるのではなく、「何が起きたか」と「それをどう読むか」を切り分けることを目的とします。本文は2026年7月時点の整理で、その後の動きは末尾の[更新履歴](#更新履歴)に書いています。
 
 中心にある問いはこうです ― **Ethereum は「財団中心」の運営から、複数の責任あるノードによる役割分担へ移行しつつあるのか。**
 
@@ -130,3 +125,10 @@ CoinDesk は、過去5か月で少なくとも8名のシニアメンバーが EF
 - [CoinDesk: Ether's biggest corporate holders back new Ethereum research hub (2026-06-22)](https://www.coindesk.com/business/2026/06/22/ether-s-biggest-corporate-holders-back-new-ethereum-research-hub)
 - [CoinDesk: Talent exodus sparks fresh debate over leadership (2026-06-22)](https://www.coindesk.com/tech/2026/06/22/ethereum-foundation-talent-exodus-sparks-fresh-debate-over-leadership)
 - [The Guardian: How cryptocurrency's second largest coin missed out on the industry's boom (2026-02-05)](https://www.theguardian.com/technology/2026/feb/05/cryptocurrency-ethereum-bitcoin-industry)
+
+## 更新履歴
+
+- **2026年12月27日** — 出典と照合し、役割分担の書き方を改めました。初稿は、Ethlabs が機関投資家対応や制度接続を担うとしていました。しかし、金融機関との窓口を専門にする組織は、初稿の直前の7月1日に発足した [Ethereum Institutional](https://www.aap.com.au/aapreleases/cision20260701ae96154/) です。EF も Institutional Layer を持っています。「マルチノードの未来」の出典も、Ethlabs 自身のページに直しました。
+
+  その後の動きとして、EF は12月8日に、量子計算と AI への耐性（PQAI）を最優先の課題にすると[発表しました](https://blog.ethereum.org/2026/12/08/pqai-2)。The Guardian の記事は本文を取得できず、要約の正確さは要検証です。
+- **2026年7月5日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/40e2f6180882cca56931fdd73f3a95c6f1ac105a/src/content/docs/web3/ethereum-foundation-ethlabs.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/web3/ethereum-foundation-ethlabs.md)は GitHub で読めます。

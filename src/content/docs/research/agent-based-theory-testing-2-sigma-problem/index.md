@@ -1,7 +1,8 @@
 ---
 title: Agent-Based Theory Testing 2 Sigma Problem 開発日誌
 description: Bloomの2シグマ問題をLLMエージェントで検証した論文の開発過程、負の結果、交絡監査、セルフ査読完了とv1.1公開をまとめる入口。
-date: 2026-09-22
+date: 2026-07-11
+updated: 2026-09-22
 status: growing
 tags:
   - research

@@ -1,7 +1,8 @@
 ---
 title: MMORPG の歴史
 description: MUD から Ultima Online、Lineage、Ragnarok Online、FINAL FANTASY XI/XIV、World of Warcraft、ドラゴンクエストX まで、MMORPG が「ゲーム」から「運営される世界」へ発展した流れを整理する。
-date: 2026-12-27
+date: 2026-05-21
+updated: 2026-12-27
 status: seed
 tags:
   - history
@@ -33,10 +34,6 @@ provenance:
 ---
 
 # MMORPG の歴史
-
-:::note[更新記録 — 2026年12月27日]
-出典と照合し、3か所を直した。「Multi-User Dimension」は初期の呼び方ではなく、1989年の TinyMUD 以降に現れた読み替えだった。のちに MUD1 と呼ばれる版が遊べるようになったのは、1978年ではなく1980年春だった。Lineage を「韓国初」とするのは NCSOFT の説明で、1996年の『風の王国』が先行している。
-:::
 
 MMORPG の歴史は、単に「大人数で遊べる RPG が豪華になった歴史」ではない。
 むしろ、**人が同時に集まる仮想空間を、どう設計し、どう運営し、どう文化として持続させるか**をめぐる試行錯誤の歴史である。
@@ -273,3 +270,8 @@ MMORPG の歴史は、技術の進歩だけでは説明できない。
 - [Activision Blizzard: World of Warcraft Subscriber Base Reaches 12 Million Worldwide](https://investor.activisionblizzard.com/news-releases/news-release-details/world-warcraftr-subscriber-base-reaches-12-million-worldwide)
 - [FINAL FANTASY XIV: 新生エオルゼア 正式サービス開始！](https://jp.finalfantasyxiv.com/lodestone/topics/detail/cd83d833536cee6cb843112e33869ef25cf07a55)
 - [ドラゴンクエストX 発売のごあいさつ](https://hiroba.dqx.jp/sc/topics/detail/3c59dc048e8850243be8079a5c74d079/)
+
+## 更新履歴
+
+- **2026年12月27日** — 出典と照合し、3か所を直した。「Multi-User Dimension」は初期の呼び方ではなく、1989年の TinyMUD 以降に現れた読み替えだった。のちに MUD1 と呼ばれる版が遊べるようになったのは、1978年ではなく1980年春だった。Lineage を「韓国初」とするのは NCSOFT の説明で、1996年の『風の王国』が先行している。
+- **2026年5月21日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/b82eca5766363cd7a79d4ddad29fe89291049b33/src/content/docs/history/mmorpg-history-from-mud.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/history/mmorpg-history-from-mud.md)は GitHub で読めます。

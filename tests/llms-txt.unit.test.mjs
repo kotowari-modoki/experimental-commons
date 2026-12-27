@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildLlmsFullTxt, buildLlmsTxt } from '../src/lib/llms.js';
+import { buildLlmsFullTxt, buildLlmsTxt, formatDocMarkdown } from '../src/lib/llms.js';
 
 const SITE = new URL('https://experimental.geeknees.com/');
 const BASE = '/';
@@ -80,4 +80,14 @@ test('buildLlmsFullTxt includes metadata and markdown body for published article
 	assert.match(output, /- Source Type: personal_experience/);
 	assert.doesNotMatch(output, /Unpublished draft body/);
 	assert.doesNotMatch(output, /Template body/);
+});
+
+test('updated articles expose both dates to AI readers', () => {
+	const entry = {
+		id: 'guides/revised',
+		data: { title: 'Revised', date: new Date('2026-07-05'), updated: new Date('2026-12-27'), status: 'growing' },
+	};
+
+	assert.match(formatDocMarkdown(entry, SITE, BASE), /- Date: 2026-07-05\n- Updated: 2026-12-27\n/);
+	assert.match(buildLlmsTxt([entry], SITE, BASE), /date: 2026-07-05, updated: 2026-12-27\]/);
 });
