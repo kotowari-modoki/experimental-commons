@@ -56,6 +56,7 @@ const jsonLd = buildTopicJsonLd({ topic, entries, url: canonical, site, base });
     <SocialImage image={image} />
     <script is:inline type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />
     <ThemeProvider />
+    <script is:inline defer src={`${base}/analytics.js`}></script>
   </head>
   <body>
     <DirectoryHeader />

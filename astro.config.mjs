@@ -41,6 +41,10 @@ export default defineConfig({
       },
       head: [
         {
+          tag: "script",
+          attrs: { src: "/analytics.js", defer: true },
+        },
+        {
           tag: "meta",
           attrs: {
             name: "robots",
@@ -85,6 +89,10 @@ export default defineConfig({
             {
               label: "お問い合わせ",
               link: "/contact/",
+            },
+            {
+              label: "アクセス解析について",
+              link: "/privacy/",
             },
           ],
         },
