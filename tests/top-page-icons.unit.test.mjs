@@ -15,26 +15,14 @@ function extractIconNames(content) {
 	return [...new Set([...frontmatterIcons, ...cardIcons])];
 }
 
-function extractBuiltInIcons(content) {
-	const icons = [];
-
-	for (const line of content.split('\n')) {
-		const match = line.match(/^\s*(?:'([^']+)'|([A-Za-z][A-Za-z0-9]*))\s*:/);
-		if (match) icons.push(match[1] || match[2]);
-	}
-
-	return new Set(icons);
-}
-
 test('top page only uses Starlight icons that exist', async () => {
-	const [topPage, starlightIcons] = await Promise.all([
+	const [topPage, { Icons }] = await Promise.all([
 		readFile(new URL('src/content/docs/index.mdx', root), 'utf8'),
-		readFile(new URL('node_modules/@astrojs/starlight/components-internals/Icons.ts', root), 'utf8'),
+		import(new URL('node_modules/@astrojs/starlight/dist/components-internals/Icons.js', root)),
 	]);
 
 	const usedIcons = extractIconNames(topPage);
-	const builtInIcons = extractBuiltInIcons(starlightIcons);
-	const missingIcons = usedIcons.filter((icon) => !builtInIcons.has(icon));
+	const missingIcons = usedIcons.filter((icon) => !(icon in Icons));
 
 	assert.deepEqual(missingIcons, []);
 });
