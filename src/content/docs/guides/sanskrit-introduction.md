@@ -1,7 +1,7 @@
 ---
 title: サンスクリット語入門
 description: サンスクリット語を初めて学ぶ人向けに、文字、発音、文法、デーヴァナーガリーの位置づけ、中国語・英語・ギリシャ語・ラテン語との関係を整理する。
-date: 2026-06-20
+date: 2026-12-27
 status: seed
 tags:
   - sanskrit
@@ -17,6 +17,9 @@ provenance:
     - "Britannica: Indo-European languages"
     - "Unicode Devanagari chart"
     - "Library of Congress Sanskrit and Prakrit Romanization Table"
+    - "Whitney, Sanskrit Grammar §266"
+    - "Omniglot: Sanskrit"
+    - "Claude Code session: fact check against cited sources, 2026-12-27"
   captured_at: 2026-06-20
   ai_process:
     - synthesize
@@ -30,6 +33,10 @@ knowledge_status:
 ---
 
 # サンスクリット語入門
+
+:::note[更新記録 — 2026年12月27日]
+出典と照合し、漢訳語の表の説明を直しました。初稿は、表に意味を訳した語も並ぶとしていましたが、挙げた語はすべて音写です。格の数は「など」を外して8つと明記しました。文字の種類については、Britannica の本文を確認できなかったため、確認できた Omniglot の解説に出典を替えました。
+:::
 
 このページは、サンスクリット語をこれから学ぶ人向けの地図です。
 文字を全部覚える前に、「何を学ぶ言語なのか」「どこでつまずきやすいのか」
@@ -69,7 +76,7 @@ knowledge_status:
 たとえば `dharma` はデーヴァナーガリーで `धर्म` と書きます。
 
 ただし、デーヴァナーガリーはサンスクリット語の唯一の文字ではありません。
-Britannica の概説でも、サンスクリット語は歴史上、デーヴァナーガリーだけでなく、
+[Omniglot の解説](https://www.omniglot.com/writing/sanskrit.htm)でも、サンスクリット語は歴史上、デーヴァナーガリーだけでなく、
 シャーラダー、ベンガル系、グジャラート系、グランタ系など複数の地域文字で書かれてきたと説明されています。
 
 デーヴァナーガリーを学ぶときの最小ポイントは次の3つです。
@@ -113,7 +120,7 @@ Library of Congress のローマ字転写表も、子音には暗黙の `a` が�
 
 - 性: 男性、女性、中性
 - 数: 単数、双数、複数
-- 格: 主格、対格、具格、与格、奪格、属格、処格、呼格など
+- 格: 主格、対格、具格、与格、奪格、属格、処格、呼格の8つ
 
 双数がある点は、現代英語話者にも日本語話者にも少し新鮮です。
 「1つ」「2つ」「3つ以上」が文法上区別されます。
@@ -152,7 +159,8 @@ Library of Congress のローマ字転写表も、子音には暗黙の `a` が�
 | `kṣaṇa` | 刹那 | 刹那 |
 | `saṃgha` | 僧伽 | 僧伽、僧 |
 
-ここでは、音を写した語、意味を訳した語、音写と意味訳が混ざった語が並びます。
+表の語は、いずれも音を写した語（音写）です（菩薩は「菩提薩埵」の略）。
+漢訳にはこのほか、`dharma` を「法」、`karma` を「業」とするように、意味を訳した語もあります。
 仏教語の漢訳は、日本語・朝鮮語・ベトナム語の宗教語彙にも波及したため、
 サンスクリット語の影響は東アジアの漢字文化圏にも間接的に残っています。
 
@@ -230,6 +238,7 @@ flowchart TD
 - [Britannica: Ashtadhyayi](https://www.britannica.com/topic/Ashtadhyayi)
 - [Unicode: Devanagari code chart](https://www.unicode.org/charts/PDF/U0900.pdf)
 - [Library of Congress: Sanskrit and Prakrit Romanization Table](https://www.loc.gov/catdir/cpso/romanization/sanskrit.pdf)
+- [Omniglot: Sanskrit](https://www.omniglot.com/writing/sanskrit.htm)
 - [The Sanskrit Library](https://sanskritlibrary.org/)
 
 このページの `status` を `seed` にしているのは、

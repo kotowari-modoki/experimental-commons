@@ -1,7 +1,7 @@
 ---
 title: Herdr 入門 ― AIエージェント時代の terminal multiplexer
 description: 複数の AI coding agent を並行運用するための terminal multiplexer「Herdr」の全体像と、Session→Workspace→Tab→Pane→Agent の階層モデルを整理する。detach/stop/delete の違いや状態復元など、実運用でつまずきやすい点を解説する。
-date: 2026-07-05
+date: 2026-12-27
 status: evergreen
 tags:
   - herdr
@@ -17,26 +17,34 @@ provenance:
   source_type: ai_session
   source_ref:
     - "実運用メモ: Herdr の使い方まとめ（AIエージェント時代の terminal multiplexer 入門）"
-    - "Herdr 公式ドキュメント (herdr.dev)"
+    - "Herdr TUI 公式ドキュメント (herdr.dev/tui/docs)"
+    - "Claude Code session: fact check against cited sources, 2026-12-27"
   captured_at: 2026-07-05
   ai_process:
     - synthesize
     - structure
+    - fact_check
   confidence: medium
-  review_needed: true
+  review_needed: false
 knowledge_status:
   claim_status: active
   contradiction_review: none
 ---
 
-[Herdr](https://herdr.dev/) は、Claude Code・Codex・OpenCode・Hermes といった AI coding agent を**複数同時に動かす**ことを前提にした terminal multiplexer です。
+:::note[更新記録 — 2026年12月27日]
+この記事が扱うのは、terminal の中で動く multiplexer「Herdr TUI」です。2026年12月時点の公式サイトでは、「Herdr」は別製品のデスクトップアプリを指し、両者は agent を共有しません。初稿の公開後に名前の指すものが変わったため、リンク先を Herdr TUI のページに直しました。
+
+あわせて公式ドキュメントと照合し、Windows の対応状況、integration が渡す情報の違い、session の削除手順、親 workspace の閉じ方を改めました。default config の出力が既存の設定を上書きすることも補いました。現在の公式資料に見当たらない「terminal emulator や browser dashboard ではない」という引用は、README で確認できる説明に替えました。
+:::
+
+[Herdr TUI](https://herdr.dev/tui/)（以下 Herdr）は、Claude Code・Codex・OpenCode・Hermes といった AI coding agent を**複数同時に動かす**ことを前提にした terminal multiplexer です。
 この文書の目的は、**Herdr の全体像を掴んだうえで、階層モデル・agent 状態・detach/stop/delete の違いといった、実運用でつまずきやすい点を整理すること**です。
 
 前半で Herdr とは何か・基本概念を説明し、後半で状態保存や integration など運用のハマりどころを扱います。
 
 ## Herdr とは
 
-Herdr は、tmux や Zellij に近い terminal multiplexer です。ただし単に pane を分割・永続化するだけでなく、**複数の実ターミナル pane を維持しながら、各 agent が working / blocked / done / idle のどの状態かを一覧できる**ところが特徴です。公式サイトでも、Herdr は terminal emulator や browser dashboard ではなく、既存の terminal の中で動く agent-aware な multiplexer と説明されています。
+Herdr は、tmux や Zellij に近い terminal multiplexer です。ただし単に pane を分割・永続化するだけでなく、**複数の実ターミナル pane を維持しながら、各 agent が working / blocked / done / idle のどの状態かを一覧できる**ところが特徴です。公式の [README](https://github.com/herdrdev/herdr) でも、Electron を使わない単一の binary で、いま使っている terminal の中で動くと説明されています。
 
 具体的には、次のような用途に向いています。
 
@@ -82,6 +90,8 @@ herdr workspace focus <workspace_id>
 herdr workspace rename <workspace_id> <label>
 herdr workspace close <workspace_id>
 ```
+
+worktree の workspace が開いている親 workspace を閉じるには、`--group` が必要です。
 
 UI 上では “space” と見える場面もありますが、CLI や公式概念では基本的に `workspace` として扱うとよいです。
 
@@ -144,7 +154,7 @@ mise を使っているなら次のように入れられます。
 mise use -g herdr
 ```
 
-公式ドキュメントでは、stable binary は Linux / macOS 向け、Windows は preview-only beta と説明されています。
+stable binary は Linux / macOS / Windows 向けに配布されています。Windows は v0.8.2（2026年8月）から正式対応ですが、固有の制限があります（[インストール手順](https://herdr.dev/tui/docs/install/)）。
 
 インストール後は確認します。
 
@@ -222,7 +232,7 @@ tmux と衝突する場合や `ctrl+b` が押しにくい場合は、prefix を�
 ~/.config/herdr/config.toml
 ```
 
-default config を出力してから編集すると安全です。
+まだ設定ファイルがなければ、default config を出力して出発点にできます。既存の `config.toml` は上書きされるので、先にバックアップしてください。
 
 ```sh
 herdr --default-config > ~/.config/herdr/config.toml
@@ -311,9 +321,10 @@ herdr session stop default
 
 ### delete ― 保存済み state も消す
 
-delete は、保存済みの session state も削除します。
+delete は、保存済みの session state も削除します。動作中の named session は、先に止めてから消します。default session は delete できません。
 
 ```sh
+herdr session stop work
 herdr session delete work
 ```
 
@@ -383,7 +394,7 @@ resume_agents_on_restore = false
 
 ## agent integration
 
-Herdr は agent を screen manifest や foreground process などから検出しますが、official integration を入れると session restore や state reporting が強化されます。Claude Code・Codex・Cursor Agent CLI・GitHub Copilot CLI・Hermes Agent などが integration 対象です。
+Herdr は agent を screen manifest や foreground process などから検出しますが、official integration を入れると、server restart 後に同じ agent session を再開できます。Claude Code・Codex・Cursor Agent CLI・GitHub Copilot CLI・Hermes Agent の integration が渡すのは session 情報だけで、状態は画面から判定されます。OpenCode や Pi などの integration は状態も報告します。
 
 ```sh
 herdr integration status
@@ -416,7 +427,7 @@ herdr status server
 
 ```sh
 herdr --default-config
-herdr --default-config > ~/.config/herdr/config.toml
+herdr --default-config > ~/.config/herdr/config.toml  # 既存の設定は上書きされる
 herdr server reload-config
 ```
 
@@ -535,7 +546,7 @@ herdr agent rename w1:p3 test-runner
 ```text
 作業継続したい:     prefix+q
 完全に閉じたい:     herdr server stop
-sessionごと消したい: herdr session delete <name>
+sessionごと消したい: herdr session stop <name> のあと herdr session delete <name>
 ```
 
 ## 注意点
@@ -586,5 +597,5 @@ Herdr は「terminal を増やす道具」ではなく、**複数 agent を並�
 
 ## 参考
 
-- [Herdr 公式サイト](https://herdr.dev/)
-- [Herdr ドキュメント](https://herdr.dev/docs/)
+- [Herdr TUI 公式サイト](https://herdr.dev/tui/)
+- [Herdr TUI ドキュメント](https://herdr.dev/tui/docs/)
