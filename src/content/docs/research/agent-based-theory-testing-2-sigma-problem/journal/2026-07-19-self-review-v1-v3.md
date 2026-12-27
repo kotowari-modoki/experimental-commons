@@ -2,6 +2,7 @@
 title: v1–v3を80分かけて査読し、天井効果の説明を直す
 description: 初期3世代の主張を実行データとコードへ戻って確認し、v1の天井原因とv3の教育なし条件の記述を訂正した。集中力を要する作業だった一方、実験を深く理解する学習にもなった。
 date: 2026-07-19
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -20,12 +21,14 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v1-v3, 2026-07-19"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -46,6 +49,17 @@ ABOUTME: 確認できた主張、訂正した説明、査読作業の負荷と�
 -->
 
 # v1–v3を80分かけて査読し、天井効果の説明を直す
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **v2の満点の原因**: 無制限の記憶が残っていたのではない。v2の記憶には120語の上限があり、保存された記憶だけでは解けない学習者もいた。満点は、問題文にルールが直接書かれていたことで説明できる。
+- **タスクの対応表**: v2・v3のものである。v1の問題は3問だけで、L1〜L6の区分はない。
+- **L6**: v2・v3にあるのは `l6_induction_01` だけで、新しい規則を加えた得点計算だった。規則を言葉で説明する自由記述になったのは、v8からである。
+- **L7の2問**: 加わったのはv4ではなくv8からである。
+- **L5を「純粋な論理だけで解けた」**: 言いすぎだった。正答した2件の回答は「評価できない」などと述べたうえで、二択のfalseを選んでいた。規則を知らなくても当たる問題だった、とまでは言える。
+- **中断したrunの後続**: 完走したのは10分後ではなく、約11時間後である。10分は、一つ前の完走runとの間隔だった。
+:::
 
 [実行データを公開対象へ戻した](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-14-include-run-data-before-self-review/)あと、私はセルフ査読を始めた。最初の対象は、分析ドキュメントを持たないパイロット世代のv1からv3である。
 

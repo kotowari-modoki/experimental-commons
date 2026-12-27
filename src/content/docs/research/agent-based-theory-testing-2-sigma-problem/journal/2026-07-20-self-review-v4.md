@@ -2,6 +2,7 @@
 title: v4を25分で査読し、集団授業の高得点をBloom理論の反証と読まない
 description: 最初の本番実験で得た集団授業47%、1対1指導28%、教育なし0%をデータベースと生データへ戻って確認した。主数値は維持しつつ、低得点タスクの説明を訂正し、4往復で終わる1対1指導を完全習得型の個別指導と同一視できない限界を記録する。
 date: 2026-07-20
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -20,12 +21,14 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v4, 2026-07-20"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -46,6 +49,14 @@ ABOUTME: 維持された主数値、訂正した床効果の説明、Bloom理論
 
 # v4を25分で査読し、集団授業の高得点をBloom理論の反証と読まない
 
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **所要時間の約21時間**: 確認できた。本番runの作成から最後の採点までは21時間2分で、そのうち約20時間は二つの長い空白だった。
+- **L6の0%と採点方式**: 完全一致採点の影響ではない。v4のL6は数値で答える問題で、11名の回答はどれも正答の11ではなかった。
+- **L5の置き換え**: 対象はv2・v3の問題である。v1にL5はなかった。
+:::
+
 [v1–v3のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-19-self-review-v1-v3/)に続き、最初の本番runであるv4を査読した。今回は軽い重みで25分かけ、主張と実行runの対応、主数値、1on1 tutoringの実装、タスク変更、床効果の説明を確認した。
 
 v4は、Classroom、1on1、教育なしの3条件を初めて本番比較した世代である。1on1には、教授、診断質問、フィードバックと修正、再診断という4 exchange・8ターンのfeedback loopを導入した。
@@ -53,10 +64,10 @@ v4は、Classroom、1on1、教育なしの3条件を初めて本番比較した�
 ## この記事で使う用語
 
 - **集団授業（Classroom）**: 一つの授業や討論を複数の学習者役が共有する条件。
-- **1対1指導（1on1 / Tutor）**: 教師役と学習者役が個別に4往復する条件。正解するまで教え続ける**完全習得型の個別指導（mastery tutoring）**ではない。
+- **1対1指導（1on1 / Tutor）**: 教師役と学習者役が個別に4往復する条件。正解するまで教え続ける**完全習得型の個別指導**（mastery tutoring）ではない。
 - **実行単位（run）とデータベース（DB）**: runは一まとまりの実験実行、DBは条件、応答、得点などを保存する場所。
 - **学習メモリ（memory）**: 教育後に学習者役が作り、評価問題を解く際に参照する要約。
-- **採点器（scorer）**: 応答を正誤判定する処理。**完全一致採点（exact-match scorer）**では、意味が合っていても指定表記と一致しなければ誤答になることがある。
+- **採点器（scorer）**: 応答を正誤判定する処理。**完全一致採点**（exact-match scorer）では、意味が合っていても指定表記と一致しなければ誤答になることがある。
 - **疑似反復**: 同じ授業や討論を共有した複数人を、完全に独立した観察のように数えてしまう問題。
 
 ## 今回の査読方法

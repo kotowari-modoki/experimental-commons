@@ -2,6 +2,7 @@
 title: v7a・v7bを70分査読し、成立しない介入と学習者タイプを切り分ける
 description: v6で見つけた学習者タイプ別の得点差を追ったv7a・v7bを、生データ、実装、教材、評価問題へ戻って査読した。条件別の主数値は維持しつつ、強制的なやり取りと順序混乱の操作が意図どおり成立しておらず、教材と評価問題の重複も見つかった。
 date: 2026-08-09
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -21,6 +22,7 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v7a and v7b, 2026-08-09"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -29,6 +31,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -48,6 +51,15 @@ ABOUTME: 維持された数値と、成立しなかった介入・学習者タ�
 -->
 
 # v7a・v7bを70分査読し、成立しない介入と学習者タイプを切り分ける
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **v7bの「手順説明を受けていない8名」**: 誤りだった。集団授業の講義も、通常の個別指導4件の冒頭も、有効かどうかの判定を先に行う順序を明示的に教えていた。そのため、正しい順序が残っていたことは、最初から混乱がなかった証拠にはならない。言えるのは、教育後の記憶に手順の欠損が見当たらず、混乱を作る処理が手順の欄に触れていなかったことまでである。この点は、公開中の論文v1.1.0にはまだ反映していない。
+- **強制確認条件の4名**: 規則の欄にはYellowの得点がなかったが、1名の計算例にはYellowの7点が残っていた。この学習者は、2倍になった後のBlueの値10を基礎値と読み違えていた。
+- **「一色に関する規則3本だけ」**: 正しくは、Redに関する2本と手順の1本だった。
+- **準備確認の90%**: v9cではなくv9c2の値である。v9cは69.1%だった。
+:::
 
 [v6のセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-07-31-self-review-v6/)では、同じ学習者タイプを集団授業と個別指導で比べたとき、受け身の学習者役は2問分改善し、手順を混乱する想定の学習者役は2問分悪化していた。ただし、どちらも各条件1名、8問中2問の差にすぎない。私は、この差を説明するために作られた二つの枝分かれ実験を査読した。
 

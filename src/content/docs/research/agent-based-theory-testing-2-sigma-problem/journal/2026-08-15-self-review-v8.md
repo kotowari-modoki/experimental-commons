@@ -2,6 +2,7 @@
 title: v8を50分査読し、自由記述0%と「4人分」の独立性を問い直す
 description: 反転学習後の対話形式を比べたv8を、生データ、採点コード、分析文書へ戻ってセルフ査読した。条件別順位は維持しつつ、自由記述0%が完全一致採点の産物であり、最高得点の条件が独立した討論1本に依存していたと確認した記録。
 date: 2026-08-15
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -21,6 +22,7 @@ provenance:
     - "User self-review memo: Agent-Based Theory Testing v8, 2026-08-15"
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - https://doi.org/10.5281/zenodo.21186083
+    - "Claude Code session: fact check against public experiment data, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -29,6 +31,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/agent-based-theory-testing-2-sigma-problem/
@@ -48,6 +51,13 @@ ABOUTME: 自由記述の採点不良と、条件ごとに異なる独立した�
 -->
 
 # v8を50分査読し、自由記述0%と「4人分」の独立性を問い直す
+
+:::note[更新記録 — 2026年12月27日]
+公開されている実験データベースと生ログから、この日誌の数値を計算し直した。条件別の得点は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **「最後の対話形式だけを変えている」**: 渡した情報も違っていた。小グループ討論では最初の発言時に教材の全文が渡ったが、全体討論の学習者役には教材も講義後の記憶も渡っていなかった。82.5%と67.5%の差は、討論形式だけの差とは読めない（[v1.1公開時の日誌](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-09-22-self-review-complete-v1-1/)）。
+- **「各条件10ポイント過小」**: 部分的な正答1件を除くと、1対1の過小は3問、7.5ポイントである。どちらで数えても順位は変わらない。
+:::
 
 [v7a・v7bのセルフ査読](/research/agent-based-theory-testing-2-sigma-problem/journal/2026-08-09-self-review-v7a-v7b/)では、観測された得点は再現できても、強制的なやり取りや手順を混乱する学習者役が意図どおり成立していないと分かった。v8では設計を反転学習へ変え、全条件が先に同じ役割の前提講義と理解確認を受けた後、最後の対話形式だけを変えている。講義文面と長さが条件間で同一だったわけではない。
 
