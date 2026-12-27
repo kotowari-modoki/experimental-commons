@@ -1,7 +1,7 @@
 ---
 title: MMORPG の歴史
 description: MUD から Ultima Online、Lineage、Ragnarok Online、FINAL FANTASY XI/XIV、World of Warcraft、ドラゴンクエストX まで、MMORPG が「ゲーム」から「運営される世界」へ発展した流れを整理する。
-date: 2026-05-21
+date: 2026-12-27
 status: seed
 tags:
   - history
@@ -10,6 +10,7 @@ tags:
   - mud
   - online-games
 provenance:
+  captured_at: 2026-05-21
   source_type: web_research
   source_ref:
     - MUSE Ltd. Background
@@ -21,6 +22,8 @@ provenance:
     - FINAL FANTASY XIV Lodestone
     - Dragon Quest X official launch message
     - Activision Blizzard investor release
+    - "Richard Bartle: Designing Virtual Worlds"
+    - "Claude Code session: fact check against cited sources, 2026-12-27"
   ai_process:
     - fact_check
     - synthesize
@@ -31,6 +34,10 @@ provenance:
 
 # MMORPG の歴史
 
+:::note[更新記録 — 2026年12月27日]
+出典と照合し、3か所を直した。「Multi-User Dimension」は初期の呼び方ではなく、1989年の TinyMUD 以降に現れた読み替えだった。のちに MUD1 と呼ばれる版が遊べるようになったのは、1978年ではなく1980年春だった。Lineage を「韓国初」とするのは NCSOFT の説明で、1996年の『風の王国』が先行している。
+:::
+
 MMORPG の歴史は、単に「大人数で遊べる RPG が豪華になった歴史」ではない。
 むしろ、**人が同時に集まる仮想空間を、どう設計し、どう運営し、どう文化として持続させるか**をめぐる試行錯誤の歴史である。
 
@@ -40,7 +47,7 @@ MUD は文字だけの世界だったが、そこにはすでに、永続する�
 
 ## まず結論
 
-- MMORPG の原型は、1978年の MUD1 に見られるテキストベースの多人数仮想世界にある。
+- MMORPG の原型は、1978年に始まる MUD（のちの MUD1）に見られるテキストベースの多人数仮想世界にある。
 - 1980年代から1990年代前半にかけて、Habitat やオンラインRPGサービスが「グラフィカルな共有空間」の可能性を広げた。
 - 1996年の Meridian 59、1997年の Ultima Online、1998年の Lineage、1999年の EverQuest が、商用 MMORPG の基本形を複数方向に分岐させた。
 - Ultima Online はプレイヤー駆動の世界、Lineage は血盟・攻城戦・PvP文化、EverQuest は3D世界・パーティ・レイドの文法を強く押し出した。
@@ -65,7 +72,7 @@ MMORPG は `Massively Multiplayer Online Role-Playing Game` の略で、直訳�
 
 ## MUD から始まったこと
 
-MUD は `Multi-User Dungeon`、あるいは初期には `Multi-User Dimension` 的に理解されることもあった、テキストベースの多人数オンライン空間である。
+MUD は `Multi-User Dungeon` の略で、テキストベースの多人数オンライン空間である。1989年の TinyMUD 以降は、戦闘中心の印象を避けて D を `Dimension` と読み替える例も現れた。
 MUSE Ltd. の背景説明では、1978年に Roy Trubshaw が MUD の最初のプロトタイプを書き、Richard Bartle とともに後続 MUD の土台を作ったとされている。
 また MUD のバージョン史では、最初の実行は1978年、初期コードの現存リストは1979年と説明されている。
 
@@ -102,7 +109,7 @@ Meridian 59 公式の歴史ページは、同作をオンラインRPGが主要�
 
 | 年 | 出来事 | 意味 |
 | --- | --- | --- |
-| 1978 | 1978: MUD1 | Roy Trubshaw と Richard Bartle の仕事を起点に、テキストベースの多人数仮想世界が成立する。 |
+| 1978 | 1978: MUD | Roy Trubshaw が最初の試作を動かす。Richard Bartle が加わった第3版（のちの MUD1）は、1980年春に遊べる状態になる。 |
 | 1986 | 1986: Habitat | Lucasfilm Games がグラフィカルな大規模多人数仮想環境を試みる。 |
 | 1996 | 1996: Meridian 59 | 商用インターネット上の3DオンラインRPGとして、後の MMORPG の視覚的方向を先取りする。 |
 | 1997 | 1997: Ultima Online | プレイヤー経済、PvP、住宅、生活感のある世界を前面に出す。 |
@@ -130,6 +137,7 @@ UO が重要なのは、プレイヤーに多くを委ねたことだ。
 
 Lineage は1998年9月に韓国で正式サービスを開始した。
 NCSOFT 公式プロフィールは、Lineage を韓国初のインターネット基盤オンラインゲームであり、血盟や攻城戦などが後続 MMORPG の基準になった作品として説明している。
+ただし「韓国初」は同社の説明であり、Nexon の『風の王国』（The Kingdom of the Winds）が1996年に先行している。
 
 Lineage の中心にあるのは、個人の冒険よりも、血盟、城、戦争、支配、競争である。
 君主を中心に集まる血盟、城をめぐる大規模戦、装備強化のリスクと報酬は、韓国 MMORPG の文化を強く形作った。

@@ -1,7 +1,7 @@
 ---
 title: Lean がリーマン予想の証明を確かめたあと、人は何を理解するのか
 description: AI が関わったナビエ・ストークス方程式とリーマン予想の証明、OpenAI の数学原稿集を別々の事例としてたどり、証明支援系 Lean が何を確かめられて何を確かめられないのかを補助線つきで解説する。そのうえで、正しさを確かめたあとに人が理解するとはどういうことかを考える。
-date: 2026-11-24
+date: 2026-12-27
 status: seed
 tags:
   - math
@@ -21,6 +21,7 @@ provenance:
     - https://arxiv.org/abs/2610.08144
     - https://openai.com/index/sharing-ai-progress-in-mathematics/
     - https://github.com/openai/math
+    - https://github.com/openai/math/blob/main/history.md
     - https://alpo.ge/remark.pdf
     - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
     - https://math.mit.edu/~drew/grh/
@@ -33,6 +34,7 @@ provenance:
     - https://leanprover-community.github.io/blog/posts/lte-final
     - https://ncatlab.org/nlab/show/inter-universal+Teichm%C3%BCller+theory
     - https://ncatlab.org/nlab/files/LANAProject-Report-July2026.pdf
+    - "Claude Code session: fact check against cited sources, 2026-12-27"
   ai_process: [extract, translate, compare, fact_check, synthesize, rewrite]
   confidence: medium
   review_needed: true
@@ -52,6 +54,12 @@ IUT と LANA の記述は、当初は nLab と二次資料に基づいていた�
 
 :::note[更新記録 — 2026年11月24日]
 「11月24日の追記」の節を加えた。内容は三つ。1,700万行という数字の読み方と、Alpöge 本人による「25万ページは冗談」という説明。11月24日に更新された Sutherland の検証記録。Anthropic が公開した VP ≠ VNP の証明と、リーマン予想との違い（問いの固定）。本文の「11月22日時点で進行中だった検査」のうち、Lean カーネルでの再検査はその後完了した。`lake comparator` は11月24日時点でも最終段階を実行中である。
+:::
+
+:::note[更新記録 — 2026年12月27日]
+出典と照合し、クレイ数学研究所の一覧の説明を直した。「Active problems」は9月に新設された区分で、ナビエ・ストークス方程式はそこへ移されていた。初稿の「掲載されたまま」は誤りだった。リーマン予想も11月23日に同じ区分へ移っている。
+
+その後の動きも書き足した。残っていた検査の完了、OpenAI による VP ≠ VNP と ETH の原稿、より広い L 関数への拡張の発表である。OpenAI の ETH の成果は、初稿で「一次資料を確認できていない」とした。しかし、本稿が参照していたリポジトリの改訂履歴に載っていた。追加した成果の数学的な正しさは確かめていない（要検証）。
 :::
 
 2026年11月20日、Levent Alpöge は Claude とともに発見し、証明支援系 Lean で形式化したリーマン予想の証明を公開した。翌日、Lean と数学ライブラリ Mathlib のコミュニティは、証明された命題も証明そのものも正しいとする共同声明を出した。Alpöge 自身は、これから証明をもっとよく理解し、人に伝わる形に書きたいと述べている。定理を使う根拠はもうある。では、その理由を人に教えられるようになるまでの間、私たちは何を知ったと言えるのだろう。[Alpöge の公開文](https://alpo.ge/remark.pdf)・[Lean・Mathlib の共同声明](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)
@@ -77,7 +85,7 @@ OpenAI は、人が読む解析的な証明と Lean 版の両方を公開した�
 
 では、論文を読む人は各段落に「検証済み」と書き込めるだろうか。10月6日、Alexander Bastounis、Fabian Circelli、Anders C. Hansen は、原稿の補題 8.6 と、それに対応づけられた Lean の定理を突き合わせた。同じ量を評価するのに、原稿では入力の導関数を4階余分に押さえればよいとしているのに、Lean 側では5階余分に必要だった。最終定理が機械検証を通ったことと、この指摘は両立する。問われているのは、人が読む文章が、機械が点検した証明の途中の一段を忠実に説明しているかどうかだ。[Bastounis らの論文 §3.1](https://arxiv.org/html/2610.08144v1#S3.SS1)
 
-クレイ数学研究所は9月11日にこの発表を歓迎し、解決案の評価には時間をかけると述べた。11月23日時点で、同研究所の一覧ではナビエ・ストークス方程式は「Active problems」に掲載されたままだ。[クレイの声明](https://www.claymath.org/news/navier-stokes-announcement/)・[問題の一覧](https://www.claymath.org/millennium-problems/)
+クレイ数学研究所は9月11日にこの発表を歓迎し、解決案の評価には時間をかけると述べた。同研究所の一覧では、9月にナビエ・ストークス方程式が「Unsolved problems」から新しい区分「Active problems」へ移された。11月23日時点で「Solved problems」には入っていない。[クレイの声明](https://www.claymath.org/news/navier-stokes-announcement/)・[問題の一覧](https://www.claymath.org/millennium-problems/)
 
 ## 事例2: OpenAI の数学原稿集と「7/8」
 
@@ -121,13 +129,13 @@ Lean にも確かめられないことがある。それは「形式化された
 
 ## リーマン予想: 提出者から独立して問いを固定した
 
-11月20日に Alpöge が公開した約1,700万行の Lean ライブラリは、事例2の 7/8 から一気に進み、実部 1/2 の主張そのものを証明した。検証されたのは、通常の RH と一般化リーマン予想（GRH）である。GRH は、すべてのディリクレ指標に付随する L 関数について、実部が 0 と 1 の間にある零点はすべて実部 1/2 にあるという主張だ。さらに広い種類の L 関数への拡張は、著者が見通しを述べた段階にとどまる。[著者の公開文](https://alpo.ge/remark.pdf)・[検証された五つの定理文](https://math.mit.edu/~drew/grh/)
+11月20日に Alpöge が公開した約1,700万行の Lean ライブラリは、事例2の 7/8 から一気に進み、実部 1/2 の主張そのものを証明した。検証されたのは、通常の RH と一般化リーマン予想（GRH）である。GRH は、すべてのディリクレ指標に付随する L 関数について、実部が 0 と 1 の間にある零点はすべて実部 1/2 にあるという主張だ。さらに広い種類の L 関数への拡張は、11月24日時点では著者が見通しを述べた段階だった。12月には、デデキントゼータ関数への拡張を示したとする[原稿が公開されている](https://github.com/openai/math/blob/main/history.md)（要検証）。[著者の公開文](https://alpo.ge/remark.pdf)・[検証された五つの定理文](https://math.mit.edu/~drew/grh/)
 
 11月21日の共同声明で注目したいのは、何をもって「RH」と呼ぶかを、証明を生成した側だけで決めていないことだ。Mathlib には、数論と Lean の専門家が吟味してきた定義 `RiemannHypothesis` がもともとある。検証チームは、Mathlib だけを読み込む独立したファイルにこの定義を置いた。そして `comparator` と `con-leche --compare` という二つのツールで、提出された証明の結論がその定義と一致することを確かめた。こうしておけば、仮に提出者がよく似た別の命題を証明していても、元の問いへの答えとしては通らない。試験に例えるなら、問題文を受験者ではなく出題者が管理しているということだ。[Lean・Mathlib の共同声明](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)・[Mathlib の定義](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/RiemannZeta.html#RiemannHypothesis)
 
 次に調べたのは、何を前提にしてそこまで到達したかだ。MIT の数学者 Andrew Sutherland は、Claude Code を使って独立に検証を行った。**全175,187モジュール**のコンパイルに成功し、それぞれが Lean のカーネルで再検査された。主要5定理の推論をさかのぼると、依存するのは Lean の標準公理 `propext`、`Classical.choice`、`Quot.sound` の三つだけだった。つまり、未証明の仮定をこっそり置いて結論を出したわけではない。証明全体を書き出したデータは、独立に実装された **nanoda と con-leche** がともに受理した。11月22日16時20分（UTC）の更新時点では、Sutherland の環境で、書き出したデータに対する Lean カーネルでの再検査と `lake comparator` の一連の処理がまだ進行中だった。本稿で照合したのはこの時点の公開ログで、その後の完了状況は要検証である。[Sutherland の検証一覧](https://math.mit.edu/~drew/grh/)・[公理の監査ログ](https://math.mit.edu/~drew/grh/audit.log)
 
-11月23日時点で、クレイ数学研究所の一覧では RH はなお「未解決」に載っている。先に書いたとおり、懸賞の審査には出版から2年の経過と数学界の一般的な受容が必要で、機械による検証はその代わりにならない。帰結の読み方にも注意が要る。RSA 暗号は、大きな二つの素数の積を素因数分解するのが難しいことを安全性の根拠にしている。今回の零点に関する定理は、その計算を効率よく行う手順を与えていない。これをもって直ちに RSA が破られるとはいえない。[クレイの一覧](https://www.claymath.org/millennium-problems/)・[RSA 原論文](https://people.csail.mit.edu/rivest/Rsapaper.pdf)
+クレイ数学研究所の一覧で、RH は11月23日に「Unsolved problems」から「Active problems」へ移された。「Solved problems」にはまだ入っていない。先に書いたとおり、懸賞の審査には出版から2年の経過と数学界の一般的な受容が必要で、機械による検証はその代わりにならない。帰結の読み方にも注意が要る。RSA 暗号は、大きな二つの素数の積を素因数分解するのが難しいことを安全性の根拠にしている。今回の零点に関する定理は、その計算を効率よく行う手順を与えていない。これをもって直ちに RSA が破られるとはいえない。[クレイの一覧](https://www.claymath.org/millennium-problems/)・[RSA 原論文](https://people.csail.mit.edu/rivest/Rsapaper.pdf)
 
 ## 11月24日の追記: 数字の読み違いと、もう一つの「AI の証明」
 
@@ -157,13 +165,13 @@ Sutherland の検証記録は、11月24日 03:30（UTC）に更新された。�
 - **独立した複数の審判**: Lean 標準のカーネル（書き出したデータからの再検査、11月22日完了）、より慎重な設定の paranoid カーネル（11月23日完了）、nanoda、con-leche、con-ron、lean4lean が、いずれも証明を受理した。
 - **再現性**: ネットワークを遮断し、ソースを読み取り専用にした別のマシンで、ゼロから再ビルドできた。そこで書き出した証明のデータ（61,570,595,788バイト）は、公開されたものと1バイトも違わなかった。
 - **問いとの照合**: Comparator（v4.33.0）による一連の検査が、11月23日に「Your solution is okay!」で完了した。
-- **残っている項目**: 新しい版の `lake comparator`（v4.36.0）の最終段階だけが、まだ実行中だった。
+- **残っている項目**: 新しい版の `lake comparator`（v4.36.0）の最終段階だけが、まだ実行中だった。この検査も、11月25日 21:49（UTC）に「Your solution is okay!」で完了し、予定された検査はすべて終わった。同じ日には、短縮版の Lean 証明も公開されている（12月27日追記）。
 
 リーマン予想の形式証明が成り立っているという証拠は、むしろ厚くなったといえる。ただし、数学者が証明全体を理解し、数学界が受け入れたこととは、引き続き別の問題である。
 
 ### VP ≠ VNP: 問いを誰が固定したか
 
-11月23日、Anthropic は GitHub の `formal-math` リポジトリで、「VP ≠ VNP over every field」という70ページの論文と Lean による証明を公開した。著者は「Claude (Anthropic)」で、社内の研究用 Claude モデルが発見したものだという。[Anthropic formal-math / vp-vnp](https://github.com/anthropics/formal-math/tree/main/vp-vnp)
+11月23日、Anthropic は GitHub の `formal-math` リポジトリで、「VP ≠ VNP over every field」という70ページの論文と Lean による証明を公開した。著者は「Claude (Anthropic)」で、社内の研究用 Claude モデルが発見したものだという。[Anthropic formal-math / vp-vnp](https://github.com/anthropics/formal-math/tree/main/vp-vnp) OpenAI も同じ11月23日付で、VP ≠ VNP を示したとする別の原稿を公開している。[OpenAI の改訂履歴](https://github.com/openai/math/blob/main/history.md)
 
 ここでも補助線を引いておく。VP と VNP は、1979年に Leslie Valiant が導入した、多項式の計算の難しさを測る分類だ。足し算と掛け算だけでできた「算術回路」で、小さな回路で計算できる多項式の族が VP、検証は易しいが計算は難しいかもしれない族が VNP にあたる。P と NP の代数版と呼ばれることもある。公開された論文は、ハミルトン閉路多項式（どの体でも）と、パーマネント（標数が2でない体で）を計算する回路には、超多項式個のゲートが必要だと主張する。ここから VP ≠ VNP が従う。
 
@@ -171,7 +179,7 @@ Sutherland の検証記録は、11月24日 03:30（UTC）に更新された。�
 
 機械による検証はある。リポジトリの CI では、Comparator が証明の結論を `Challenge.lean` に書かれた命題と照合し、独立したカーネル nanoda でも証明を再検査している。しかし、リーマン予想との違いはまさに、本稿が重視してきた「問いの固定」にある。リーマン予想では、専門家が以前から吟味してきた Mathlib の定義 `RiemannHypothesis` に照合した。VP ≠ VNP では、照合先の `Challenge.lean` が、計算量理論の専門家が意図する VP ≠ VNP を正しく表しているかを、提出者から独立した専門家が確かめたという記録は、11月24日時点で見当たらない（要検証）。カーネルが「正しい」と言えるのは、書かれた問いに対してだけだ。
 
-同じリポジトリには、3-SAT を劣指数時間で解く決定的アルゴリズムによって指数時間仮説（ETH）を反証したとする成果も置かれている。仮に正しくても、劣指数時間と多項式時間は違うので、P = NP を意味するわけではない。OpenAI も同時期に同様の成果を公開したとする報道があるが、本稿では一次資料を確認できていない（要検証）。[Anthropic formal-math / eth](https://github.com/anthropics/formal-math/tree/main/eth)・[クレイ数学研究所: P vs NP](https://www.claymath.org/millennium/p-vs-np/)
+同じリポジトリには、3-SAT を劣指数時間で解く決定的アルゴリズムによって指数時間仮説（ETH）を反証したとする成果も置かれている。仮に正しくても、劣指数時間と多項式時間は違うので、P = NP を意味するわけではない。OpenAI も10月26日に、ETH を反証したとする論文「The Exponential Time Hypothesis is False」を公開している。独立した作業部会が証明を検討するとも書かれている。[OpenAI の改訂履歴](https://github.com/openai/math/blob/main/history.md)・[Anthropic formal-math / eth](https://github.com/anthropics/formal-math/tree/main/eth)・[クレイ数学研究所: P vs NP](https://www.claymath.org/millennium/p-vs-np/)
 
 ### 五つの段階で見る、11月24日時点の現在地
 

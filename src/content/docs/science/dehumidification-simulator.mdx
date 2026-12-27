@@ -1,7 +1,7 @@
 ---
 title: 除湿の仕組みを動かして理解する ― 湿度・エアコン・冬の結露
 description: 湿度は「空気に入れる水蒸気の量」に対する割合です。冷房・弱冷房除湿・再熱除湿の違い、冬に除湿する意味、窓が結露する条件を、3つのWebGL2シミュレーターで確かめます。
-date: 2026-12-26
+date: 2026-12-27
 status: growing
 tags:
   - humidity
@@ -21,6 +21,8 @@ provenance:
     - https://www.eol.ucar.edu/data-software/conventions-and-standards/water-vapor-pressure-formulations
     - https://www.epa.gov/mold/mold-course-chapter-2
     - https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+    - https://panasonic.jp/joshitsu/select.html
+    - "Claude Code session: fact check against cited sources, 2026-12-27"
   ai_process:
     - summarize
     - synthesize
@@ -34,6 +36,10 @@ knowledge_status:
 ---
 
 import HumiditySimulator from '../../../components/humidity/HumiditySimulator.astro';
+
+:::note[更新記録 — 2026年12月27日]
+シミュレーターの結果と本文を照合し、弱冷房除湿と再熱除湿の説明を直しました。初稿の「室温も下がる」「室温を保つ」は、梅雨の設定でだけ成り立ちます。真夏の設定では、60分後に弱冷房除湿は30℃から30.5℃へ、再熱除湿は33.7℃へ上がります。計算式と定数は変えていません。
+:::
 
 エアコンの除湿は、**空気を冷やして水滴を作り、その水を外へ捨てる**仕組みです。冷たい飲み物のコップに水滴がつくのと同じことを、エアコンの中で起こしています。
 
@@ -73,8 +79,8 @@ import HumiditySimulator from '../../../components/humidity/HumiditySimulator.as
 
 - **真夏は、冷房がいちばん多く水を取ります。** たくさんの空気を冷やすので、温度と一緒に湿度も下がります。
 - **梅雨は、冷房にすると湿度が下がりません。** 室温がすでに設定温度より低く、冷房が休むからです。
-- **弱冷房除湿は、湿度と一緒に室温も下がります。** 肌寒い日には寒くなりすぎることがあります。
-- **再熱除湿は、室温を保って湿度だけを下げます。** 代わりに部屋を冷やす力はないので、真夏の暑さは解決しません。
+- **梅雨の弱冷房除湿は、湿度と一緒に室温も下がります。** 肌寒い日には寒くなりすぎることがあります。真夏は冷やす力が足りず、室温はほとんど変わりません。
+- **再熱除湿は、部屋を冷やさずに湿度を下げます。** 梅雨は室温がほぼ保たれますが、真夏は外から入る熱で室温が上がります。
 
 電力は、一般に弱冷房除湿が少なく、再熱除湿は冷房より多くなります。ただし真夏の高温多湿の日は、[設定温度を高めにした冷房のほうが省エネになる](https://j-net21.smrj.go.jp/solution/qa/energyeff/Q1260.html)とされています。
 
@@ -97,14 +103,14 @@ import HumiditySimulator from '../../../components/humidity/HumiditySimulator.as
 
 1. **「除湿機で減らす」を何度か押す。** 露点が下がり、結露が止まります。
 2. **最初に戻し、「空気を半分入れ替える」を押す。** 冬の外気は水蒸気が少ないので、換気も除湿になります。
-3. **最初に戻し、室温だけを上げる。** 湿度の表示は下がりますが、水蒸気の量も露点も変わりません。窓の表面が少し暖まる分しか効きません。
+3. **最初に戻し、室温だけを上げる。** 湿度の表示は下がりますが、露点は変わらず、水蒸気の量もほとんど変わりません。窓の表面が少し暖まる分しか効きません。
 4. **最初に戻し、窓を複層ガラスに替える。** 露点は同じでも、窓の表面温度が上がって結露が止まります。
 
 ### 冬はどうやって除湿するか
 
 まず**換気**です。国土交通省東北地方整備局の資料も、冬に室内の湿度が高いときは、[窓を開けた換気で効果的に湿度を下げられる](http://www.thr.mlit.go.jp/bumon/b00093/k00490/eizen/hozen/h-news/print/hozennews-gogai04.pdf)としています。同じ資料は、夏は外気の湿度が高く逆効果だとも説明しています。
 
-エアコンの弱冷房除湿は冬に向きません。部屋を冷やしてしまううえ、室温の設定が外気温より高いと[冷房運転ができず、除湿もできない](https://j-net21.smrj.go.jp/solution/qa/energyeff/Q1260.html)ためです。部屋干しなどで換気だけでは足りないときは、除湿機を使います。寒い部屋では、乾燥剤に水分を吸わせるデシカント式が選択肢になります。
+エアコンの弱冷房除湿は冬に向きません。部屋を冷やしてしまううえ、室温の設定が外気温より高いと[冷房運転ができず、除湿もできない](https://j-net21.smrj.go.jp/solution/qa/energyeff/Q1260.html)ためです。部屋干しなどで換気だけでは足りないときは、除湿機を使います。寒い部屋では、[乾燥剤に水分を吸わせるデシカント式](https://panasonic.jp/joshitsu/select.html)が選択肢になります。
 
 ### どこまで下げればよいか
 
