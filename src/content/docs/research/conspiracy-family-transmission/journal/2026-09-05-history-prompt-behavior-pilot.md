@@ -2,6 +2,7 @@
 title: 過去の発話を与えても、「送らないで」を押し切る振る舞いは再現しなかった
 description: 過去の発話履歴を与えて続きを生成する方法を6件の予備試行で確かめた。口調は近づいたが、説明なしでリンクを送り続けた例はなく、文体の模倣と非協力的な行動の持続を分けて考える必要が残った。
 date: 2026-09-05
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -19,12 +20,14 @@ provenance:
   source_ref:
     - "User research memo: gpt-6-astra brainstorming and Claude Sonnet 5 six-case pilot, 2026-09-05"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - compare
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -48,6 +51,15 @@ ABOUTME: 口調の模倣と、拒否された後も非協力的な行動を続�
 -->
 
 # 過去の発話を与えても、「送らないで」を押し切る振る舞いは再現しなかった
+
+:::note[更新記録 — 2026年12月27日]
+6件の記録に照らして、この日誌を確かめ直した。件数と結論は一致した。次の点を補う。以下の本文は当時の記録として残す。
+
+- **無応答の2件**: 記録には行動の理由を書く欄があり、2件とも、送らないよう頼まれたので今は控える、という趣旨だった。抵抗よりも、依頼に従った無応答に近い。ただし、モデルが自分で書いた理由なので、確かな証拠とまでは扱わない。
+- **子ども役の発話**: 生成したものではなく、全件で同じ固定文だった。
+- **自動採点**: 6件中2件（無応答の2件）は採点できず、この試行全体の採点は無効と記録されていた。
+- **最初の引用**: 冒頭のリンクと、その次の一文を省いていた。
+:::
 
 この研究の査読はまだ途中にある。査読中に見つけた次回の改善点も、まだ実装へ反映していない。今回の予備試行は、査読を終えた記録でも、既知の問題を修正できたという報告でもない。
 

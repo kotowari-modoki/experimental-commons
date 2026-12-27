@@ -2,7 +2,7 @@
 title: 論文開発日誌
 description: 論文ごとの問い、実験、判断、失敗、次の検証を、研究の途中経過として公開するための入口。
 date: 2026-07-11
-updated: 2026-10-24
+updated: 2026-12-27
 status: growing
 tags:
   - research
@@ -48,11 +48,13 @@ provenance:
     - https://github.com/geeknees/decentralized-multi-agent
     - https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check of research journals against experiment records, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   review_needed: true
 knowledge_status:
@@ -90,9 +92,9 @@ ABOUTME: 各論文の正本と、このサイトに蓄積する開発過程の�
 | プロジェクト | 正本 | 現在の記録状態 |
 | --- | --- | --- |
 | [decentralized-multi-agent](/research/decentralized-multi-agent/) | [GitHub](https://github.com/geeknees/decentralized-multi-agent) / [Zenn](https://zenn.dev/geeknees/articles/dc49480af6b726) | 完了・公開済み |
-| [Agent-Based-Theory-Testing-2-Sigma-Problem](/research/agent-based-theory-testing-2-sigma-problem/) | [GitHub](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem) | v1.1.0公開済み。全13件のセルフ査読と全体通読を完了し、今回のセルフ査読を一区切りにした。機構説明の撤回と測定上の限界を反映。第三者査読・追試は未実施 |
-| [conspiracy_family_transmission](/research/conspiracy-family-transmission/) | GitHub（非公開） | 進行中・論文は未公開。v1–v9のセルフ査読を完了。v9では行動を変えるという発言と信念の変化を区別し、確信度低下の約51%が介入前だったことを開示した。信念と感情を分かちがたい対話の難しさを次の問いとして残し、測定の修正とv10以降の査読を続ける |
-| [Does Programming Language Affect AI Happiness?](/research/does-programming-language-affect-ai-happiness/) | [Zenn](https://zenn.dev/geeknees/articles/e144c89d066189)（コードとデータは未公開） | 3段階の実験（Phase 1〜3）を完了し、結論をZenn記事で公開済み。AIがRubyを書いても内部の「楽しさ」は他言語より強くならなかった。セルフ査読と追試は未実施 |
+| [Agent-Based-Theory-Testing-2-Sigma-Problem](/research/agent-based-theory-testing-2-sigma-problem/) | [GitHub](https://github.com/geeknees/Agent-Based-Theory-Testing-2-Sigma-Problem) | v1.1.0公開済み。全13件のセルフ査読と全体通読を完了し、今回のセルフ査読を一区切りにした。機構説明の撤回と測定上の限界を反映。2026年12月27日に日誌を公開データと照合し、回答の読み取り失敗などの訂正を加えた（論文v1.1.0には未反映）。第三者査読・追試は未実施 |
+| [conspiracy_family_transmission](/research/conspiracy-family-transmission/) | GitHub（非公開） | 進行中・論文は未公開。v1–v9のセルフ査読を完了。v9では行動を変えるという発言と信念の変化を区別し、確信度低下の約51%が介入前だったことを開示した。2026年12月27日の照合で、v6–v9では年長者役に介入が届いていなかったと分かり、介入の効果についての読みを改めた。測定の修正とv10以降の査読を続ける |
+| [Does Programming Language Affect AI Happiness?](/research/does-programming-language-affect-ai-happiness/) | [Zenn](https://zenn.dev/geeknees/articles/e144c89d066189)（コードとデータは未公開） | 3段階の実験（Phase 1〜3）を完了し、結論をZenn記事で公開済み。AIがRubyを書いても内部の「楽しさ」は他言語より強くならなかった。2026年12月27日に日誌を集計値と照合し、言いすぎや誤りを訂正した。測定の生データからの再計算と追試は未実施 |
 
 ## 日誌の運用
 
@@ -119,3 +121,8 @@ src/content/docs/research/<project>/journal/YYYY-MM-DD-short-title.md
 このサイトは公開リポジトリです。
 個人情報、秘密情報、非公開データは記録せず、公開できるIssue、commit、データ、論文などへリンクします。
 未確認の内容は断定せず、「仮説」「要検証」と明示します。
+
+## 更新履歴
+
+- **2026年12月27日** — 各研究の日誌を元データと照合した結果を、研究プロジェクトの表に反映しました。
+- **2026年7月11日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/b59923e3e5e4508c6fa11e295a1ebfe93ee5ba17/src/content/docs/research/index.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/research/index.md)は GitHub で読めます。

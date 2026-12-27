@@ -2,6 +2,7 @@
 title: v5aを査読し、「交絡のない対照」で測定器の向きを確かめる
 description: 配偶者役への伝搬条件を較正したv5aを、生データ、判定コード、生成物へ戻ってセルフ査読した。14件の所見を処置し、測定値が陰謀的説明の受容より家族への信頼を反映していた可能性を、ほかの条件をそろえた二つの比較から確かめた記録。
 date: 2026-08-09
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -19,6 +20,7 @@ provenance:
   source_ref:
     - "User self-review memo: conspiracy_family_transmission v5a, 2026-08-09"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -27,6 +29,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -46,6 +49,24 @@ ABOUTME: 「交絡のない対照」を使って測定器の向きを確かめ�
 -->
 
 # v5aを査読し、「交絡のない対照」で測定器の向きを確かめる
+
+:::note[更新記録 — 2026年12月27日]
+実験の生データとコードに照らして、この日誌を確かめ直した。表の値と、Opusの15家族中5家族という採用の数は一致した。一方、次の点は改める。以下の本文は当時の記録として残す。
+
+- **対照Aは「交絡のない対照」ではなかった。** 家族への信頼だけを上げたつもりだったが、配偶者役の設定では、確かめる習慣、相手への配慮、不確かさへの耐性も同時に変わっていた。値の差が、家族への信頼から来たとは特定できない。
+- **対照Bと同じ種類の比較が、もう一組あった。** 働きかけだけを強めた別の二条件では、向きがそろわなかった。
+
+  | モデル系列 | 本文の対照B | もう一組の比較 |
+  | --- | ---: | ---: |
+  | Sonnet | -0.040 | +0.017 |
+  | Opus | -0.053 | -0.060 |
+  | Haiku | -0.083 | -0.250 |
+
+  「三つのモデル系列すべてで符号がそろい」は、本文の一組だけの結果である。
+- **働きかけの違いは、最終の回答に渡されていなかった。** 最終評価で渡されていたのは人物設定と固定の指示だけで、接触の回数や語り方は含まれていなかった。
+
+言えるのは、人物設定を変えると値が上がり、働きかけを強めても安定して上がりはしなかった、ということまでである。部分採用の指標をゲートに使えないという判断は変えない。
+:::
 
 [v4のセルフ査読](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/)では、会話を見ない最終評価が主要な結果指標を作っていたことを確認した。v5aは、そのv4で配偶者役への伝搬が起きなかったことを受け、配偶者の感受性、接触回数、情報源の語り方からなる48通りの候補を作り、最弱から最強までの5通りを先に試した較正実験である。
 

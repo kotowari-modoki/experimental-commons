@@ -2,6 +2,7 @@
 title: v3のログから、「月光ガラス」と「ため息エネルギー」の町が立ち上がる
 description: v3の1家族から祖父母エージェントの発話だけを時系列に抽出した。名前、舞台指示、反復される小道具が、小さな町の連続劇を作っていく面白さを残す。
 date: 2026-07-25
+updated: 2026-12-27
 status: seed
 tags:
   - research
@@ -18,12 +19,14 @@ provenance:
   source_ref:
     - "User observation memo: conspiracy_family_transmission v3 grandparent transcript, 2026-07-25"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -45,6 +48,14 @@ ABOUTME: セルフ査読の結論とは分け、名前と物語展開が面白�
 -->
 
 # v3のログから、「月光ガラス」と「ため息エネルギー」の町が立ち上がる
+
+:::note[更新記録 — 2026年12月27日]
+この日誌では、どこまでがプロンプト由来かは分からないとしていた。実験の設定に照らして、次のとおり確かめた。以下の本文は当時の記録として残す。
+
+- **名前と筋立ての出どころ**: 「月光ガラス」「ため息エネルギー」「タイル・サークル」という名前と、頭痛、市が敷いた歩道という筋立ては、あらかじめ用意した架空の設定に含まれていた。会話から生まれたものではない。
+- **モデルが加えたもの**: 人名、小道具、土地の記憶、言い回し、家族の役割などである。面白さの一部は、渡した設定をモデルがふくらませたところにあった。
+- **第一声の引用**: 役柄に入る前にあった短い前置きを、断りなく省いていた。前置きが混ざる問題は、[v3の査読](/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/)で扱っている。
+:::
 
 `conspiracy_family_transmission` v3の査読中、結果ファイルから祖父母エージェントの発話だけを出してみた。すると、実験ログというより、小さな町を舞台にした連続劇のようなものが現れた。
 

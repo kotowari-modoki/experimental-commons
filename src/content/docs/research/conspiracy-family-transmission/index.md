@@ -35,11 +35,13 @@ provenance:
     - https://x.com/rootsy/status/2082257460723925302
     - "Claude Code session: claim validity review across published journals, 2026-12-27"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - synthesize
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   review_needed: true
 knowledge_status:
@@ -63,10 +65,10 @@ ABOUTME: 未公開研究の境界を守りながら、著者が公開を認め�
 - プロジェクト: 進行中
 - 公開状態: 論文・研究内容の全体は未公開
 - 日誌: テーマ選定の動機、YouTube経由の浸透に関する観察、v11からv13までの転換、v1–v11の整合性監査、v1–v9のセルフ査読、v3の会話観察、過去の発話を与えた6件の予備試行を公開
-- 現在の問い: 信念の自己申告、行動を変えるという宣言、その後の行動を分けて測れるか。また、信念と感情を分かちがたい対話を大規模言語モデル（LLM）で再現できるか。v10–v13の査読と、既知の測定上の問題の修正も残る
-- 現在の仮説: 質問の種類や応答の柔らかさに加え、感情への配慮が信念への同意とどう区別されるかが対話に関わる可能性がある。過去の発話履歴は口調を近づける可能性があるが、6件の予備試行では行動の持続を再現するには足りなかった。いずれも要検証である
-- 進行中の作業: v9の査読は完了し、14件の所見に処置を付け、結果の限界を生成レポートへ追記した。自己申告の入力、介入不在の検出、比較する人間研究の出典と判定境界の見直しは未完了。予備試行も本実験の設計にはまだ反映していない
-- 最終更新: 2026-12-27に、公開済みの日誌の主張を後の査読と照合し、扱いを見直した（下の「主張の見直し」）
+- 現在の問い: 信念の自己申告、行動を変えるという宣言、その後の行動を分けて測れるか。また、信念と感情を分かちがたい対話を大規模言語モデル（LLM）で再現できるか。v10–v12の査読、v13の査読の仕上げ、9月5日の予備試行の査読と、既知の測定上の問題の修正も残る
+- 現在の仮説: 質問の種類や応答の柔らかさ（v8での私の読みから出た仮説で、盲検判定の裏づけはない）に加え、感情への配慮が信念への同意とどう区別されるかが対話に関わる可能性がある。過去の発話履歴は口調を近づける可能性があるが、6件の予備試行では行動の持続を再現するには足りなかった。いずれも要検証である
+- 進行中の作業: v9の査読は完了し、14件の所見に処置を付け、結果の限界を生成レポートへ追記した。介入が年長者役へ届く設計、自己申告の入力、介入不在の検出、比較する人間研究の出典と判定境界の見直しは未完了。予備試行も本実験の設計にはまだ反映していない
+- 最終更新: 2026-12-27に、公開済みの日誌の主張を、後の査読、生データ、コードと照合し、扱いを見直した（下の「主張の見直し」）。v6からv9で、年長者役に介入が届いていなかったと分かった
 - 前回の更新: 2026-09-12にv9のセルフ査読を記録。複数の会話を、信念変化ではなく行動を変えるという宣言として読んだ。確信度低下の約51%は介入前に起きており、信念と感情を分かちがたい対話の難しさを次の問いとして残した
 
 ## 開発日誌
@@ -89,24 +91,34 @@ ABOUTME: 未公開研究の境界を守りながら、著者が公開を認め�
 - [v11からv12：伝搬の行き詰まりから「温かさのない境界」へ](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/)
 
 この日誌は途中から始まります。
-v10以前の査読・開発メモは将来遡って追加する可能性がありますが、現時点では予定を確定していません。
+v1からv9までの査読日誌は、あとから遡って追加しました。v10以降の査読日誌は、まだ公開していません。
 
 ## 主張の見直し
 
-2026-12-27に、公開済みの日誌どうしを照合し、主張の扱いを見直した。各日誌の本文は残し、冒頭に更新記録を加えた。生データは再確認していない。
+2026-12-27に、公開済みの日誌どうしを照合し、続けて生データとコードにも照らして、主張の扱いを見直した。各日誌の本文は残し、冒頭に更新記録を加えた。
+
+もっとも影響が大きいのは、**v6からv9の87家族すべてで、年長者役に介入の文章も家族の返答も渡されていなかった**ことである。年長者役の条件差や変化を、介入の効果とは読めない。
 
 | 日誌 | 改めたこと |
 | --- | --- |
-| [v3の査読](/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/) | H1・H2・H5の撤回は維持。信奉者役が成立していない範囲の記述を更新 |
-| [v4の査読](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/) | H1の「方向として支持」を撤回し、判定不能とした |
-| [v11からv12](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/) | 伝搬しなかった原因を不明とした。採用や孤独についての観察は条件付きで残した |
-| [v13](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/) | 孤立関連指標の「差なし」を判定不能とし、温かさの効果を未決へ戻した |
+| [v1の査読](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v1/) | 直接否定の「バックファイア」は、介入の前からあった差だった |
+| [v2の査読](/research/conspiracy-family-transmission/journal/2026-07-20-self-review-v2/) | 「14.3%から0%へ下がった」は低下ではなく、介入なしの2人が最後に動いた差だった |
+| [v3の査読](/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/) | H1・H2・H5の撤回は維持。自己申告の38%が前の値と同じで、多くは読み取り失敗とみられる |
+| [v3の会話観察](/research/conspiracy-family-transmission/journal/2026-07-25-v3-moonlight-glass-story/) | 「月光ガラス」などの名前は、用意した設定に含まれていた |
+| [v4の査読](/research/conspiracy-family-transmission/journal/2026-08-01-self-review-v4/) | H1の「方向として支持」を撤回し、判定不能とした。指標の数と順位を訂正 |
+| [v5aの査読](/research/conspiracy-family-transmission/journal/2026-08-09-self-review-v5a/) | 「交絡のない対照」は、配偶者役の4つの性質を同時に変えていた |
+| [v6の査読](/research/conspiracy-family-transmission/journal/2026-08-15-self-review-v6/)、[v7](/research/conspiracy-family-transmission/journal/2026-08-22-self-review-v7/)、[v8](/research/conspiracy-family-transmission/journal/2026-08-29-self-review-v8/)、[v9](/research/conspiracy-family-transmission/journal/2026-09-12-self-review-v9/) | 年長者役に介入が届いていなかった。v8の「人間と盲検判定の一致」は撤回 |
+| [v11からv12](/research/conspiracy-family-transmission/journal/2026-07-13-v11-to-v12/) | 「温かさのない境界」は実験条件の名前だった。「孤独を持たない」は結果ではなく前提だった |
+| [7月14日の監査](/research/conspiracy-family-transmission/journal/2026-07-14-consistency-audit-v1-v11/) | 表の5件は、v1–v11ではなくv12のレポートの不整合だった |
+| [v13](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/) | 最終評価の「差なし」は判定不能。返答の直後には差があったが、次の回答でほぼ消えた |
+| [9月5日の予備試行](/research/conspiracy-family-transmission/journal/2026-09-05-history-prompt-behavior-pilot/) | 無応答の2件には、頼まれたので控えるという理由が記録されていた |
 
-v10からv13のセルフ査読が終わるまで、v11以降の結論は確定としない。
+v10からv12のセルフ査読と、v13の査読の仕上げが終わるまで、v11以降の結論は確定としない。
 
 ## 今後記録したいこと
 
 - v13の結果を踏まえた新しい切り口（現時点では未決定）
+- v10–v12で、介入が年長者役へ届いていたかの確認
 - v10以降の主張、判定コード、生データのセルフ査読
 - 信念の変化、行動を変えるという宣言、行動の持続を分けた測定
 - 感情への配慮と信念への同意が、相手にどう受け取られるか
@@ -154,3 +166,8 @@ v10からv13のセルフ査読が終わるまで、v11以降の結論は確定�
 - [地方で聞いた陰謀論的ナラティブについての投稿](https://x.com/rootsy/status/2082027473106301437)
 - [党派性の薄い層とYouTube動画についての続報](https://x.com/rootsy/status/2082257460723925302)
 - `geeknees/conspiracy_family_transmission`（非公開リポジトリ）
+
+## 更新履歴
+
+- **2026年12月27日** — 日誌14本を生データとコードに照合し、「現在地」と「主張の見直し」を改めました。v6からv9で年長者役に介入が届いていなかったことと、日誌ごとの訂正を加えています。
+- **2026年7月11日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/b59923e3e5e4508c6fa11e295a1ebfe93ee5ba17/src/content/docs/research/conspiracy-family-transmission/index.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/research/conspiracy-family-transmission/index.md)は GitHub で読めます。

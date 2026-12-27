@@ -20,6 +20,7 @@ provenance:
     - "User self-review memo: conspiracy_family_transmission v4, 2026-07-31 to 2026-08-01"
     - "Claude Code session: claim validity review across published journals, 2026-12-27"
     - "geeknees/conspiracy_family_transmission (private repository)"
+    - "Claude Code session: fact check against private experiment code and records, 2026-12-27"
   ai_process:
     - extract
     - summarize
@@ -28,6 +29,7 @@ provenance:
     - critique
     - structure
     - rewrite
+    - fact_check
   confidence: medium
   related_notes:
     - /research/conspiracy-family-transmission/
@@ -59,7 +61,13 @@ ABOUTME: 会話を見ない最終評価がv4からv13へ伝播した経緯と、
 - **v4からv13までの最終評価が会話を見ていなかったという所見は、有効のまま。** v6からv9の査読でも、世代ごとに確認した。
 - **v13への影響は、[v13の日誌](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)に反映した。** 孤立関連指標の「差なし」は判定不能とした。
 
-世代ごとの再評価は、v5aからv9まで終わり、v10からv13が残っている。この見直しは公開済みの日誌どうしの照合によるもので、生データは再確認していない。
+世代ごとの再評価は、v5aからv9まで終わり、v10からv13が残っている。同じ日に、生データとコードにも照らした。最終評価が会話を見ていないことは、コードでも確かめた。一方、次の点を改める。
+
+- **「家族単位指標15個のうち10個」**: 最終評価を出所とする指標は、正しくは11個だった。
+- **「上位から最下位付近へ反転」**: 言いすぎだった。直接否定の検証への方向転換率は、6条件中の3位タイ（0.625）から5位（0.3125）へ下がっていた。
+- **通読した範囲**: 私が会話を通読したのは、12家族のうち3条件の3家族である。12家族すべての判定が一致した、という記述は自己申告ラベルについてのもので、私の判定ではない。
+- **盲検の採点96件**: 既定値になった原因は、プログラムが返答を読み取る場所を誤っていたことだった。
+- **「v13の最終評価が条件差を圧縮していた」**: 孤立に関する差には当てはまらない。その差は、最終評価より前にほぼ消えていた（[v13の日誌](/research/conspiracy-family-transmission/journal/2026-07-15-v13-warmth-null-and-pause/)）。
 :::
 
 [v3のセルフ査読](/research/conspiracy-family-transmission/journal/2026-07-25-self-review-v3/)では、自己申告ラベルが実際の振る舞いを追跡していないことを確認し、私は5仮説中3件を撤回した。信奉者の振る舞いを変えることが難しかったため、続くv4では、研究の主題を「信奉者の信念を変えられるか」から、「信念は動かない前提で、家族への波及を抑えられるか」へ転換した。以後、この方針を「波及抑制優先（containment-first）」と呼ぶ。
