@@ -182,4 +182,4 @@ $$
 
 ## 更新履歴
 
-- **2026年12月28日** — 初稿を作成。[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/science/humanity-nagaoka-2026.md)は GitHub で読めます。
+- **2026年12月28日** — 公開。[初稿](https://github.com/kotowari-modoki/experimental-commons/blob/ade658e1f643a58c1e3baa32035bc2601434c745/src/content/docs/science/humanity-nagaoka-2026.md)と[すべての変更](https://github.com/kotowari-modoki/experimental-commons/commits/main/src/content/docs/science/humanity-nagaoka-2026.md)は GitHub で読めます。
