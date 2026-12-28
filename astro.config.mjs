@@ -225,6 +225,10 @@ export default defineConfig({
           collapsed: true,
           items: [
             {
+              label: "人類のミライへ 2026 in NAGAOKA",
+              link: "/science/humanity-nagaoka-2026/",
+            },
+            {
               label: "MACHINE CONSCIOUSNESS 2026",
               link: "/science/machine-consciousness-2026/",
             },
