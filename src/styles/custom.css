@@ -462,3 +462,29 @@
   fill: var(--sl-color-gray-2) !important;
   stroke: var(--sl-color-gray-2) !important;
 }
+
+/* rehype-katex renders with KaTeX 0.16 while the stylesheet comes from 0.19, which
+   renamed these classes with a katex- prefix. Restore the rules for scripts and boxes.
+   Remove this block once both use the same KaTeX version. */
+.katex {
+  .strut { display: inline-block; }
+  .base {
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+    width: min-content;
+  }
+  .stretchy {
+    display: block;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+  .sizing { font-size: calc(1em * var(--katex-to) / var(--katex-from)); }
+  .sizing.reset-size1 { --katex-from: .5; }
+  .sizing.reset-size3 { --katex-from: .7; }
+  .sizing.reset-size6 { --katex-from: 1; }
+  .sizing.size1 { --katex-to: .5; }
+  .sizing.size3 { --katex-to: .7; }
+  .sizing.size6 { --katex-to: 1; }
+}
